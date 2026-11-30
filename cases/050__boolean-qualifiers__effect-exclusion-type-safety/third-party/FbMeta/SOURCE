@@ -1,0 +1,4 @@
+https://github.com/e45lee/artifact-boolean-algebras/tree/a6f5d64bb279443afeb13a5b7d2524988eae048c/proofs
+
+The source copy places FbMeta/ and selected EffectExclusion modules under Fsub/ to match the Rocq load path. It includes library support only.
+The compiled Rocq 9.1.0 files are in input/.rocq-deps/Fsub/.

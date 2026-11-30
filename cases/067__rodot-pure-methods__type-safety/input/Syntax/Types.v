@@ -1,0 +1,87 @@
+Set Implicit Arguments.
+
+Require Import Coq.Bool.Bool.
+
+Require Import LibExtra SyntaxClasses.
+
+Require Import Vars Labels.
+
+Inductive typ : Set :=
+  | typ_top  : typ
+  | typ_bot  : typ
+  | typ_rcd  : dec -> typ
+  | typ_and  : typ -> typ -> typ
+  | typ_or   : typ -> typ -> typ
+  | typ_sel  : avar -> typ_label -> avar -> typ
+  | typ_bnd  : typ -> typ
+  | typ_fun  : typ -> typ -> typ
+  | typ_nocap: typ
+
+with dec : Set :=
+  | dec_typ: typ_label -> typ -> typ -> dec
+  | dec_fld: fld_label -> typ -> typ -> dec
+  | dec_met: met_label ->  typ -> typ -> typ -> dec
+.
+
+Notation typ_cap_marker C T := (typ_rcd (dec_typ (typ_label_refcap C) typ_bot T)) (only parsing).
+
+Notation typ_mut_marker T := (typ_cap_marker typ_refcap_mutability T) (only parsing).
+
+Fixpoint open_rec_typ (k: nat) (u: var) (T: typ) {struct T} : typ :=
+  match T with
+  | typ_top        => typ_top
+  | typ_bot        => typ_bot
+  | typ_rcd D      => typ_rcd (open_rec_dec k u D)
+  | typ_and T1 T2  => typ_and (open_rec_typ k u T1)
+                             (open_rec_typ k u T2)
+  | typ_or T1 T2  => typ_or (open_rec_typ k u T1)
+                             (open_rec_typ k u T2)
+  | typ_sel x L y => typ_sel (open_rec k u x) L (open_rec k u y)
+  | typ_bnd T      => typ_bnd (open_rec_typ (S k) u T)
+  | typ_fun T1 T2  => typ_fun (open_rec_typ k u T1)
+                             (open_rec_typ (S k) u T2)
+  | typ_nocap => typ_nocap
+  end with
+open_rec_dec (k: nat) (u: var) (D: dec): dec :=
+  match D with
+  | dec_typ L T U => dec_typ L (open_rec_typ (S k) u T)
+                            (open_rec_typ (S k) u U)
+  | dec_fld m T U => dec_fld m (open_rec_typ k u T)
+                            (open_rec_typ k u U)
+  | dec_met m TC TZ TR =>
+    dec_met m (open_rec_typ (S k) u TC) (open_rec_typ k u TZ) (open_rec_typ (S (S k)) u TR)
+  end.
+
+Instance TypOpenable : Openable typ := open_rec_typ.
+
+Fixpoint fv_typ (T: typ) : vars :=
+  match T with
+  | typ_top        => \{}
+  | typ_bot        => \{}
+  | typ_rcd D      => (fv_dec D)
+  | typ_and T U    => (fv_typ T) \u (fv_typ U)
+  | typ_or T U    => (fv_typ T) \u (fv_typ U)
+  | typ_sel x L y   => (fv x) \u (fv y)
+  | typ_bnd T      => (fv_typ T)
+  | typ_fun T1 T2  => (fv_typ T1) \u (fv_typ T2)
+  | typ_nocap => \{}
+  end with
+fv_dec (D: dec) : vars :=
+  match D with
+  | dec_typ L T U => (fv_typ T) \u (fv_typ U)
+  | dec_fld m T U => (fv_typ T) \u (fv_typ U)
+  | dec_met m TC TZ TR => (fv_typ TC) \u (fv_typ TZ) \u (fv_typ TR)
+  end.
+
+Instance TypFreeVar : FreeVar typ := fv_typ.
+
+Inductive typ_nulary: typ -> Prop :=
+| typ_nulary_top: typ_nulary typ_top
+| typ_nulary_bot: typ_nulary typ_bot
+| typ_nulary_nocap: typ_nulary typ_nocap
+.
+
+Inductive typ_andor: (typ -> typ -> typ) -> Prop :=
+| typ_andor_and: typ_andor typ_and
+| typ_andor_or: typ_andor typ_or
+.

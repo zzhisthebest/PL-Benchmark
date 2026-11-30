@@ -1,0 +1,13 @@
+Set Implicit Arguments.
+
+Require Import LibExtra AbstractSyntax.
+
+Require Import InertContext Deref.
+
+Notation ctx_nothing_fresh_in_config G c :=
+  (ctx_dom G \c fv_config c /\ nothing_fresh_in_config G c ).
+
+Notation ty_nothing_fresh_in_config G U c :=
+  (ctx_nothing_fresh_in_config G c  /\ nothing_fresh_in_config U c ).
+
+Notation has_null Lv := (exists null, null \in Lv).

@@ -1,0 +1,6 @@
+From Stdlib Require Export List.
+
+Definition funcomp {X Y Z} (g : Y -> Z) (f : X -> Y)  :=
+  fun x => g (f x).
+
+Notation "'list_map'" := map.

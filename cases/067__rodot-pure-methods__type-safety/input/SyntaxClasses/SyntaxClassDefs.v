@@ -1,0 +1,45 @@
+Set Implicit Arguments.
+
+Require Import Coq.Bool.Bool.
+
+Require Import Stdlib.Init.Sumbool.
+
+Require Import LibExtra.
+
+Generalizable Variables A B.
+
+Declare Scope syntax_scope.
+
+Delimit Scope syntax_scope with S.
+
+Open Scope syntax_scope.
+
+Class Openable (A : Set) := open_rec : nat -> var -> A -> A.
+
+Class FreeVar (A : Set) := fv : A -> vars.
+
+Class SubstVar (A : Set) := subst_var : var -> var -> A -> A.
+
+Bind Scope syntax_scope with Openable FreeVar SubstVar.
+
+Arguments open_rec _ _ _ _ !_ /.
+
+Arguments fv _ _ !_ /.
+
+Arguments subst_var _ _ _ _ !_ /.
+
+Notation "z '/[' x '->' y ']'" :=
+  (subst_var x y z) (x at level 69, at level 7, left associativity) : syntax_scope.
+
+Notation open := (open_rec 0) (only parsing).
+
+Definition closed `{AS: Openable A} a :=
+  forall n x, open_rec n x a = a.
+
+Notation "z '/[#' n '->' y ']'" :=
+  (open_rec n y z) (n at level 69, at level 7, left associativity) : syntax_scope.
+
+Notation "z '/[->' y ']'" :=
+  (open y z) (at level 7, left associativity) : syntax_scope.
+
+Notation fv_env := (fv_in_values fv).

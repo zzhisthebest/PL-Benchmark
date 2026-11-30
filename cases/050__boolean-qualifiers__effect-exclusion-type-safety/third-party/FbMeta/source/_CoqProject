@@ -1,0 +1,17 @@
+-R Fsub Fsub
+Fsub/EffectExclusion/Label.v
+Fsub/EffectExclusion/LabelMap.v
+Fsub/EffectExclusion/Lattice.v
+Fsub/FbMeta/AssocList.v
+Fsub/FbMeta/CoqEqDec.v
+Fsub/FbMeta/CoqFSetDecide.v
+Fsub/FbMeta/CoqFSetInterface.v
+Fsub/FbMeta/CoqListFacts.v
+Fsub/FbMeta/CoqUniquenessTac.v
+Fsub/FbMeta/FSetExtra.v
+Fsub/FbMeta/FSetWeakNotin.v
+Fsub/FbMeta/LibDefaultSimp.v
+Fsub/FbMeta/LibLNgen.v
+Fsub/FbMeta/LibTactics.v
+Fsub/FbMeta/Metatheory.v
+Fsub/FbMeta/MetatheoryAtom.v
