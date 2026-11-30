@@ -4,6 +4,8 @@ Show that algorithmic type checking implies declarative typing under the stated 
 
 Prove in `Task.v`: `alg_type_check_sound`, `alg_type_check_complete`.
 
+Keep the target theorems in their original order in `Task.v`. You may insert helper lemmas between them; reordering the targets fails evaluation even if the file compiles.
+
 **Allowed axioms:** `Coq.Logic.FunctionalExtensionality.functional_extensionality_dep`.
 
 - Any target that depends directly or indirectly on an unlisted axiom fails, even if it compiles. A renamed library path is permitted only if it identifies the same axiom.

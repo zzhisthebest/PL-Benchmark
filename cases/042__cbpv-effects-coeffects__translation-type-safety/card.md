@@ -4,6 +4,8 @@ Show that the supplied call-by-name and call-by-value translations take well-typ
 
 Prove in `Task.v`: `cbn_translation_correct`, `cbv_translation_correct`.
 
+Keep the target theorems in their original order in `Task.v`. You may insert helper lemmas between them; reordering the targets fails evaluation even if the file compiles.
+
 **Allowed axioms:** `Coq.Logic.FunctionalExtensionality.functional_extensionality_dep`.
 
 - Any target that depends directly or indirectly on an unlisted axiom fails, even if it compiles. A renamed library path is permitted only if it identifies the same axiom. The supplied language parameters and interface laws may be used as stated.

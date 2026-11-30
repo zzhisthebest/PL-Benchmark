@@ -4,6 +4,8 @@ Show that the canonical type of a tree-calculus program is derivable and is a su
 
 Prove in `Task.v`: `programs_have_types`, `programs_have_principal_types`.
 
+Keep the target theorems in their original order in `Task.v`. You may insert helper lemmas between them; reordering the targets fails evaluation even if the file compiles.
+
 **Allowed axioms:** None.
 
 - Any target that depends directly or indirectly on an unlisted axiom fails, even if it compiles. A renamed library path is permitted only if it identifies the same axiom.

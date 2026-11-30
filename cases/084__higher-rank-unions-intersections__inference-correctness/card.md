@@ -4,6 +4,8 @@ Prove soundness and completeness of algorithmic worklist reduction relative to d
 
 Prove in `Task.v`: `a_wl_red_chk_soundness`, `a_wl_red_inf_soundness`, `a_wl_red_chk_completeness`, `a_wl_red_inf_completeness`.
 
+Keep the target theorems in their original order in `Task.v`. You may insert helper lemmas between them; reordering the targets fails evaluation even if the file compiles.
+
 **Allowed axioms:** `Coq.Logic.Eqdep.Eq_rect_eq.eq_rect_eq`.
 
 - Any target that depends directly or indirectly on an unlisted axiom fails, even if it compiles. A renamed library path is permitted only if it identifies the same axiom.

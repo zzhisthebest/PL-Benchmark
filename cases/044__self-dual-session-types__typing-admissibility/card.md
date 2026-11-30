@@ -4,6 +4,8 @@ Prove the derived typing rules for the four session operations: fork, send, rece
 
 Prove in `Task.v`: `ForkB_typed`, `SendB_typed`, `RecvB_typed`, `CloseB_typed`.
 
+Keep the target theorems in their original order in `Task.v`. You may insert helper lemmas between them; reordering the targets fails evaluation even if the file compiles.
+
 **Allowed axioms:** `Coq.Logic.FunctionalExtensionality.functional_extensionality_dep`, `Top.Sessions.session_type_extensionality`.
 
 - Any target that depends directly or indirectly on an unlisted axiom fails, even if it compiles. A renamed library path is permitted only if it identifies the same axiom.

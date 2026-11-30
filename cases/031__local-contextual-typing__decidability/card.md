@@ -4,6 +4,8 @@ Construct a decider for each supplied judgment: local contextual subtyping, incl
 
 Prove in `Task.v`: `dec_sub`, `dec_ty`.
 
+Keep the target theorems in their original order in `Task.v`. You may insert helper lemmas between them; reordering the targets fails evaluation even if the file compiles.
+
 **Allowed axioms:** `Coq.Logic.Eqdep.Eq_rect_eq.eq_rect_eq`.
 
 - Any target that depends directly or indirectly on an unlisted axiom fails, even if it compiles. A renamed library path is permitted only if it identifies the same axiom.

@@ -4,6 +4,8 @@ Show that a step preserves the type of a closed term in the type-directed merge 
 
 Prove in `Task.v`: `preservation`, `progress`.
 
+Keep the target theorems in their original order in `Task.v`. You may insert helper lemmas between them; reordering the targets fails evaluation even if the file compiles.
+
 **Allowed axioms:** `Coq.Logic.JMeq.JMeq_eq`.
 
 - Any target that depends directly or indirectly on an unlisted axiom fails, even if it compiles. A renamed library path is permitted only if it identifies the same axiom.

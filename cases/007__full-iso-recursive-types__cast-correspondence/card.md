@@ -4,6 +4,8 @@ Show that a well-typed explicit cast witnesses equi-recursive type equivalence a
 
 Prove in `Task.v`: `TypCast_soundness`, `TypCast_completeness`.
 
+Keep the target theorems in their original order in `Task.v`. You may insert helper lemmas between them; reordering the targets fails evaluation even if the file compiles.
+
 **Allowed axioms:** `Coq.Logic.JMeq.JMeq_eq`.
 
 - Any target that depends directly or indirectly on an unlisted axiom fails, even if it compiles. A renamed library path is permitted only if it identifies the same axiom.

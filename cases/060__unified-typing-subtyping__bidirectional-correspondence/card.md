@@ -4,6 +4,8 @@ Show that the unified and bidirectional systems correspond in both directions us
 
 Prove in `Task.v`: `sub_to_bidir`, `bidir_to_sub`.
 
+Keep the target theorems in their original order in `Task.v`. You may insert helper lemmas between them; reordering the targets fails evaluation even if the file compiles.
+
 **Allowed axioms:** `Coq.Logic.JMeq.JMeq_eq`, `LibAxioms.func_ext_dep`, `LibAxioms.indefinite_description`, `LibAxioms.prop_ext`.
 
 - Any target that depends directly or indirectly on an unlisted axiom fails, even if it compiles. A renamed library path is permitted only if it identifies the same axiom.
