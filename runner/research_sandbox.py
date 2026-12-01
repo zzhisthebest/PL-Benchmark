@@ -42,9 +42,14 @@ def commands(source):
     return (cmd for _, cmd in command_spans(source))
 
 
+def is_import(command):
+    return (command[0] in {"Require", "Import", "Export"}
+            or (command[0] == "From" and "Require" in command))
+
+
 def keeps_starter(original, submission):
-    """Keep the starter commands in order; allow new, checked proof code."""
-    starter = iter(commands(original))
+    """Keep non-import starter commands in order."""
+    starter = (cmd for cmd in commands(original) if not is_import(cmd))
     expected = next(starter, None)
     for command in commands(submission):
         if command == expected:
