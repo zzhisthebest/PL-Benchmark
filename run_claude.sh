@@ -4,18 +4,21 @@ set -e
 cd "$(dirname "$0")"
 
 model=$1
-if [ "$model" != sonnet ] && [ "$model" != opus ]; then
+if [ "$model" = opus ]; then
+  export PLBENCH_MODEL=claude-opus-5-5
+elif [ "$model" = sonnet ]; then
+  export PLBENCH_MODEL=claude-sonnet-5-5
+else
   echo "请选择 sonnet 或 opus"
   exit 1
 fi
+export CLAUDE_CODE_EFFORT_LEVEL=high
 # 默认同时跑 10 题，每题最多 18000 秒（5 小时）。
 parallel=${2:-10}
 budget=${3:-18000}
 
 # 准备工具，检查沙箱，再登录 Claude 订阅。
 source runner/setup_linux.sh
-export PLBENCH_MODEL="claude-${model}-5-5"
-export CLAUDE_CODE_EFFORT_LEVEL=high
 python3 runner/test.py --benchmark 006 --check-sandbox
 if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then
   "$PLBENCH_CLAUDE" setup-token
