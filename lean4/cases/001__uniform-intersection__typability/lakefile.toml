@@ -1,0 +1,6 @@
+name = "uniform_intersection"
+version = "0.1.0"
+defaultTargets = ["Task"]
+
+[[lean_lib]]
+name = "Task"

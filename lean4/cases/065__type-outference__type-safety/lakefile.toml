@@ -1,0 +1,6 @@
+name = "plbench_065"
+version = "0.1.0"
+defaultTargets = ["Task"]
+
+[[lean_lib]]
+name = "Task"

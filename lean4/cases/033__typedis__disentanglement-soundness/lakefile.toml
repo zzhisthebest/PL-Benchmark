@@ -1,0 +1,7 @@
+name = "plbench_033"
+version = "0.1.0"
+defaultTargets = ["Task"]
+
+[[lean_lib]]
+name = "Task"
+roots = ["Syntax", "Semantics", "Types", "Conversion", "Typing", "Task"]

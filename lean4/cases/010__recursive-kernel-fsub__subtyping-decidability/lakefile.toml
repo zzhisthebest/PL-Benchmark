@@ -1,0 +1,6 @@
+name = "kernel_fsub"
+version = "0.1.0"
+defaultTargets = ["Task"]
+
+[[lean_lib]]
+name = "Task"

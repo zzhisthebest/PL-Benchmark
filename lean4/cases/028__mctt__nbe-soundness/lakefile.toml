@@ -1,0 +1,7 @@
+name = "plbench_028"
+version = "0.1.0"
+defaultTargets = ["Task"]
+
+[[lean_lib]]
+name = "Task"
+roots = ["McTT", "Task"]

@@ -1,0 +1,7 @@
+name = "plbench_097"
+version = "0.1.0"
+defaultTargets = ["Task"]
+
+[[lean_lib]]
+name = "Task"
+roots = ["PicoSyntax", "PicoTyping", "PicoEval", "Task"]

@@ -1,0 +1,26 @@
+import Subtyping
+namespace Scoped
+open Var Tm Ty Binding
+local infixr:65 " ⊔ " => qor
+local infix:40 " ⊑ " => Subq
+local infixr:60 " ⋒ " => fun a b => qor (qand a b) (qFresh true)
+
+inductive has_type : TEnv → Qual → SEnv → Tm → Ty → Qual → Prop
+  | t_tabs : closed_tm 2 ((List.length Γ)) ((List.length st)) t → closed_ty 0 ((List.length Γ)) ((List.length st)) (TAll d1 d2 T1 T2) → closedQ 0 ((List.length Γ)) ((List.length st)) φ → d1 ⊑ df ⊔ (qFresh true) → df ⊑ φ → ¬ Qual.fresh df → kill_sep (local_locs t) df → has_type ((entry bind_ty false (T1) d1) :: (entry bind_tm true ((TAll d1 d2 T1 T2)) df) :: Γ) (df ⊔ ((qF (List.length Γ))) ⊔ (qF (List.length Γ + 1))) st (open_tm' Γ t) (open_ty' Γ T2) (openq' Γ d2) → has_type Γ φ st (ttabs t) (TAll d1 d2 T1 T2) df
+  | t_tapp : has_type Γ φ st t (TAll d1 d2 T1 T2) df → closed_ty 0 ((List.length Γ)) ((List.length st)) T1 → closedQ 0 ((List.length Γ)) ((List.length st)) d1 → (openq q_empty q_empty d2) ⊑ (φ ⊔ (qFresh true)) → ¬ Qual.fresh d1 → d1 ⊑ φ → not_free 0 T2 → kill_sep (local_locs t) d1 → kill_sep (local_locs t) (d2) → has_type Γ φ st (ttapp t) (open_ty TUnit q_empty T1 d1 T2) (openq df d1 d2)
+  | t_tapp_fresh : has_type Γ φ st t (TAll (q_trans_tenv Γ df ⋒ q_trans_tenv Γ d1) d2 T1 T2) df → closed_ty 0 ((List.length Γ)) ((List.length st)) T1 → closedQ 0 ((List.length Γ)) ((List.length st)) d1 → d1 ⊑ (φ ⊔ (qFresh true)) → (Qual.fresh d1 → not_free 1 T2) → not_free 0 T2 → (openq q_empty q_empty d2) ⊑ (φ ⊔ (qFresh true)) → (q_trans_tenv Γ d1) ⋒ (q_trans_tenv Γ df) ⊑ (φ ⊔ (qFresh true)) → kill_sep (local_locs t) d1 → kill_sep (local_locs t) (d2) → kill_sep (local_locs t) ((q_trans_tenv Γ d1) ⋒ (q_trans_tenv Γ df)) → has_type Γ φ st (ttapp t) (open_ty TUnit q_empty T1 d1 T2) (openq df d1 d2)
+  | t_base : closedQ 0 ((List.length Γ)) ((List.length st)) φ → has_type Γ φ st tunit TUnit q_empty
+  | t_var : indexr x Γ = some ((entry bind_tm b (T) d)) → (qF x) ⊑ φ → closedQ 0 ((List.length Γ)) ((List.length st)) φ → closed_ty 0 x ((List.length st)) T → closedQ 0 x ((List.length st)) d → has_type Γ φ st (tvar (varF x)) T (qF x)
+  | t_abs : closed_tm 2 ((List.length Γ)) ((List.length st)) t → closed_ty 0 ((List.length Γ)) ((List.length st)) (TFun d1 d2 T1 T2) → closedQ 0 ((List.length Γ)) ((List.length st)) φ → d1 ⊑ df ⊔ (qFresh true) → df ⊑ φ → ¬ Qual.fresh df → kill_sep (local_locs t) df → has_type ((entry bind_tm false (T1) d1) :: (entry bind_tm true ((TFun d1 d2 T1 T2)) df) :: Γ) (df ⊔ ((qF (List.length Γ))) ⊔ (qF (List.length Γ + 1))) st (open_tm' Γ t) (open_ty' Γ T2) (openq' Γ d2) → has_type Γ φ st (tabs t) (TFun d1 d2 T1 T2) df
+  | t_app : has_type Γ φ st t1 (TFun d1 d2 T1 T2) df → has_type Γ φd st t2 T1 d1 → (openq q_empty q_empty d2) ⊑ (φ ⊔ (qFresh true)) → ¬ Qual.fresh d1 → not_free 0 T2 → (qdiff φ (local_locs t1)) = φd → kill_sep (local_locs t2) (df) → kill_sep (local_locs t1 ⊔ local_locs t2) (d2) → has_type Γ φ st (tapp t1 t2) (open_ty TUnit q_empty T1 d1 T2) (openq df d1 d2)
+  | t_app_fresh : has_type Γ φ st t1 (TFun (q_trans_tenv Γ df ⋒ q_trans_tenv Γ d1) d2 T1 T2) df → has_type Γ φd st t2 T1 d1 → (Qual.fresh d1 → not_free 1 T2) → not_free 0 T2 → (openq q_empty q_empty d2) ⊑ (φ ⊔ (qFresh true)) → (q_trans_tenv Γ d1) ⋒ (q_trans_tenv Γ df) ⊑ (φ ⊔ (qFresh true)) → (qdiff φ (local_locs t1)) = φd → kill_sep (local_locs t2) (df) → kill_sep (local_locs t1 ⊔ local_locs t2) (d2) → kill_sep (local_locs t1) ((q_trans_tenv Γ d1) ⋒ (q_trans_tenv Γ df)) → has_type Γ φ st (tapp t1 t2) (open_ty TUnit q_empty T1 d1 T2) (openq df d1 d2)
+  | t_loc : closedQ 0 ((List.length Γ)) ((List.length st)) φ → sindexr l o st = some (T,q) → closed_ty 0 0 ((List.length st)) T → closedQ 0 0 ((List.length st)) q → (qL l) ⊑ φ → ¬ Qual.fresh q → has_type Γ φ st (tloc l o) (TRef q T) ((qL l))
+  | t_ref : has_type Γ φ st t T d1 → closed_ty 0 ((List.length Γ)) ((List.length st)) T → ¬ Qual.fresh d1 → has_type Γ φ st (tref t) (TRef d1 T) ((qFresh true))
+  | t_refat : has_type Γ φd st t1 T d → ¬ Qual.fresh d → has_type Γ φ st (t2) (TRef d1 T1) (d2) → (qdiff φ (local_locs t2)) = φd → kill_sep (local_locs t1) (d2) → has_type Γ φ st (trefat t1 t2) (TRef (d) T) (d2)
+  | t_deref : has_type Γ φ st t (TRef d1 T) d → ¬ Qual.fresh d1 → d1 ⊑ φ → kill_sep (local_locs t) d1 → has_type Γ φ st (tderef t) T d1
+  | t_assign : has_type Γ φ st t1 (TRef d1 T) d → has_type Γ φd st t2 T d1 → ¬ Qual.fresh d1 → (qdiff φ (local_locs t1)) = φd → kill_sep (local_locs t2) (d) → has_type Γ φ st (tassign t1 t2) TUnit q_empty
+  | t_sub : has_type Γ φ st e T1 d1 → stp Γ st T1 d1 T2 d2 → d2 ⊑ (φ ⊔ (qFresh true)) → kill_sep (local_locs e) d2 → has_type Γ φ st e T2 d2
+  | t_withr : has_type Γ φ st t1 T1 d1 → ¬ Qual.fresh d1 → closed_ty 0 ((List.length Γ)) ((List.length st)) T2 → closedQ 0 ((List.length Γ)) ((List.length st)) d2 → closed_tm 2 ((List.length Γ)) ((List.length st)) t2 → has_type ((entry bind_tm false (TRef d1 T1) (qFresh true)) :: (entry bind_tm true (TUnit) (qFresh true)) :: Γ) (φd ⊔ (qF (List.length Γ + 1))) st (open_tm' Γ t2) (T2) (d2) → φd ⊑ φ → kill_sep (local_locs t1) φd → has_type Γ φ st (twithr t1 t2) T2 d2
+  | t_withc : l < (List.length st) → has_type Γ (φ) st t T d → closed_ty 0 0 ((List.length st)) T → closedQ 0 0 ((List.length st)) d → kill_sep (qL l) d → has_type Γ φ st (twithc l t) T d
+
+end Scoped
