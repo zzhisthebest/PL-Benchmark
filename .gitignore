@@ -1,0 +1,4 @@
+/benchmarkResults/
+/.tools/
+/runner/axiom_checker/build/
+__pycache__/

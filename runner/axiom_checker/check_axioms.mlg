@@ -1,0 +1,45 @@
+DECLARE PLUGIN "plbench_axioms"
+{
+open Names
+open Stdarg
+
+(* Use the same kernel dependency query as Print Assumptions, but emit
+   qualified names instead of names shortened by the current imports. *)
+let check target nonce allow_jmeq =
+  let gr = Nametab.locate (Libnames.qualid_of_string target) in
+  let kn = match gr with GlobRef.ConstRef c -> c | _ -> failwith "expected theorem" in
+  let name c = KerName.to_string (Constant.canonical c) in
+  if name kn <> target then failwith ("wrong target: " ^ name kn);
+  let env = Global.env () in
+  let term,_ = UnivGen.fresh_global_instance env gr in
+  let access = Library.indirect_accessor in
+  let st = Conv_oracle.get_transp_state (Environ.oracle env) in
+  let assumptions = Assumptions.assumptions access st gr term in
+  (* In old Coq JMeq_eq was an axiom; in Rocq 9.1 it is a theorem.
+     Cut only paths through that exact allowed theorem, not direct uses
+     of eq_rect_eq elsewhere in the same proof. *)
+  let reachable = lazy (
+    let roots,graph,_ = Assumptions.traverse access (Constant.label kn) term in
+    let seen = ref GlobRef.Set_env.empty in
+    let rec visit g =
+      if not (GlobRef.Set_env.mem g !seen) then begin
+        seen := GlobRef.Set_env.add g !seen;
+        match g with
+        | GlobRef.ConstRef c when name c = "Stdlib.Logic.JMeq.JMeq_eq" -> ()
+        | _ -> Option.iter (GlobRef.Set_env.iter visit) (GlobRef.Map_env.find g graph)
+      end in
+    GlobRef.Set_env.iter visit roots; !seen) in
+  let emit kind value = Printf.printf "%s %s %s %s\n%!" nonce target kind value in
+  Printer.ContextObjectMap.iter (fun obj _ -> match obj with
+    | Printer.Axiom (Printer.Constant c,_) ->
+      if not allow_jmeq || GlobRef.Set_env.mem (GlobRef.ConstRef c) (Lazy.force reachable) then
+        emit (if ModPath.is_bound (Constant.modpath c) then "bound" else "axiom") (name c)
+    | Printer.Axiom _ -> emit "unsafe" "kernel-assumption"
+    | Printer.Variable id -> emit "unsafe" (Id.to_string id)
+    | _ -> ()) assumptions;
+  emit "done" "-"
+}
+VERNAC COMMAND EXTEND PLBenchCheck CLASSIFIED AS QUERY
+| [ "PLBenchCheck" string(target) string(nonce) string(jmeq) ] ->
+  { check target nonce (jmeq = "yes") }
+END
