@@ -1,0 +1,48 @@
+theory Rodot_Free
+  imports Rodot_Typing
+begin
+fun ctx_collect_values where
+  "ctx_collect_values f ctx_empty = {||}" | "ctx_collect_values f (ctx_push g v vk t) = f t |\<union>| ctx_collect_values f g"
+| "ctx_collect_values f (ctx_stop g) = ctx_collect_values f g" | "ctx_collect_values f (ctx_hide g) = ctx_collect_values f g"
+fun ctx_dom where "ctx_dom ctx_empty = {||}" | "ctx_dom (ctx_push g v vk t) = finsert v (ctx_dom g)" | "ctx_dom (ctx_stop g) = ctx_dom g" | "ctx_dom (ctx_hide g) = ctx_dom g"
+inductive ctx_ok where "ctx_ok ctx_empty" | "ctx_ok g \<Longrightarrow> x |\<notin>| ctx_dom g \<Longrightarrow> ctx_ok (ctx_push g x k t)"
+| "ctx_ok g \<Longrightarrow> ctx_ok (ctx_stop g)" | "ctx_ok g \<Longrightarrow> ctx_ok (ctx_hide g)"
+inductive ctx_weakens where "ctx_weakens ctx_empty" | "ctx_weakens g \<Longrightarrow> ctx_weakens (ctx_push g x k t)"
+inductive ctx_binds_k_after where "ctx_binds_k_after v k t (ctx_push g v k t) g"
+| "v \<noteq> w \<Longrightarrow> ctx_binds_k_after v k t g h \<Longrightarrow> ctx_binds_k_after v k t (ctx_push g w j u) h"
+fun ctx_kdom where "ctx_kdom k ctx_empty = {||}" | "ctx_kdom k (ctx_push g v j t) = (if k=j then finsert v (ctx_kdom k g) else ctx_kdom k g)"
+| "ctx_kdom k (ctx_stop g) = ctx_kdom k g" | "ctx_kdom k (ctx_hide g) = ctx_kdom k g"
+definition ctx_k where "ctx_k g v k = (\<exists>t h. ctx_binds_k_after v k t g h)"
+fun ctx_seal_rec where "ctx_seal_rec n x ctx_empty = ctx_empty" | "ctx_seal_rec n x (ctx_push g y k t) = ctx_push (ctx_seal_rec n x g) y k (seal_rec_typ n x t)"
+| "ctx_seal_rec n x (ctx_stop g) = ctx_stop (ctx_seal_rec n x g)" | "ctx_seal_rec n x (ctx_hide g) = ctx_hide (ctx_seal_rec n x g)"
+inductive tfree_trm :: "var \<Rightarrow> trm \<Rightarrow> bool"
+and tfree_lit :: "var \<Rightarrow> lit \<Rightarrow> bool"
+and tfree_def :: "var \<Rightarrow> decl \<Rightarrow> bool"
+and tfree_defs :: "var \<Rightarrow> defs \<Rightarrow> bool" where
+tfree_trm_var: "tfree_trm v (trm_var (avar_f v))"
+| tfree_trm_read: "tfree_trm v1 (trm_read (avar_f v1) l)"
+| tfree_trm_apply_l: "tfree_trm v1 (trm_apply (avar_f v1) a2)"
+| tfree_trm_apply_r: "tfree_trm v2 (trm_apply a1 (avar_f v2))"
+| tfree_trm_let_l: "tfree_trm v t1 \<Longrightarrow> tfree_trm v (trm_let t1 t2)"
+| tfree_trm_let_r: "tfree_trm v t2 \<Longrightarrow> tfree_trm v (trm_let t1 t2)"
+| tfree_trm_lit_l: "tfree_lit v t1 \<Longrightarrow> tfree_trm v (trm_lit t1 t2)"
+| tfree_trm_lit_r: "tfree_trm v t2 \<Longrightarrow> tfree_trm v (trm_lit t1 t2)"
+| tfree_trm_write_l: "tfree_trm v1 (trm_write (avar_f v1) l a2)"
+| tfree_trm_write_r: "tfree_trm v2 (trm_write a1 l (avar_f v2))"
+| tfree_trm_call_l: "tfree_trm v1 (trm_call (avar_f v1) l a2)"
+| tfree_trm_call_r: "tfree_trm v2 (trm_call a1 l (avar_f v2))"
+| tfree_lit_fun: "tfree_trm v t \<Longrightarrow> tfree_lit v (lit_fun T t)"
+| tfree_lit_obj: "tfree_defs v t \<Longrightarrow> tfree_lit v (lit_obj T t)"
+| tfree_def_trm: "tfree_def v (def_fld l (avar_f v))"
+| tfree_def_met: "tfree_trm v t \<Longrightarrow> tfree_def v (def_met l t)"
+| tfree_defs_cons_l: "tfree_defs v ds \<Longrightarrow> tfree_defs v (defs_cons ds d)"
+| tfree_defs_cons_r: "tfree_def v d \<Longrightarrow> tfree_defs v (defs_cons ds d)"
+inductive tfree_stack :: "var \<Rightarrow> stack \<Rightarrow> bool" where
+tfree_stack_cons_l: "tfree_trm v t \<Longrightarrow> tfree_stack v (stack_cons (frame_let t) st)"
+| tfree_stack_cons_r: "tfree_stack v st \<Longrightarrow> tfree_stack v (stack_cons f st)"
+definition all_tfree_k where "all_tfree_k rel g t k = (\<forall>v. rel v t \<longrightarrow> ctx_k g v k)"
+inductive def_varkinds where
+  "ctx_k g x v_loc \<Longrightarrow> def_varkinds g (def_fld l (avar_f x))"
+| "def_varkinds g (def_typ l t)" | "all_tfree_k tfree_trm g t v_ref \<Longrightarrow> def_varkinds g (def_met l t)"
+inductive defs_varkinds where "defs_varkinds g defs_nil" | "defs_varkinds g ds \<Longrightarrow> def_varkinds g d \<Longrightarrow> defs_varkinds g (defs_cons ds d)"
+end

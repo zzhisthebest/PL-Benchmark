@@ -1,0 +1,3 @@
+session PLB061 = HOL +
+  sessions "HOL-Library"
+  theories Task

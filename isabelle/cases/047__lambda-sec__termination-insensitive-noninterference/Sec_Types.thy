@@ -1,0 +1,73 @@
+theory Sec_Types
+  imports Sec_Lang
+begin
+datatype 'a lab = LVar nat | LJoin "'a lab" "'a lab" | LLabel 'a
+fun lsub where "lsub f (LVar x)=f x" | "lsub f (LJoin a b)=LJoin (lsub f a) (lsub f b)" | "lsub f (LLabel l)=LLabel l"
+fun lup where "lup f 0=LVar 0" | "lup f (Suc i)=lsub (LVar \<circ> Suc) (f i)"
+datatype 'a sty = TUnit | TBool | TNat | TVar nat | TRef "'a secty" | TArrow "'a lab" "'a secty" "'a secty" | TProd "'a secty" "'a secty" | TSum "'a secty" "'a secty" | TForall "'a lab" "'a secty" | TLForall "'a lab" "'a secty" | TExist "'a secty" | TRec "'a secty"
+and 'a secty = TSec "'a lab" "'a sty"
+fun ls_ty :: "(nat \<Rightarrow> 'a lab) \<Rightarrow> 'a sty \<Rightarrow> 'a sty" and ls_sec :: "(nat \<Rightarrow> 'a lab) \<Rightarrow> 'a secty \<Rightarrow> 'a secty" where
+"ls_ty f (TUnit) = TUnit"
+| "ls_ty f (TBool) = TBool"
+| "ls_ty f (TNat) = TNat"
+| "ls_ty f (TVar a0) = TVar a0"
+| "ls_ty f (TRef a0) = TRef (ls_sec f a0)"
+| "ls_ty f (TArrow a0 a1 a2) = TArrow (lsub f a0) (ls_sec f a1) (ls_sec f a2)"
+| "ls_ty f (TProd a0 a1) = TProd (ls_sec f a0) (ls_sec f a1)"
+| "ls_ty f (TSum a0 a1) = TSum (ls_sec f a0) (ls_sec f a1)"
+| "ls_ty f (TForall a0 a1) = TForall (lsub f a0) (ls_sec f a1)"
+| "ls_ty f (TLForall a0 a1) = TLForall (lsub (lup f) a0) (ls_sec (lup f) a1)"
+| "ls_ty f (TExist a0) = TExist (ls_sec f a0)"
+| "ls_ty f (TRec a0) = TRec (ls_sec f a0)"
+| "ls_sec f (TSec a0 a1) = TSec (lsub f a0) (ls_ty f a1)"
+fun tr_ty :: "(nat \<Rightarrow> nat) \<Rightarrow> 'a sty \<Rightarrow> 'a sty" and tr_sec :: "(nat \<Rightarrow> nat) \<Rightarrow> 'a secty \<Rightarrow> 'a secty" where
+"tr_ty f (TUnit) = TUnit"
+| "tr_ty f (TBool) = TBool"
+| "tr_ty f (TNat) = TNat"
+| "tr_ty f (TVar a0) = TVar (f a0)"
+| "tr_ty f (TRef a0) = TRef (tr_sec f a0)"
+| "tr_ty f (TArrow a0 a1 a2) = TArrow a0 (tr_sec f a1) (tr_sec f a2)"
+| "tr_ty f (TProd a0 a1) = TProd (tr_sec f a0) (tr_sec f a1)"
+| "tr_ty f (TSum a0 a1) = TSum (tr_sec f a0) (tr_sec f a1)"
+| "tr_ty f (TForall a0 a1) = TForall a0 (tr_sec (upr f) a1)"
+| "tr_ty f (TLForall a0 a1) = TLForall a0 (tr_sec f a1)"
+| "tr_ty f (TExist a0) = TExist (tr_sec (upr f) a0)"
+| "tr_ty f (TRec a0) = TRec (tr_sec (upr f) a0)"
+| "tr_sec f (TSec a0 a1) = TSec a0 (tr_ty f a1)"
+fun tup where "tup f 0=TVar 0" | "tup f (Suc i)=tr_ty Suc (f i)"
+fun ts_ty :: "(nat \<Rightarrow> 'a sty) \<Rightarrow> 'a sty \<Rightarrow> 'a sty" and ts_sec :: "(nat \<Rightarrow> 'a sty) \<Rightarrow> 'a secty \<Rightarrow> 'a secty" where
+"ts_ty f (TUnit) = TUnit"
+| "ts_ty f (TBool) = TBool"
+| "ts_ty f (TNat) = TNat"
+| "ts_ty f (TVar a0) = f a0"
+| "ts_ty f (TRef a0) = TRef (ts_sec f a0)"
+| "ts_ty f (TArrow a0 a1 a2) = TArrow a0 (ts_sec f a1) (ts_sec f a2)"
+| "ts_ty f (TProd a0 a1) = TProd (ts_sec f a0) (ts_sec f a1)"
+| "ts_ty f (TSum a0 a1) = TSum (ts_sec f a0) (ts_sec f a1)"
+| "ts_ty f (TForall a0 a1) = TForall a0 (ts_sec (tup f) a1)"
+| "ts_ty f (TLForall a0 a1) = TLForall a0 (ts_sec (\<lambda>n. ls_ty (LVar \<circ> Suc) (f n)) a1)"
+| "ts_ty f (TExist a0) = TExist (ts_sec (tup f) a0)"
+| "ts_ty f (TRec a0) = TRec (ts_sec (tup f) a0)"
+| "ts_sec f (TSec a0 a1) = TSec a0 (ts_ty f a1)"
+abbreviation linst where "linst l u \<equiv> lsub (cons_sub u LVar) l"
+abbreviation linst_sec where "linst_sec a u \<equiv> ls_sec (cons_sub u LVar) a"
+abbreviation tinst_sec where "tinst_sec a u \<equiv> ts_sec (cons_sub u TVar) a"
+locale security_lattice =
+  fixes leqv :: "'a \<Rightarrow> 'a \<Rightarrow> bool" and join_l :: "'a \<Rightarrow> 'a \<Rightarrow> 'a" and low high observer :: 'a
+  assumes eq_refl: "leqv x x" and eq_sym: "leqv x y \<Longrightarrow> leqv y x"
+    and eq_trans: "leqv x y \<Longrightarrow> leqv y z \<Longrightarrow> leqv x z"
+    and join_cong: "leqv x x' \<Longrightarrow> leqv y y' \<Longrightarrow> leqv (join_l x y) (join_l x' y')"
+    and join_comm: "leqv (join_l x y) (join_l y x)"
+    and join_assoc: "leqv (join_l x (join_l y z)) (join_l (join_l x y) z)"
+    and join_idem: "leqv (join_l x x) x"
+    and low_left: "leqv (join_l low x) x" and low_right: "leqv (join_l x low) x"
+    and high_left: "leqv (join_l high x) high" and high_right: "leqv (join_l x high) high"
+begin
+definition order_l where "order_l x y = leqv (join_l x y) y"
+inductive flowsto where
+  "flowsto l l" | "flowsto a b \<Longrightarrow> flowsto b c \<Longrightarrow> flowsto a c"
+| "flowsto (LLabel low) l" | "flowsto l (LLabel high)"
+| "order_l x y \<Longrightarrow> flowsto (LLabel x) (LLabel y)"
+| "flowsto a c \<Longrightarrow> flowsto b c \<Longrightarrow> flowsto (LJoin a b) c"
+end
+end
