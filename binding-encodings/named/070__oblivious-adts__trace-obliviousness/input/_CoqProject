@@ -1,0 +1,12 @@
+-R theories oadt
+theories/base.v
+theories/ln.v
+theories/semilattice.v
+theories/prelude.v
+theories/lang_oadt/base.v
+theories/lang_oadt/NamedSyntax.v
+theories/lang_oadt/BindingComparison.v
+theories/lang_oadt/semantics.v
+theories/lang_oadt/closure.v
+theories/lang_oadt/typing.v
+Task.v
