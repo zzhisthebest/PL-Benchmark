@@ -2,7 +2,9 @@
 
 Construct a decider for program validity using the supplied finiteness hypotheses on interfaces, interface parameters and method inputs.
 
-Implement the `outference_test` slot using the supplied computational interfaces. Each valid input must yield an answer at some finite fuel. An accepting run must have a valid model: choose your own witness type by replacing the dummy `positive_carrier` type synonym (helper types are allowed). There is no countability requirement. A rejecting run must exclude a valid model on any carrier. Keep both signatures, the theorem and the SML export check; do not bypass code generation with aborts, unchecked equations or target-language overrides.
+Submit both an executable implementation of `outference_test` and a proof that it decides program validity. The implementation must pass the supplied SML code-generation check. A proof that a program is either valid or invalid is not enough on its own; no particular algorithm or proof strategy is required.
+
+For every input satisfying the theorem's premises, the implementation must return an answer at some finite fuel. An accepting run must have a valid model: choose its carrier by replacing the dummy `positive_carrier` type synonym (helper types are allowed). There is no countability requirement. A rejecting run must rule out a valid model on any carrier. Keep the supplied signatures, theorem statement and SML check; do not bypass code generation with aborts, unchecked equations or target-language overrides.
 
 Prove in `Task.thy`: `programv_decider`.
 

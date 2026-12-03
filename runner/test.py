@@ -18,8 +18,8 @@ from research_sandbox import ResearchProject, keeps_starter
 from research_axioms import AxiomPolicy, PLUGIN
 
 ROOT = Path(__file__).resolve().parents[1]
-CLAUDE_BINARY = Path(os.environ["PLBENCH_CLAUDE"])
-ROCQ_ROOT = Path(os.environ["PLBENCH_ROCQ"])
+CLAUDE_BINARY = Path(os.environ.get("PLBENCH_CLAUDE", "/usr/bin/claude"))
+ROCQ_ROOT = Path(os.environ.get("PLBENCH_ROCQ", "/opt/rocq"))
 OUTPUT_ROOT = ROOT / "benchmarkResults"
 WORKSPACE_ROOT = OUTPUT_ROOT / ".workspaces"
 _ACTIVE_WORKSPACES = set()
@@ -120,13 +120,16 @@ def install_cleanup_handlers():
     signal.signal(signal.SIGTERM, terminate_with_cleanup)
     signal.signal(signal.SIGHUP, terminate_with_cleanup)
 
-def isolated_command(workspace, command, offline=False, harness_args=()):
+def task_name(workspace):
+    return getattr(_RESEARCH_PROJECTS.get(workspace), "task", "Task.v")
+
+def isolated_command(workspace, command, offline=False, harness_args=(), project=None):
     """Give each run its own /workspace and mount only its inputs and tools."""
     bwrap = shutil.which("bwrap")
     if not bwrap:
         raise RuntimeError("bubblewrap (bwrap) is required for isolated runs")
     rocq_root = ROCQ_ROOT
-    project = _RESEARCH_PROJECTS[workspace]
+    project = project or _RESEARCH_PROJECTS[workspace]
     args = [bwrap, "--die-with-parent", "--new-session", "--unshare-pid",
             "--unshare-ipc", "--unshare-uts", "--unshare-cgroup"]
     for directory in ("/usr", "/etc", "/bin", "/lib", "/lib64", "/sbin"):
@@ -139,7 +142,7 @@ def isolated_command(workspace, command, offline=False, harness_args=()):
                  "--setenv", "PATH", f"{rocq_root}/bin:/usr/bin:/bin",
                  "--setenv", "HOME", str(Path.home())]
     args += ["--tmpfs", "/tmp", "--tmpfs", "/mnt"]
-    if rocq_root.is_dir():
+    if getattr(project, "task", "Task.v") == "Task.v" and rocq_root.is_dir():
         args += [
             "--dir", str(rocq_root.parent),
             "--dir", str(rocq_root),
@@ -164,7 +167,11 @@ def prepare_workspace(benchmark, problem):
     """Copy exactly one problem into a private disposable workspace."""
     workspace = new_workspace(problem)
     try:
-        project = ResearchProject(benchmark.resolve())
+        if (benchmark / "Task.thy").is_file():
+            from isabelle_project import IsabelleProject
+            project = IsabelleProject(benchmark.resolve())
+        else:
+            project = ResearchProject(benchmark.resolve())
         _RESEARCH_PROJECTS[workspace] = project
         project.populate(workspace)
     except BaseException:
@@ -176,7 +183,7 @@ def verify_isolation(workspace):
     """Fail closed if the private namespace exposes repository data."""
     probe = isolated_command(workspace, [
         "/bin/bash", "-c",
-        "test -f /workspace/Task.v && "
+        f"test -f /workspace/{task_name(workspace)} && "
         "test -f /workspace/card.md && "
         f"test ! -e {shlex.quote(str(ROOT))} && "
         f"test ! -e {shlex.quote(str(WORKSPACE_ROOT))} && "
@@ -189,6 +196,11 @@ def verify_isolation(workspace):
     (workspace / ".isolation-write-test").unlink()
 
 class ClaudeHarness:
+    @staticmethod
+    def environment():
+        return {k: os.environ[k] for k in ("CLAUDE_CODE_OAUTH_TOKEN", "CLAUDE_CODE_EFFORT_LEVEL")
+                } | {"CLAUDE_CODE_SUBPROCESS_ENV_SCRUB": "1", "PATH": "/usr/bin:/bin"}
+
     @staticmethod
     def prepare(workspace):
         private_agent_home(workspace).mkdir(mode=0o700)
@@ -224,6 +236,9 @@ class ClaudeHarness:
 
 CLAUDE = ClaudeHarness()
 
+class AgentConnectionError(RuntimeError):
+    pass
+
 
 def run_agent(problem, workspace, timeout, trace_dir, session_id=None,
               harness=CLAUDE):
@@ -231,13 +246,13 @@ def run_agent(problem, workspace, timeout, trace_dir, session_id=None,
     card = (workspace / "card.md").read_text()
     command = harness.command(session_id)
     sandbox_args = harness.sandbox_args(workspace)
+    env = harness.environment()
     start = time.monotonic()
     try:
         process = subprocess.run(
             isolated_command(workspace, command, harness_args=sandbox_args), input=card,
             capture_output=True, text=True, cwd=workspace, timeout=timeout,
-            env={k: os.environ[k] for k in ("CLAUDE_CODE_OAUTH_TOKEN", "CLAUDE_CODE_EFFORT_LEVEL")
-                 } | {"CLAUDE_CODE_SUBPROCESS_ENV_SCRUB": "1", "PATH": "/usr/bin:/bin"},
+            env=env,
         )
         stdout, stderr = process.stdout, process.stderr
         exit_status, returncode = "ok", process.returncode
@@ -248,8 +263,9 @@ def run_agent(problem, workspace, timeout, trace_dir, session_id=None,
         if isinstance(stderr, bytes):
             stderr = stderr.decode(errors="replace")
         exit_status, returncode = "timeout", None
-    token = os.environ["CLAUDE_CODE_OAUTH_TOKEN"]
-    stdout, stderr = (s.replace(token, "[REDACTED]") for s in (stdout, stderr))
+    token = env.get("CLAUDE_CODE_OAUTH_TOKEN")
+    if token:
+        stdout, stderr = (s.replace(token, "[REDACTED]") for s in (stdout, stderr))
     _save_trace(trace_dir, problem, stdout)
     with (trace_dir / f"{problem}.stderr.log").open("a") as stream:
         stream.write(stderr)
@@ -264,7 +280,8 @@ def run_until_done(problem, workspace, timeout, trace_dir, harness=CLAUDE):
     """Resume one private session until verified success or the shared deadline."""
     start = time.monotonic()
     deadline = start + timeout
-    original = (workspace / "Task.v.orig").read_bytes()
+    original_path = workspace / (task_name(workspace) + ".orig")
+    original = original_path.read_bytes()
     session_id = None
     metrics = _empty_metrics()
     raw = {"exit": "timeout", "returncode": None}
@@ -289,7 +306,7 @@ def run_until_done(problem, workspace, timeout, trace_dir, harness=CLAUDE):
         for key, value in raw["metrics"].items():
             if value is not None:
                 metrics[key] = (metrics[key] or 0) + value
-        if (workspace / "Task.v.orig").read_bytes() != original:
+        if original_path.read_bytes() != original:
             break
         remaining = deadline - time.monotonic()
         if raw["exit"] == "timeout" or remaining <= 0:
@@ -316,7 +333,7 @@ def run_until_done(problem, workspace, timeout, trace_dir, harness=CLAUDE):
         if raw["returncode"] != 0:
             time.sleep(min(1, remaining))
     elapsed = time.monotonic() - start
-    if raw["exit"] == "timeout" and (workspace / "Task.v.orig").read_bytes() == original:
+    if raw["exit"] == "timeout" and original_path.read_bytes() == original:
         # Stop model work at the deadline, but still grade what it saved.
         print(f"[VERIFY] {problem}: checking the saved proof after timeout", flush=True)
         compiled = check(workspace)
@@ -362,13 +379,16 @@ def compile_research(project, source, timeout=300, *, preflight=False):
         cleanup_workspace(workspace)
 
 def check(workspace, timeout=300):
-    """Return whether Task.v compiles inside the isolated namespace."""
-    task = workspace / "Task.v"
+    """Grade the submitted task inside the isolated namespace."""
+    task = workspace / task_name(workspace)
     if task.is_symlink() or not task.is_file():
         return False
     project = _RESEARCH_PROJECTS.get(workspace)
     try:
         submission = task.read_text()
+        if task.name == "Task.thy":
+            return project.verify(submission, timeout,
+                                  lambda w, cmd: isolated_command(w, cmd, offline=True, project=project))
         original = (project.input_dir / "Task.v").read_text()
         return (keeps_starter(original, submission)
                 and compile_research(project, submission, timeout).returncode == 0)
@@ -386,6 +406,14 @@ def resolve_case(root, requested):
 def check_sandbox(workspace, timeout):
     verify_isolation(workspace)
     project = _RESEARCH_PROJECTS.get(workspace)
+    if task_name(workspace) == "Task.thy":
+        isabelle = isolated_command(workspace, ["isabelle", "version"], offline=True)
+        if subprocess.check_output(isabelle, text=True, timeout=30, env={}).strip() != "Isabelle2025":
+            raise SystemExit("Install Isabelle2025 and set PLBENCH_ISABELLE to its directory.")
+        project.verify(project.original, timeout,
+                       lambda w, cmd: isolated_command(w, cmd, offline=True, project=project),
+                       preflight=True)
+        return
     if project:
         try:
             build = compile_research(project, project.starter_probe(), timeout, preflight=True)
@@ -419,6 +447,8 @@ def main(parser, args, harness=CLAUDE):
         parser.error(str(error))
     def prepare():
         workspace = prepare_workspace(benchmark, args.benchmark)
+        if task_name(workspace) == "Task.thy":
+            return workspace
         project = _RESEARCH_PROJECTS[workspace]
         project.axiom_policy = AxiomPolicy(project)
         if not (PLUGIN / "plbench_axioms/check_axioms.cmxs").is_file():
@@ -462,8 +492,9 @@ def main(parser, args, harness=CLAUDE):
     print(f"Traces:  {trace_dir}/")
 
     workspace = prepare()
-    task_file = workspace / "Task.v"
-    original = (workspace / "Task.v.orig").read_bytes()
+    task_file = workspace / task_name(workspace)
+    original_path = workspace / (task_file.name + ".orig")
+    original = original_path.read_bytes()
     print(f"Isolated workspace: {workspace}")
     try:
         check_sandbox(workspace, min(300, args.timeout))
@@ -472,11 +503,11 @@ def main(parser, args, harness=CLAUDE):
             args.benchmark, workspace, args.timeout, trace_dir,
             harness=harness,
         )
-        proof_path = proof_dir / "Task.v"
+        proof_path = proof_dir / task_file.name
         if not task_file.is_symlink() and task_file.is_file():
             shutil.copy2(task_file, proof_path)
         compiled = raw["compiled"]
-        orig_untouched = (workspace / "Task.v.orig").read_bytes() == original
+        orig_untouched = original_path.read_bytes() == original
 
         if raw["exit"] == "timeout":
             status = "timeout"

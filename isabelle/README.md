@@ -1,0 +1,23 @@
+# Run Isabelle/HOL with Codex
+
+On Linux, use the Isabelle2025 bundle with its HOL heap, bubblewrap, and a
+local Codex CLI 0.171.0 installation signed into ChatGPT.
+
+```bash
+export PLBENCH_ISABELLE=/path/to/Isabelle2025
+export PLBENCH_CODEX=/path/to/codex/0.171.0
+python runner/test_isabelle_codex.py --benchmark 001 --check-sandbox
+bash run_isabelle_codex.sh 10 18000
+```
+
+Add case IDs after the budget to run a subset. The model receives only
+`card.md` on both the first turn and continuations. Results are saved under
+`benchmarkResults/pl_benchmark_isabelle/<tag>/`.
+
+The grader builds a clean copy offline with only the submitted `Task.thy`
+replaced and checks that the original targets and code-generation checks
+are intact. It rejects proof holes and commands that declare axioms or
+oracles. The verdict is a first pass for manual review.
+Constructive tasks still accept implementations in their marked slots.
+See [translation notes](translation-notes.md) for proof-difficulty differences
+such as the excluded-middle cases 032 and 085.
