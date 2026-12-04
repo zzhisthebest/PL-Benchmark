@@ -1,0 +1,9 @@
+Case:    071__oblivious-adts__type-safety
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/071__oblivious-adts__type-safety/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/071__oblivious-adts__type-safety/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/071__oblivious-adts__type-safety.ru39ne_r
+[CONTINUE] 071__oblivious-adts__type-safety: turn 2, 14910s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 3, 14291s remaining; preserving proof and session
+[DONE] 071__oblivious-adts__type-safety: proved (5212s)
+[SKIP] 071__oblivious-adts__type-safety: proved

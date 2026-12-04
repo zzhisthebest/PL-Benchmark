@@ -1,5 +1,6 @@
 """Stage one read-only Rocq project and check submissions in a fresh sandbox."""
 
+import os
 import re
 import shutil
 from pathlib import Path
@@ -67,6 +68,11 @@ class ResearchProject:
         self.has_target_checker = Path("CheckTargets.v") in self.files
         self.files.extend(map(Path, ("_CoqProject", "Makefile")))
         self.dependencies = self.input_dir / DEPENDENCIES_DIR
+        rebuilt = os.environ.get("PLBENCH_ROCQ_DEPS")
+        if rebuilt and self.dependencies.is_dir():
+            self.dependencies = Path(rebuilt) / benchmark.name
+            if not self.dependencies.is_dir():
+                raise SystemExit(f"Missing rebuilt dependencies for {benchmark.name}: {self.dependencies}")
         if not (self.input_dir / "Makefile").is_file():
             raise SystemExit(f"Missing Makefile in {self.input_dir}")
 
@@ -81,18 +87,12 @@ class ResearchProject:
         if self.dependencies.is_dir():
             shutil.copytree(self.dependencies, workspace / DEPENDENCIES_DIR)
 
-    def mounts(self, workspace):
-        args = []
-        for path in self.files:
-            if path != Path("Task.v"):
-                args += ["--ro-bind", str(workspace / path), f"/workspace/{path}"]
-        args += ["--ro-bind", str(workspace / "Task.v.orig"), "/workspace/Task.v.orig",
-                 "--ro-bind", str(workspace / "card.md"), "/workspace/card.md",
-                 "--unsetenv", "ROCQPATH"]
+    def read_only_paths(self):
+        paths = [path for path in self.files if path != Path("Task.v")]
+        paths.extend(map(Path, ("Task.v.orig", "card.md")))
         if self.dependencies.is_dir():
-            deps_copy = workspace / DEPENDENCIES_DIR
-            args += ["--ro-bind", str(deps_copy), f"/workspace/{DEPENDENCIES_DIR}"]
-        return args
+            paths.append(Path(DEPENDENCIES_DIR))
+        return paths
 
     def starter_probe(self):
         source = (self.input_dir / "Task.v").read_text()

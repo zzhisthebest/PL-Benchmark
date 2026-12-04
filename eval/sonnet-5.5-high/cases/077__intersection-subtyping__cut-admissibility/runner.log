@@ -1,0 +1,7 @@
+Case:    077__intersection-subtyping__cut-admissibility
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/077__intersection-subtyping__cut-admissibility/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/077__intersection-subtyping__cut-admissibility/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/077__intersection-subtyping__cut-admissibility.u1olm5s9
+[DONE] 077__intersection-subtyping__cut-admissibility: proved (1108s)
+[SKIP] 077__intersection-subtyping__cut-admissibility: proved

@@ -1,0 +1,8 @@
+Case:    001__uniform-intersection__typability
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/001__uniform-intersection__typability/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/001__uniform-intersection__typability/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/001__uniform-intersection__typability.lpy6vjld
+[DONE] 001__uniform-intersection__typability: proved (473s)
+[SKIP] 001__uniform-intersection__typability: proved
+[SKIP] 001__uniform-intersection__typability: proved

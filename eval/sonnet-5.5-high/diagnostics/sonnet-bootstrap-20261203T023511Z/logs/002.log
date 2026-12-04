@@ -1,0 +1,20 @@
+Case:    002__cbpv__strong-reduction-confluence
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/002__cbpv__strong-reduction-confluence/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/002__cbpv__strong-reduction-confluence/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/002__cbpv__strong-reduction-confluence.arz4nkd8
+[CONTINUE] 002__cbpv__strong-reduction-confluence: turn 2, 17997s remaining; preserving proof and session
+[CONTINUE] 002__cbpv__strong-reduction-confluence: turn 3, 17993s remaining; preserving proof and session
+[CONTINUE] 002__cbpv__strong-reduction-confluence: turn 4, 17989s remaining; preserving proof and session
+[CONTINUE] 002__cbpv__strong-reduction-confluence: turn 5, 17985s remaining; preserving proof and session
+[CONTINUE] 002__cbpv__strong-reduction-confluence: turn 6, 17981s remaining; preserving proof and session
+[CONTINUE] 002__cbpv__strong-reduction-confluence: turn 7, 17977s remaining; preserving proof and session
+[CONTINUE] 002__cbpv__strong-reduction-confluence: turn 8, 17973s remaining; preserving proof and session
+[CONTINUE] 002__cbpv__strong-reduction-confluence: turn 9, 17969s remaining; preserving proof and session
+[CONTINUE] 002__cbpv__strong-reduction-confluence: turn 10, 17965s remaining; preserving proof and session
+[CONTINUE] 002__cbpv__strong-reduction-confluence: turn 11, 17961s remaining; preserving proof and session
+[CONTINUE] 002__cbpv__strong-reduction-confluence: turn 12, 17958s remaining; preserving proof and session
+[CONTINUE] 002__cbpv__strong-reduction-confluence: turn 13, 17953s remaining; preserving proof and session
+[CONTINUE] 002__cbpv__strong-reduction-confluence: turn 14, 17949s remaining; preserving proof and session
+[CONTINUE] 002__cbpv__strong-reduction-confluence: turn 15, 17945s remaining; preserving proof and session
+[CONTINUE] 002__cbpv__strong-reduction-confluence: turn 16, 17941s remaining; preserving proof and session

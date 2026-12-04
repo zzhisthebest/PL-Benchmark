@@ -1,0 +1,8 @@
+Case:    028__mctt__nbe-soundness
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/028__mctt__nbe-soundness/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/028__mctt__nbe-soundness/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/028__mctt__nbe-soundness.gj7ho2k_
+[CONTINUE] 028__mctt__nbe-soundness: turn 2, 17398s remaining; preserving proof and session
+[DONE] 028__mctt__nbe-soundness: proved (4751s)
+[SKIP] 028__mctt__nbe-soundness: proved

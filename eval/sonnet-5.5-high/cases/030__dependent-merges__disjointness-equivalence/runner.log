@@ -1,0 +1,8 @@
+Case:    030__dependent-merges__disjointness-equivalence
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/030__dependent-merges__disjointness-equivalence/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/030__dependent-merges__disjointness-equivalence/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/030__dependent-merges__disjointness-equivalence.k1dvv0mj
+[DONE] 030__dependent-merges__disjointness-equivalence: proved (89s)
+[SKIP] 030__dependent-merges__disjointness-equivalence: proved
+[SKIP] 030__dependent-merges__disjointness-equivalence: proved

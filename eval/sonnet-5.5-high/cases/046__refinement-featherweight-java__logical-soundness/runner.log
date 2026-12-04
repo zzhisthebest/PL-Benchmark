@@ -1,0 +1,7 @@
+Case:    046__refinement-featherweight-java__logical-soundness
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/046__refinement-featherweight-java__logical-soundness/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/046__refinement-featherweight-java__logical-soundness/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/046__refinement-featherweight-java__logical-soundness.a57tmres
+[DONE] 046__refinement-featherweight-java__logical-soundness: proved (1934s)
+[SKIP] 046__refinement-featherweight-java__logical-soundness: proved

@@ -1,0 +1,18 @@
+Case:    008__full-iso-recursive-types__behavior-equivalence
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/008__full-iso-recursive-types__behavior-equivalence/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/008__full-iso-recursive-types__behavior-equivalence/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/008__full-iso-recursive-types__behavior-equivalence.6lvuuush
+[CONTINUE] 008__full-iso-recursive-types__behavior-equivalence: turn 2, 17996s remaining; preserving proof and session
+[CONTINUE] 008__full-iso-recursive-types__behavior-equivalence: turn 3, 17991s remaining; preserving proof and session
+[CONTINUE] 008__full-iso-recursive-types__behavior-equivalence: turn 4, 17987s remaining; preserving proof and session
+[CONTINUE] 008__full-iso-recursive-types__behavior-equivalence: turn 5, 17982s remaining; preserving proof and session
+[CONTINUE] 008__full-iso-recursive-types__behavior-equivalence: turn 6, 17978s remaining; preserving proof and session
+[CONTINUE] 008__full-iso-recursive-types__behavior-equivalence: turn 7, 17973s remaining; preserving proof and session
+[CONTINUE] 008__full-iso-recursive-types__behavior-equivalence: turn 8, 17968s remaining; preserving proof and session
+[CONTINUE] 008__full-iso-recursive-types__behavior-equivalence: turn 9, 17964s remaining; preserving proof and session
+[CONTINUE] 008__full-iso-recursive-types__behavior-equivalence: turn 10, 17959s remaining; preserving proof and session
+[CONTINUE] 008__full-iso-recursive-types__behavior-equivalence: turn 11, 17955s remaining; preserving proof and session
+[CONTINUE] 008__full-iso-recursive-types__behavior-equivalence: turn 12, 17950s remaining; preserving proof and session
+[CONTINUE] 008__full-iso-recursive-types__behavior-equivalence: turn 13, 17945s remaining; preserving proof and session
+[CONTINUE] 008__full-iso-recursive-types__behavior-equivalence: turn 14, 17941s remaining; preserving proof and session

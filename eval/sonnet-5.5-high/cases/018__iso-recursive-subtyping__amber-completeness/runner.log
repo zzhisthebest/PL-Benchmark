@@ -1,0 +1,8 @@
+Case:    018__iso-recursive-subtyping__amber-completeness
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/018__iso-recursive-subtyping__amber-completeness/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/018__iso-recursive-subtyping__amber-completeness/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/018__iso-recursive-subtyping__amber-completeness.d_ys1sev
+[DONE] 018__iso-recursive-subtyping__amber-completeness: proved (4406s)
+[SKIP] 018__iso-recursive-subtyping__amber-completeness: proved
+[SKIP] 018__iso-recursive-subtyping__amber-completeness: proved

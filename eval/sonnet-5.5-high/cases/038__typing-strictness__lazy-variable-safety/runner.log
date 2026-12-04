@@ -1,0 +1,7 @@
+Case:    038__typing-strictness__lazy-variable-safety
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/038__typing-strictness__lazy-variable-safety/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/038__typing-strictness__lazy-variable-safety/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/038__typing-strictness__lazy-variable-safety.9xkbnki6
+[DONE] 038__typing-strictness__lazy-variable-safety: proved (824s)
+[SKIP] 038__typing-strictness__lazy-variable-safety: proved

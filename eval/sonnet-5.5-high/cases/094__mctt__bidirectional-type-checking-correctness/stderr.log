@@ -1,0 +1,3 @@
+docker: Error response from daemon: Conflict. The container name "/plbench-094__mctt__bidirectional-type-checking-correctness.8wbc10i1" is already in use by container "55738a9fc247b3968a5025166d07bc7ea782155f0fa5fdf33fde21fb6ff6b537". You have to remove (or rename) that container to be able to reuse that name.
+
+Run 'docker run --help' for more information

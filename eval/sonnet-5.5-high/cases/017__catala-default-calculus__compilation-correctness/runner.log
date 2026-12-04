@@ -1,0 +1,8 @@
+Case:    017__catala-default-calculus__compilation-correctness
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/017__catala-default-calculus__compilation-correctness/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/017__catala-default-calculus__compilation-correctness/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/017__catala-default-calculus__compilation-correctness.xv6362r8
+[DONE] 017__catala-default-calculus__compilation-correctness: proved (399s)
+[SKIP] 017__catala-default-calculus__compilation-correctness: proved
+[SKIP] 017__catala-default-calculus__compilation-correctness: proved

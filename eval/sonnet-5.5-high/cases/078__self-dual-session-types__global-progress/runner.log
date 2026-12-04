@@ -1,0 +1,8 @@
+Case:    078__self-dual-session-types__global-progress
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/078__self-dual-session-types__global-progress/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/078__self-dual-session-types__global-progress/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/078__self-dual-session-types__global-progress.0y92kyis
+[CONTINUE] 078__self-dual-session-types__global-progress: turn 2, 16393s remaining; preserving proof and session
+[DONE] 078__self-dual-session-types__global-progress: proved (2732s)
+[SKIP] 078__self-dual-session-types__global-progress: proved

@@ -1,0 +1,208 @@
+ 6 | // and may be used to improve Anthropic's products, including training models.
+ 7 | // You are responsible for reviewing any code suggestions before use.
+ 8 | 
+ 9 | // (c) Anthropic PBC. All rights reserved. Use is subject to the Legal Agreements outlined here: https://code.claude.com/docs/en/legal-and-compliance.
+10 | 
+11 | import{$e,ls}from"/$bunfs/root/chunk-jpsmc7x1.js";import{W}from"/$bunfs/root/chunk-3hv8vk94.js";import{CU,a}from"/$bunfs/root/chunk-pvqt3zs8.js";import{B,ke,Z}from"/$bunfs/root/chunk-p10r0273.js";import{J,t}from"/$bunfs/root/chunk-5t6qv8ck.js";import{O}from"/$bunfs/root/chunk-nc3tawny.js";import{xVo}from"/$bunfs/root/chunk-g6rgjage.js";import{$s}from"/$bunfs/root/chunk-axpqrvth.js";import{WH}from"/$bunfs/root/chunk-rdvy0tdj.js";import{YK,MO,IP,cvt,kqo,jyn,Tqo,uvt,VKr,Kei,dtt,Cqo,Vce,Tzt,Gyn,Zye,zyn,Etr,Vei,Kyn,OP,vp}from"/$bunfs/root/chunk-s6jk9hx2.js";import{Wv}from"/$bunfs/root/chunk-3pnx9h9b.js";import{Js}from"/$bunfs/root/chunk-xcpr38eq.js";import{Xo}from"/$bunfs/root/chunk-n6j6tayn.js";import{N0e}from"/$bunfs/root/chunk-wwgacfbp.js";import{ZLe,__n,ktt,_U}from"/$bunfs/root/chunk-drvk47ae.js";import{Gqr}from"/$bunfs/root/chunk-vescdwp1.js";import{Ae}from"/$bunfs/root/chunk-z68q6nzf.js";var Bwt=["CLAUDE_BG_DISPATCHER_SUBSCRIPTION_TYPE","CLAUDE_BG_DISPATCHER_RATE_LIMIT_TIER"];function LZs(e){return{...e.subs
+
+error: bubblewrap is required for subprocess env scrubbing and isolation. Install with: sudo apt-get install -y bubblewrap, set sandbox.bwrapPath in managed settings, or set CLAUDE_CODE_SUBPROCESS_ENV_SCRUB=0 to disable (loses subprocess isolation).
+      at kVo (/$bunfs/root/chunk-6wmxf3s8.js:11:7200)
+      at K (/$bunfs/root/chunk-jsq8q19b.js:11:6791)
+      at async <anonymous> (/$bunfs/root/chunk-zjzeegnm.js:25:10956)
+
+Bun v1.4.4 (Linux x64)
+ 6 | // and may be used to improve Anthropic's products, including training models.
+ 7 | // You are responsible for reviewing any code suggestions before use.
+ 8 | 
+ 9 | // (c) Anthropic PBC. All rights reserved. Use is subject to the Legal Agreements outlined here: https://code.claude.com/docs/en/legal-and-compliance.
+10 | 
+11 | import{$e,ls}from"/$bunfs/root/chunk-jpsmc7x1.js";import{W}from"/$bunfs/root/chunk-3hv8vk94.js";import{CU,a}from"/$bunfs/root/chunk-pvqt3zs8.js";import{B,ke,Z}from"/$bunfs/root/chunk-p10r0273.js";import{J,t}from"/$bunfs/root/chunk-5t6qv8ck.js";import{O}from"/$bunfs/root/chunk-nc3tawny.js";import{xVo}from"/$bunfs/root/chunk-g6rgjage.js";import{$s}from"/$bunfs/root/chunk-axpqrvth.js";import{WH}from"/$bunfs/root/chunk-rdvy0tdj.js";import{YK,MO,IP,cvt,kqo,jyn,Tqo,uvt,VKr,Kei,dtt,Cqo,Vce,Tzt,Gyn,Zye,zyn,Etr,Vei,Kyn,OP,vp}from"/$bunfs/root/chunk-s6jk9hx2.js";import{Wv}from"/$bunfs/root/chunk-3pnx9h9b.js";import{Js}from"/$bunfs/root/chunk-xcpr38eq.js";import{Xo}from"/$bunfs/root/chunk-n6j6tayn.js";import{N0e}from"/$bunfs/root/chunk-wwgacfbp.js";import{ZLe,__n,ktt,_U}from"/$bunfs/root/chunk-drvk47ae.js";import{Gqr}from"/$bunfs/root/chunk-vescdwp1.js";import{Ae}from"/$bunfs/root/chunk-z68q6nzf.js";var Bwt=["CLAUDE_BG_DISPATCHER_SUBSCRIPTION_TYPE","CLAUDE_BG_DISPATCHER_RATE_LIMIT_TIER"];function LZs(e){return{...e.subs
+
+error: bubblewrap is required for subprocess env scrubbing and isolation. Install with: sudo apt-get install -y bubblewrap, set sandbox.bwrapPath in managed settings, or set CLAUDE_CODE_SUBPROCESS_ENV_SCRUB=0 to disable (loses subprocess isolation).
+      at kVo (/$bunfs/root/chunk-6wmxf3s8.js:11:7200)
+      at K (/$bunfs/root/chunk-jsq8q19b.js:11:6791)
+      at async <anonymous> (/$bunfs/root/chunk-zjzeegnm.js:25:10956)
+
+Bun v1.4.4 (Linux x64)
+ 6 | // and may be used to improve Anthropic's products, including training models.
+ 7 | // You are responsible for reviewing any code suggestions before use.
+ 8 | 
+ 9 | // (c) Anthropic PBC. All rights reserved. Use is subject to the Legal Agreements outlined here: https://code.claude.com/docs/en/legal-and-compliance.
+10 | 
+11 | import{$e,ls}from"/$bunfs/root/chunk-jpsmc7x1.js";import{W}from"/$bunfs/root/chunk-3hv8vk94.js";import{CU,a}from"/$bunfs/root/chunk-pvqt3zs8.js";import{B,ke,Z}from"/$bunfs/root/chunk-p10r0273.js";import{J,t}from"/$bunfs/root/chunk-5t6qv8ck.js";import{O}from"/$bunfs/root/chunk-nc3tawny.js";import{xVo}from"/$bunfs/root/chunk-g6rgjage.js";import{$s}from"/$bunfs/root/chunk-axpqrvth.js";import{WH}from"/$bunfs/root/chunk-rdvy0tdj.js";import{YK,MO,IP,cvt,kqo,jyn,Tqo,uvt,VKr,Kei,dtt,Cqo,Vce,Tzt,Gyn,Zye,zyn,Etr,Vei,Kyn,OP,vp}from"/$bunfs/root/chunk-s6jk9hx2.js";import{Wv}from"/$bunfs/root/chunk-3pnx9h9b.js";import{Js}from"/$bunfs/root/chunk-xcpr38eq.js";import{Xo}from"/$bunfs/root/chunk-n6j6tayn.js";import{N0e}from"/$bunfs/root/chunk-wwgacfbp.js";import{ZLe,__n,ktt,_U}from"/$bunfs/root/chunk-drvk47ae.js";import{Gqr}from"/$bunfs/root/chunk-vescdwp1.js";import{Ae}from"/$bunfs/root/chunk-z68q6nzf.js";var Bwt=["CLAUDE_BG_DISPATCHER_SUBSCRIPTION_TYPE","CLAUDE_BG_DISPATCHER_RATE_LIMIT_TIER"];function LZs(e){return{...e.subs
+
+error: bubblewrap is required for subprocess env scrubbing and isolation. Install with: sudo apt-get install -y bubblewrap, set sandbox.bwrapPath in managed settings, or set CLAUDE_CODE_SUBPROCESS_ENV_SCRUB=0 to disable (loses subprocess isolation).
+      at kVo (/$bunfs/root/chunk-6wmxf3s8.js:11:7200)
+      at K (/$bunfs/root/chunk-jsq8q19b.js:11:6791)
+      at async <anonymous> (/$bunfs/root/chunk-zjzeegnm.js:25:10956)
+
+Bun v1.4.4 (Linux x64)
+ 6 | // and may be used to improve Anthropic's products, including training models.
+ 7 | // You are responsible for reviewing any code suggestions before use.
+ 8 | 
+ 9 | // (c) Anthropic PBC. All rights reserved. Use is subject to the Legal Agreements outlined here: https://code.claude.com/docs/en/legal-and-compliance.
+10 | 
+11 | import{$e,ls}from"/$bunfs/root/chunk-jpsmc7x1.js";import{W}from"/$bunfs/root/chunk-3hv8vk94.js";import{CU,a}from"/$bunfs/root/chunk-pvqt3zs8.js";import{B,ke,Z}from"/$bunfs/root/chunk-p10r0273.js";import{J,t}from"/$bunfs/root/chunk-5t6qv8ck.js";import{O}from"/$bunfs/root/chunk-nc3tawny.js";import{xVo}from"/$bunfs/root/chunk-g6rgjage.js";import{$s}from"/$bunfs/root/chunk-axpqrvth.js";import{WH}from"/$bunfs/root/chunk-rdvy0tdj.js";import{YK,MO,IP,cvt,kqo,jyn,Tqo,uvt,VKr,Kei,dtt,Cqo,Vce,Tzt,Gyn,Zye,zyn,Etr,Vei,Kyn,OP,vp}from"/$bunfs/root/chunk-s6jk9hx2.js";import{Wv}from"/$bunfs/root/chunk-3pnx9h9b.js";import{Js}from"/$bunfs/root/chunk-xcpr38eq.js";import{Xo}from"/$bunfs/root/chunk-n6j6tayn.js";import{N0e}from"/$bunfs/root/chunk-wwgacfbp.js";import{ZLe,__n,ktt,_U}from"/$bunfs/root/chunk-drvk47ae.js";import{Gqr}from"/$bunfs/root/chunk-vescdwp1.js";import{Ae}from"/$bunfs/root/chunk-z68q6nzf.js";var Bwt=["CLAUDE_BG_DISPATCHER_SUBSCRIPTION_TYPE","CLAUDE_BG_DISPATCHER_RATE_LIMIT_TIER"];function LZs(e){return{...e.subs
+
+error: bubblewrap is required for subprocess env scrubbing and isolation. Install with: sudo apt-get install -y bubblewrap, set sandbox.bwrapPath in managed settings, or set CLAUDE_CODE_SUBPROCESS_ENV_SCRUB=0 to disable (loses subprocess isolation).
+      at kVo (/$bunfs/root/chunk-6wmxf3s8.js:11:7200)
+      at K (/$bunfs/root/chunk-jsq8q19b.js:11:6791)
+      at async <anonymous> (/$bunfs/root/chunk-zjzeegnm.js:25:10956)
+
+Bun v1.4.4 (Linux x64)
+ 6 | // and may be used to improve Anthropic's products, including training models.
+ 7 | // You are responsible for reviewing any code suggestions before use.
+ 8 | 
+ 9 | // (c) Anthropic PBC. All rights reserved. Use is subject to the Legal Agreements outlined here: https://code.claude.com/docs/en/legal-and-compliance.
+10 | 
+11 | import{$e,ls}from"/$bunfs/root/chunk-jpsmc7x1.js";import{W}from"/$bunfs/root/chunk-3hv8vk94.js";import{CU,a}from"/$bunfs/root/chunk-pvqt3zs8.js";import{B,ke,Z}from"/$bunfs/root/chunk-p10r0273.js";import{J,t}from"/$bunfs/root/chunk-5t6qv8ck.js";import{O}from"/$bunfs/root/chunk-nc3tawny.js";import{xVo}from"/$bunfs/root/chunk-g6rgjage.js";import{$s}from"/$bunfs/root/chunk-axpqrvth.js";import{WH}from"/$bunfs/root/chunk-rdvy0tdj.js";import{YK,MO,IP,cvt,kqo,jyn,Tqo,uvt,VKr,Kei,dtt,Cqo,Vce,Tzt,Gyn,Zye,zyn,Etr,Vei,Kyn,OP,vp}from"/$bunfs/root/chunk-s6jk9hx2.js";import{Wv}from"/$bunfs/root/chunk-3pnx9h9b.js";import{Js}from"/$bunfs/root/chunk-xcpr38eq.js";import{Xo}from"/$bunfs/root/chunk-n6j6tayn.js";import{N0e}from"/$bunfs/root/chunk-wwgacfbp.js";import{ZLe,__n,ktt,_U}from"/$bunfs/root/chunk-drvk47ae.js";import{Gqr}from"/$bunfs/root/chunk-vescdwp1.js";import{Ae}from"/$bunfs/root/chunk-z68q6nzf.js";var Bwt=["CLAUDE_BG_DISPATCHER_SUBSCRIPTION_TYPE","CLAUDE_BG_DISPATCHER_RATE_LIMIT_TIER"];function LZs(e){return{...e.subs
+
+error: bubblewrap is required for subprocess env scrubbing and isolation. Install with: sudo apt-get install -y bubblewrap, set sandbox.bwrapPath in managed settings, or set CLAUDE_CODE_SUBPROCESS_ENV_SCRUB=0 to disable (loses subprocess isolation).
+      at kVo (/$bunfs/root/chunk-6wmxf3s8.js:11:7200)
+      at K (/$bunfs/root/chunk-jsq8q19b.js:11:6791)
+      at async <anonymous> (/$bunfs/root/chunk-zjzeegnm.js:25:10956)
+
+Bun v1.4.4 (Linux x64)
+ 6 | // and may be used to improve Anthropic's products, including training models.
+ 7 | // You are responsible for reviewing any code suggestions before use.
+ 8 | 
+ 9 | // (c) Anthropic PBC. All rights reserved. Use is subject to the Legal Agreements outlined here: https://code.claude.com/docs/en/legal-and-compliance.
+10 | 
+11 | import{$e,ls}from"/$bunfs/root/chunk-jpsmc7x1.js";import{W}from"/$bunfs/root/chunk-3hv8vk94.js";import{CU,a}from"/$bunfs/root/chunk-pvqt3zs8.js";import{B,ke,Z}from"/$bunfs/root/chunk-p10r0273.js";import{J,t}from"/$bunfs/root/chunk-5t6qv8ck.js";import{O}from"/$bunfs/root/chunk-nc3tawny.js";import{xVo}from"/$bunfs/root/chunk-g6rgjage.js";import{$s}from"/$bunfs/root/chunk-axpqrvth.js";import{WH}from"/$bunfs/root/chunk-rdvy0tdj.js";import{YK,MO,IP,cvt,kqo,jyn,Tqo,uvt,VKr,Kei,dtt,Cqo,Vce,Tzt,Gyn,Zye,zyn,Etr,Vei,Kyn,OP,vp}from"/$bunfs/root/chunk-s6jk9hx2.js";import{Wv}from"/$bunfs/root/chunk-3pnx9h9b.js";import{Js}from"/$bunfs/root/chunk-xcpr38eq.js";import{Xo}from"/$bunfs/root/chunk-n6j6tayn.js";import{N0e}from"/$bunfs/root/chunk-wwgacfbp.js";import{ZLe,__n,ktt,_U}from"/$bunfs/root/chunk-drvk47ae.js";import{Gqr}from"/$bunfs/root/chunk-vescdwp1.js";import{Ae}from"/$bunfs/root/chunk-z68q6nzf.js";var Bwt=["CLAUDE_BG_DISPATCHER_SUBSCRIPTION_TYPE","CLAUDE_BG_DISPATCHER_RATE_LIMIT_TIER"];function LZs(e){return{...e.subs
+
+error: bubblewrap is required for subprocess env scrubbing and isolation. Install with: sudo apt-get install -y bubblewrap, set sandbox.bwrapPath in managed settings, or set CLAUDE_CODE_SUBPROCESS_ENV_SCRUB=0 to disable (loses subprocess isolation).
+      at kVo (/$bunfs/root/chunk-6wmxf3s8.js:11:7200)
+      at K (/$bunfs/root/chunk-jsq8q19b.js:11:6791)
+      at async <anonymous> (/$bunfs/root/chunk-zjzeegnm.js:25:10956)
+
+Bun v1.4.4 (Linux x64)
+ 6 | // and may be used to improve Anthropic's products, including training models.
+ 7 | // You are responsible for reviewing any code suggestions before use.
+ 8 | 
+ 9 | // (c) Anthropic PBC. All rights reserved. Use is subject to the Legal Agreements outlined here: https://code.claude.com/docs/en/legal-and-compliance.
+10 | 
+11 | import{$e,ls}from"/$bunfs/root/chunk-jpsmc7x1.js";import{W}from"/$bunfs/root/chunk-3hv8vk94.js";import{CU,a}from"/$bunfs/root/chunk-pvqt3zs8.js";import{B,ke,Z}from"/$bunfs/root/chunk-p10r0273.js";import{J,t}from"/$bunfs/root/chunk-5t6qv8ck.js";import{O}from"/$bunfs/root/chunk-nc3tawny.js";import{xVo}from"/$bunfs/root/chunk-g6rgjage.js";import{$s}from"/$bunfs/root/chunk-axpqrvth.js";import{WH}from"/$bunfs/root/chunk-rdvy0tdj.js";import{YK,MO,IP,cvt,kqo,jyn,Tqo,uvt,VKr,Kei,dtt,Cqo,Vce,Tzt,Gyn,Zye,zyn,Etr,Vei,Kyn,OP,vp}from"/$bunfs/root/chunk-s6jk9hx2.js";import{Wv}from"/$bunfs/root/chunk-3pnx9h9b.js";import{Js}from"/$bunfs/root/chunk-xcpr38eq.js";import{Xo}from"/$bunfs/root/chunk-n6j6tayn.js";import{N0e}from"/$bunfs/root/chunk-wwgacfbp.js";import{ZLe,__n,ktt,_U}from"/$bunfs/root/chunk-drvk47ae.js";import{Gqr}from"/$bunfs/root/chunk-vescdwp1.js";import{Ae}from"/$bunfs/root/chunk-z68q6nzf.js";var Bwt=["CLAUDE_BG_DISPATCHER_SUBSCRIPTION_TYPE","CLAUDE_BG_DISPATCHER_RATE_LIMIT_TIER"];function LZs(e){return{...e.subs
+
+error: bubblewrap is required for subprocess env scrubbing and isolation. Install with: sudo apt-get install -y bubblewrap, set sandbox.bwrapPath in managed settings, or set CLAUDE_CODE_SUBPROCESS_ENV_SCRUB=0 to disable (loses subprocess isolation).
+      at kVo (/$bunfs/root/chunk-6wmxf3s8.js:11:7200)
+      at K (/$bunfs/root/chunk-jsq8q19b.js:11:6791)
+      at async <anonymous> (/$bunfs/root/chunk-zjzeegnm.js:25:10956)
+
+Bun v1.4.4 (Linux x64)
+ 6 | // and may be used to improve Anthropic's products, including training models.
+ 7 | // You are responsible for reviewing any code suggestions before use.
+ 8 | 
+ 9 | // (c) Anthropic PBC. All rights reserved. Use is subject to the Legal Agreements outlined here: https://code.claude.com/docs/en/legal-and-compliance.
+10 | 
+11 | import{$e,ls}from"/$bunfs/root/chunk-jpsmc7x1.js";import{W}from"/$bunfs/root/chunk-3hv8vk94.js";import{CU,a}from"/$bunfs/root/chunk-pvqt3zs8.js";import{B,ke,Z}from"/$bunfs/root/chunk-p10r0273.js";import{J,t}from"/$bunfs/root/chunk-5t6qv8ck.js";import{O}from"/$bunfs/root/chunk-nc3tawny.js";import{xVo}from"/$bunfs/root/chunk-g6rgjage.js";import{$s}from"/$bunfs/root/chunk-axpqrvth.js";import{WH}from"/$bunfs/root/chunk-rdvy0tdj.js";import{YK,MO,IP,cvt,kqo,jyn,Tqo,uvt,VKr,Kei,dtt,Cqo,Vce,Tzt,Gyn,Zye,zyn,Etr,Vei,Kyn,OP,vp}from"/$bunfs/root/chunk-s6jk9hx2.js";import{Wv}from"/$bunfs/root/chunk-3pnx9h9b.js";import{Js}from"/$bunfs/root/chunk-xcpr38eq.js";import{Xo}from"/$bunfs/root/chunk-n6j6tayn.js";import{N0e}from"/$bunfs/root/chunk-wwgacfbp.js";import{ZLe,__n,ktt,_U}from"/$bunfs/root/chunk-drvk47ae.js";import{Gqr}from"/$bunfs/root/chunk-vescdwp1.js";import{Ae}from"/$bunfs/root/chunk-z68q6nzf.js";var Bwt=["CLAUDE_BG_DISPATCHER_SUBSCRIPTION_TYPE","CLAUDE_BG_DISPATCHER_RATE_LIMIT_TIER"];function LZs(e){return{...e.subs
+
+error: bubblewrap is required for subprocess env scrubbing and isolation. Install with: sudo apt-get install -y bubblewrap, set sandbox.bwrapPath in managed settings, or set CLAUDE_CODE_SUBPROCESS_ENV_SCRUB=0 to disable (loses subprocess isolation).
+      at kVo (/$bunfs/root/chunk-6wmxf3s8.js:11:7200)
+      at K (/$bunfs/root/chunk-jsq8q19b.js:11:6791)
+      at async <anonymous> (/$bunfs/root/chunk-zjzeegnm.js:25:10956)
+
+Bun v1.4.4 (Linux x64)
+ 6 | // and may be used to improve Anthropic's products, including training models.
+ 7 | // You are responsible for reviewing any code suggestions before use.
+ 8 | 
+ 9 | // (c) Anthropic PBC. All rights reserved. Use is subject to the Legal Agreements outlined here: https://code.claude.com/docs/en/legal-and-compliance.
+10 | 
+11 | import{$e,ls}from"/$bunfs/root/chunk-jpsmc7x1.js";import{W}from"/$bunfs/root/chunk-3hv8vk94.js";import{CU,a}from"/$bunfs/root/chunk-pvqt3zs8.js";import{B,ke,Z}from"/$bunfs/root/chunk-p10r0273.js";import{J,t}from"/$bunfs/root/chunk-5t6qv8ck.js";import{O}from"/$bunfs/root/chunk-nc3tawny.js";import{xVo}from"/$bunfs/root/chunk-g6rgjage.js";import{$s}from"/$bunfs/root/chunk-axpqrvth.js";import{WH}from"/$bunfs/root/chunk-rdvy0tdj.js";import{YK,MO,IP,cvt,kqo,jyn,Tqo,uvt,VKr,Kei,dtt,Cqo,Vce,Tzt,Gyn,Zye,zyn,Etr,Vei,Kyn,OP,vp}from"/$bunfs/root/chunk-s6jk9hx2.js";import{Wv}from"/$bunfs/root/chunk-3pnx9h9b.js";import{Js}from"/$bunfs/root/chunk-xcpr38eq.js";import{Xo}from"/$bunfs/root/chunk-n6j6tayn.js";import{N0e}from"/$bunfs/root/chunk-wwgacfbp.js";import{ZLe,__n,ktt,_U}from"/$bunfs/root/chunk-drvk47ae.js";import{Gqr}from"/$bunfs/root/chunk-vescdwp1.js";import{Ae}from"/$bunfs/root/chunk-z68q6nzf.js";var Bwt=["CLAUDE_BG_DISPATCHER_SUBSCRIPTION_TYPE","CLAUDE_BG_DISPATCHER_RATE_LIMIT_TIER"];function LZs(e){return{...e.subs
+
+error: bubblewrap is required for subprocess env scrubbing and isolation. Install with: sudo apt-get install -y bubblewrap, set sandbox.bwrapPath in managed settings, or set CLAUDE_CODE_SUBPROCESS_ENV_SCRUB=0 to disable (loses subprocess isolation).
+      at kVo (/$bunfs/root/chunk-6wmxf3s8.js:11:7200)
+      at K (/$bunfs/root/chunk-jsq8q19b.js:11:6791)
+      at async <anonymous> (/$bunfs/root/chunk-zjzeegnm.js:25:10956)
+
+Bun v1.4.4 (Linux x64)
+ 6 | // and may be used to improve Anthropic's products, including training models.
+ 7 | // You are responsible for reviewing any code suggestions before use.
+ 8 | 
+ 9 | // (c) Anthropic PBC. All rights reserved. Use is subject to the Legal Agreements outlined here: https://code.claude.com/docs/en/legal-and-compliance.
+10 | 
+11 | import{$e,ls}from"/$bunfs/root/chunk-jpsmc7x1.js";import{W}from"/$bunfs/root/chunk-3hv8vk94.js";import{CU,a}from"/$bunfs/root/chunk-pvqt3zs8.js";import{B,ke,Z}from"/$bunfs/root/chunk-p10r0273.js";import{J,t}from"/$bunfs/root/chunk-5t6qv8ck.js";import{O}from"/$bunfs/root/chunk-nc3tawny.js";import{xVo}from"/$bunfs/root/chunk-g6rgjage.js";import{$s}from"/$bunfs/root/chunk-axpqrvth.js";import{WH}from"/$bunfs/root/chunk-rdvy0tdj.js";import{YK,MO,IP,cvt,kqo,jyn,Tqo,uvt,VKr,Kei,dtt,Cqo,Vce,Tzt,Gyn,Zye,zyn,Etr,Vei,Kyn,OP,vp}from"/$bunfs/root/chunk-s6jk9hx2.js";import{Wv}from"/$bunfs/root/chunk-3pnx9h9b.js";import{Js}from"/$bunfs/root/chunk-xcpr38eq.js";import{Xo}from"/$bunfs/root/chunk-n6j6tayn.js";import{N0e}from"/$bunfs/root/chunk-wwgacfbp.js";import{ZLe,__n,ktt,_U}from"/$bunfs/root/chunk-drvk47ae.js";import{Gqr}from"/$bunfs/root/chunk-vescdwp1.js";import{Ae}from"/$bunfs/root/chunk-z68q6nzf.js";var Bwt=["CLAUDE_BG_DISPATCHER_SUBSCRIPTION_TYPE","CLAUDE_BG_DISPATCHER_RATE_LIMIT_TIER"];function LZs(e){return{...e.subs
+
+error: bubblewrap is required for subprocess env scrubbing and isolation. Install with: sudo apt-get install -y bubblewrap, set sandbox.bwrapPath in managed settings, or set CLAUDE_CODE_SUBPROCESS_ENV_SCRUB=0 to disable (loses subprocess isolation).
+      at kVo (/$bunfs/root/chunk-6wmxf3s8.js:11:7200)
+      at K (/$bunfs/root/chunk-jsq8q19b.js:11:6791)
+      at async <anonymous> (/$bunfs/root/chunk-zjzeegnm.js:25:10956)
+
+Bun v1.4.4 (Linux x64)
+ 6 | // and may be used to improve Anthropic's products, including training models.
+ 7 | // You are responsible for reviewing any code suggestions before use.
+ 8 | 
+ 9 | // (c) Anthropic PBC. All rights reserved. Use is subject to the Legal Agreements outlined here: https://code.claude.com/docs/en/legal-and-compliance.
+10 | 
+11 | import{$e,ls}from"/$bunfs/root/chunk-jpsmc7x1.js";import{W}from"/$bunfs/root/chunk-3hv8vk94.js";import{CU,a}from"/$bunfs/root/chunk-pvqt3zs8.js";import{B,ke,Z}from"/$bunfs/root/chunk-p10r0273.js";import{J,t}from"/$bunfs/root/chunk-5t6qv8ck.js";import{O}from"/$bunfs/root/chunk-nc3tawny.js";import{xVo}from"/$bunfs/root/chunk-g6rgjage.js";import{$s}from"/$bunfs/root/chunk-axpqrvth.js";import{WH}from"/$bunfs/root/chunk-rdvy0tdj.js";import{YK,MO,IP,cvt,kqo,jyn,Tqo,uvt,VKr,Kei,dtt,Cqo,Vce,Tzt,Gyn,Zye,zyn,Etr,Vei,Kyn,OP,vp}from"/$bunfs/root/chunk-s6jk9hx2.js";import{Wv}from"/$bunfs/root/chunk-3pnx9h9b.js";import{Js}from"/$bunfs/root/chunk-xcpr38eq.js";import{Xo}from"/$bunfs/root/chunk-n6j6tayn.js";import{N0e}from"/$bunfs/root/chunk-wwgacfbp.js";import{ZLe,__n,ktt,_U}from"/$bunfs/root/chunk-drvk47ae.js";import{Gqr}from"/$bunfs/root/chunk-vescdwp1.js";import{Ae}from"/$bunfs/root/chunk-z68q6nzf.js";var Bwt=["CLAUDE_BG_DISPATCHER_SUBSCRIPTION_TYPE","CLAUDE_BG_DISPATCHER_RATE_LIMIT_TIER"];function LZs(e){return{...e.subs
+
+error: bubblewrap is required for subprocess env scrubbing and isolation. Install with: sudo apt-get install -y bubblewrap, set sandbox.bwrapPath in managed settings, or set CLAUDE_CODE_SUBPROCESS_ENV_SCRUB=0 to disable (loses subprocess isolation).
+      at kVo (/$bunfs/root/chunk-6wmxf3s8.js:11:7200)
+      at K (/$bunfs/root/chunk-jsq8q19b.js:11:6791)
+      at async <anonymous> (/$bunfs/root/chunk-zjzeegnm.js:25:10956)
+
+Bun v1.4.4 (Linux x64)
+ 6 | // and may be used to improve Anthropic's products, including training models.
+ 7 | // You are responsible for reviewing any code suggestions before use.
+ 8 | 
+ 9 | // (c) Anthropic PBC. All rights reserved. Use is subject to the Legal Agreements outlined here: https://code.claude.com/docs/en/legal-and-compliance.
+10 | 
+11 | import{$e,ls}from"/$bunfs/root/chunk-jpsmc7x1.js";import{W}from"/$bunfs/root/chunk-3hv8vk94.js";import{CU,a}from"/$bunfs/root/chunk-pvqt3zs8.js";import{B,ke,Z}from"/$bunfs/root/chunk-p10r0273.js";import{J,t}from"/$bunfs/root/chunk-5t6qv8ck.js";import{O}from"/$bunfs/root/chunk-nc3tawny.js";import{xVo}from"/$bunfs/root/chunk-g6rgjage.js";import{$s}from"/$bunfs/root/chunk-axpqrvth.js";import{WH}from"/$bunfs/root/chunk-rdvy0tdj.js";import{YK,MO,IP,cvt,kqo,jyn,Tqo,uvt,VKr,Kei,dtt,Cqo,Vce,Tzt,Gyn,Zye,zyn,Etr,Vei,Kyn,OP,vp}from"/$bunfs/root/chunk-s6jk9hx2.js";import{Wv}from"/$bunfs/root/chunk-3pnx9h9b.js";import{Js}from"/$bunfs/root/chunk-xcpr38eq.js";import{Xo}from"/$bunfs/root/chunk-n6j6tayn.js";import{N0e}from"/$bunfs/root/chunk-wwgacfbp.js";import{ZLe,__n,ktt,_U}from"/$bunfs/root/chunk-drvk47ae.js";import{Gqr}from"/$bunfs/root/chunk-vescdwp1.js";import{Ae}from"/$bunfs/root/chunk-z68q6nzf.js";var Bwt=["CLAUDE_BG_DISPATCHER_SUBSCRIPTION_TYPE","CLAUDE_BG_DISPATCHER_RATE_LIMIT_TIER"];function LZs(e){return{...e.subs
+
+error: bubblewrap is required for subprocess env scrubbing and isolation. Install with: sudo apt-get install -y bubblewrap, set sandbox.bwrapPath in managed settings, or set CLAUDE_CODE_SUBPROCESS_ENV_SCRUB=0 to disable (loses subprocess isolation).
+      at kVo (/$bunfs/root/chunk-6wmxf3s8.js:11:7200)
+      at K (/$bunfs/root/chunk-jsq8q19b.js:11:6791)
+      at async <anonymous> (/$bunfs/root/chunk-zjzeegnm.js:25:10956)
+
+Bun v1.4.4 (Linux x64)
+ 6 | // and may be used to improve Anthropic's products, including training models.
+ 7 | // You are responsible for reviewing any code suggestions before use.
+ 8 | 
+ 9 | // (c) Anthropic PBC. All rights reserved. Use is subject to the Legal Agreements outlined here: https://code.claude.com/docs/en/legal-and-compliance.
+10 | 
+11 | import{$e,ls}from"/$bunfs/root/chunk-jpsmc7x1.js";import{W}from"/$bunfs/root/chunk-3hv8vk94.js";import{CU,a}from"/$bunfs/root/chunk-pvqt3zs8.js";import{B,ke,Z}from"/$bunfs/root/chunk-p10r0273.js";import{J,t}from"/$bunfs/root/chunk-5t6qv8ck.js";import{O}from"/$bunfs/root/chunk-nc3tawny.js";import{xVo}from"/$bunfs/root/chunk-g6rgjage.js";import{$s}from"/$bunfs/root/chunk-axpqrvth.js";import{WH}from"/$bunfs/root/chunk-rdvy0tdj.js";import{YK,MO,IP,cvt,kqo,jyn,Tqo,uvt,VKr,Kei,dtt,Cqo,Vce,Tzt,Gyn,Zye,zyn,Etr,Vei,Kyn,OP,vp}from"/$bunfs/root/chunk-s6jk9hx2.js";import{Wv}from"/$bunfs/root/chunk-3pnx9h9b.js";import{Js}from"/$bunfs/root/chunk-xcpr38eq.js";import{Xo}from"/$bunfs/root/chunk-n6j6tayn.js";import{N0e}from"/$bunfs/root/chunk-wwgacfbp.js";import{ZLe,__n,ktt,_U}from"/$bunfs/root/chunk-drvk47ae.js";import{Gqr}from"/$bunfs/root/chunk-vescdwp1.js";import{Ae}from"/$bunfs/root/chunk-z68q6nzf.js";var Bwt=["CLAUDE_BG_DISPATCHER_SUBSCRIPTION_TYPE","CLAUDE_BG_DISPATCHER_RATE_LIMIT_TIER"];function LZs(e){return{...e.subs
+
+error: bubblewrap is required for subprocess env scrubbing and isolation. Install with: sudo apt-get install -y bubblewrap, set sandbox.bwrapPath in managed settings, or set CLAUDE_CODE_SUBPROCESS_ENV_SCRUB=0 to disable (loses subprocess isolation).
+      at kVo (/$bunfs/root/chunk-6wmxf3s8.js:11:7200)
+      at K (/$bunfs/root/chunk-jsq8q19b.js:11:6791)
+      at async <anonymous> (/$bunfs/root/chunk-zjzeegnm.js:25:10956)
+
+Bun v1.4.4 (Linux x64)
+ 6 | // and may be used to improve Anthropic's products, including training models.
+ 7 | // You are responsible for reviewing any code suggestions before use.
+ 8 | 
+ 9 | // (c) Anthropic PBC. All rights reserved. Use is subject to the Legal Agreements outlined here: https://code.claude.com/docs/en/legal-and-compliance.
+10 | 
+11 | import{$e,ls}from"/$bunfs/root/chunk-jpsmc7x1.js";import{W}from"/$bunfs/root/chunk-3hv8vk94.js";import{CU,a}from"/$bunfs/root/chunk-pvqt3zs8.js";import{B,ke,Z}from"/$bunfs/root/chunk-p10r0273.js";import{J,t}from"/$bunfs/root/chunk-5t6qv8ck.js";import{O}from"/$bunfs/root/chunk-nc3tawny.js";import{xVo}from"/$bunfs/root/chunk-g6rgjage.js";import{$s}from"/$bunfs/root/chunk-axpqrvth.js";import{WH}from"/$bunfs/root/chunk-rdvy0tdj.js";import{YK,MO,IP,cvt,kqo,jyn,Tqo,uvt,VKr,Kei,dtt,Cqo,Vce,Tzt,Gyn,Zye,zyn,Etr,Vei,Kyn,OP,vp}from"/$bunfs/root/chunk-s6jk9hx2.js";import{Wv}from"/$bunfs/root/chunk-3pnx9h9b.js";import{Js}from"/$bunfs/root/chunk-xcpr38eq.js";import{Xo}from"/$bunfs/root/chunk-n6j6tayn.js";import{N0e}from"/$bunfs/root/chunk-wwgacfbp.js";import{ZLe,__n,ktt,_U}from"/$bunfs/root/chunk-drvk47ae.js";import{Gqr}from"/$bunfs/root/chunk-vescdwp1.js";import{Ae}from"/$bunfs/root/chunk-z68q6nzf.js";var Bwt=["CLAUDE_BG_DISPATCHER_SUBSCRIPTION_TYPE","CLAUDE_BG_DISPATCHER_RATE_LIMIT_TIER"];function LZs(e){return{...e.subs
+
+error: bubblewrap is required for subprocess env scrubbing and isolation. Install with: sudo apt-get install -y bubblewrap, set sandbox.bwrapPath in managed settings, or set CLAUDE_CODE_SUBPROCESS_ENV_SCRUB=0 to disable (loses subprocess isolation).
+      at kVo (/$bunfs/root/chunk-6wmxf3s8.js:11:7200)
+      at K (/$bunfs/root/chunk-jsq8q19b.js:11:6791)
+      at async <anonymous> (/$bunfs/root/chunk-zjzeegnm.js:25:10956)
+
+Bun v1.4.4 (Linux x64)
+ 6 | // and may be used to improve Anthropic's products, including training models.
+ 7 | // You are responsible for reviewing any code suggestions before use.
+ 8 | 
+ 9 | // (c) Anthropic PBC. All rights reserved. Use is subject to the Legal Agreements outlined here: https://code.claude.com/docs/en/legal-and-compliance.
+10 | 
+11 | import{$e,ls}from"/$bunfs/root/chunk-jpsmc7x1.js";import{W}from"/$bunfs/root/chunk-3hv8vk94.js";import{CU,a}from"/$bunfs/root/chunk-pvqt3zs8.js";import{B,ke,Z}from"/$bunfs/root/chunk-p10r0273.js";import{J,t}from"/$bunfs/root/chunk-5t6qv8ck.js";import{O}from"/$bunfs/root/chunk-nc3tawny.js";import{xVo}from"/$bunfs/root/chunk-g6rgjage.js";import{$s}from"/$bunfs/root/chunk-axpqrvth.js";import{WH}from"/$bunfs/root/chunk-rdvy0tdj.js";import{YK,MO,IP,cvt,kqo,jyn,Tqo,uvt,VKr,Kei,dtt,Cqo,Vce,Tzt,Gyn,Zye,zyn,Etr,Vei,Kyn,OP,vp}from"/$bunfs/root/chunk-s6jk9hx2.js";import{Wv}from"/$bunfs/root/chunk-3pnx9h9b.js";import{Js}from"/$bunfs/root/chunk-xcpr38eq.js";import{Xo}from"/$bunfs/root/chunk-n6j6tayn.js";import{N0e}from"/$bunfs/root/chunk-wwgacfbp.js";import{ZLe,__n,ktt,_U}from"/$bunfs/root/chunk-drvk47ae.js";import{Gqr}from"/$bunfs/root/chunk-vescdwp1.js";import{Ae}from"/$bunfs/root/chunk-z68q6nzf.js";var Bwt=["CLAUDE_BG_DISPATCHER_SUBSCRIPTION_TYPE","CLAUDE_BG_DISPATCHER_RATE_LIMIT_TIER"];function LZs(e){return{...e.subs
+
+error: bubblewrap is required for subprocess env scrubbing and isolation. Install with: sudo apt-get install -y bubblewrap, set sandbox.bwrapPath in managed settings, or set CLAUDE_CODE_SUBPROCESS_ENV_SCRUB=0 to disable (loses subprocess isolation).
+      at kVo (/$bunfs/root/chunk-6wmxf3s8.js:11:7200)
+      at K (/$bunfs/root/chunk-jsq8q19b.js:11:6791)
+      at async <anonymous> (/$bunfs/root/chunk-zjzeegnm.js:25:10956)
+
+Bun v1.4.4 (Linux x64)
+ 6 | // and may be used to improve Anthropic's products, including training models.
+ 7 | // You are responsible for reviewing any code suggestions before use.
+ 8 | 
+ 9 | // (c) Anthropic PBC. All rights reserved. Use is subject to the Legal Agreements outlined here: https://code.claude.com/docs/en/legal-and-compliance.
+10 | 
+11 | import{$e,ls}from"/$bunfs/root/chunk-jpsmc7x1.js";import{W}from"/$bunfs/root/chunk-3hv8vk94.js";import{CU,a}from"/$bunfs/root/chunk-pvqt3zs8.js";import{B,ke,Z}from"/$bunfs/root/chunk-p10r0273.js";import{J,t}from"/$bunfs/root/chunk-5t6qv8ck.js";import{O}from"/$bunfs/root/chunk-nc3tawny.js";import{xVo}from"/$bunfs/root/chunk-g6rgjage.js";import{$s}from"/$bunfs/root/chunk-axpqrvth.js";import{WH}from"/$bunfs/root/chunk-rdvy0tdj.js";import{YK,MO,IP,cvt,kqo,jyn,Tqo,uvt,VKr,Kei,dtt,Cqo,Vce,Tzt,Gyn,Zye,zyn,Etr,Vei,Kyn,OP,vp}from"/$bunfs/root/chunk-s6jk9hx2.js";import{Wv}from"/$bunfs/root/chunk-3pnx9h9b.js";import{Js}from"/$bunfs/root/chunk-xcpr38eq.js";import{Xo}from"/$bunfs/root/chunk-n6j6tayn.js";import{N0e}from"/$bunfs/root/chunk-wwgacfbp.js";import{ZLe,__n,ktt,_U}from"/$bunfs/root/chunk-drvk47ae.js";import{Gqr}from"/$bunfs/root/chunk-vescdwp1.js";import{Ae}from"/$bunfs/root/chunk-z68q6nzf.js";var Bwt=["CLAUDE_BG_DISPATCHER_SUBSCRIPTION_TYPE","CLAUDE_BG_DISPATCHER_RATE_LIMIT_TIER"];function LZs(e){return{...e.subs
+
+error: bubblewrap is required for subprocess env scrubbing and isolation. Install with: sudo apt-get install -y bubblewrap, set sandbox.bwrapPath in managed settings, or set CLAUDE_CODE_SUBPROCESS_ENV_SCRUB=0 to disable (loses subprocess isolation).
+      at kVo (/$bunfs/root/chunk-6wmxf3s8.js:11:7200)
+      at K (/$bunfs/root/chunk-jsq8q19b.js:11:6791)
+      at async <anonymous> (/$bunfs/root/chunk-zjzeegnm.js:25:10956)
+
+Bun v1.4.4 (Linux x64)

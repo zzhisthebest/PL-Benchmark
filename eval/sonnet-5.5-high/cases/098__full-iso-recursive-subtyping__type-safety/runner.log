@@ -1,0 +1,46 @@
+Case:    098__full-iso-recursive-subtyping__type-safety
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/098__full-iso-recursive-subtyping__type-safety/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/098__full-iso-recursive-subtyping__type-safety/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/098__full-iso-recursive-subtyping__type-safety.68xo7wo3
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 2, 17992s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 3, 17984s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 4, 17975s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 5, 17967s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 6, 17959s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 7, 17951s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 8, 17943s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 9, 17934s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 10, 17926s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 11, 17918s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 12, 17909s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 13, 17901s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 14, 17893s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 15, 17885s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 16, 17876s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 17, 17868s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 18, 17860s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 19, 17851s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 20, 17843s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 21, 17835s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 22, 17826s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 23, 17818s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 24, 17809s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 25, 17801s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 26, 17793s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 27, 17784s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 28, 17776s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 29, 17768s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 30, 17760s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 31, 17752s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 32, 17743s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 33, 17735s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 34, 17727s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 35, 17719s remaining; preserving proof and session
+[CONTINUE] 098__full-iso-recursive-subtyping__type-safety: turn 36, 17711s remaining; preserving proof and session
+Case:    098__full-iso-recursive-subtyping__type-safety
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/098__full-iso-recursive-subtyping__type-safety/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/098__full-iso-recursive-subtyping__type-safety/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/098__full-iso-recursive-subtyping__type-safety.1wa7s4nf
+[DONE] 098__full-iso-recursive-subtyping__type-safety: proved (2970s)

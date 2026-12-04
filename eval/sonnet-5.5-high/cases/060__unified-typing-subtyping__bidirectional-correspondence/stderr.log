@@ -1,0 +1,3 @@
+Background tasks still running 10m after the last turn (subagent "Design proof plan for bidir_to_sub"); stopping them. Set CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=0 to wait indefinitely.
+Background tasks still running 10m after the last turn (subagent "Design proof plan for bidir_to_sub"); stopping them. Set CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=0 to wait indefinitely.
+Background tasks still running 10m after the last turn (subagent "Design plan for bidir_to_sub"); stopping them. Set CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=0 to wait indefinitely.

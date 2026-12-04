@@ -20,6 +20,7 @@ from research_axioms import AxiomPolicy, PLUGIN
 ROOT = Path(__file__).resolve().parents[1]
 CLAUDE_BINARY = Path(os.environ["PLBENCH_CLAUDE"])
 ROCQ_ROOT = Path(os.environ["PLBENCH_ROCQ"])
+SANDBOX = os.environ.get("PLBENCH_SANDBOX", "bwrap")
 OUTPUT_ROOT = ROOT / "benchmarkResults"
 WORKSPACE_ROOT = OUTPUT_ROOT / ".workspaces"
 _ACTIVE_WORKSPACES = set()
@@ -112,7 +113,6 @@ def cleanup_active_workspaces():
         cleanup_workspace(workspace)
 
 def terminate_with_cleanup(signum, _frame):
-    cleanup_active_workspaces()
     raise SystemExit(128 + signum)
 
 def install_cleanup_handlers():
@@ -120,39 +120,84 @@ def install_cleanup_handlers():
     signal.signal(signal.SIGTERM, terminate_with_cleanup)
     signal.signal(signal.SIGHUP, terminate_with_cleanup)
 
-def isolated_command(workspace, command, offline=False, harness_args=()):
-    """Give each run its own /workspace and mount only its inputs and tools."""
+def bwrap_command(mounts, masked, env, offline):
     bwrap = shutil.which("bwrap")
     if not bwrap:
         raise RuntimeError("bubblewrap (bwrap) is required for isolated runs")
-    rocq_root = ROCQ_ROOT
-    project = _RESEARCH_PROJECTS[workspace]
     args = [bwrap, "--die-with-parent", "--new-session", "--unshare-pid",
             "--unshare-ipc", "--unshare-uts", "--unshare-cgroup"]
     for directory in ("/usr", "/etc", "/bin", "/lib", "/lib64", "/sbin"):
         if Path(directory).exists():
             args += ["--ro-bind", directory, directory]
-    args += ["--setenv", "PATH", f"{rocq_root}/bin:/usr/bin:/bin"]
     if offline:
-        # Verification needs only the compiler, not model credentials or networking.
-        args += ["--unshare-net",
-                 "--setenv", "PATH", f"{rocq_root}/bin:/usr/bin:/bin",
-                 "--setenv", "HOME", str(Path.home())]
+        args += ["--unshare-net"]
     args += ["--tmpfs", "/tmp", "--tmpfs", "/mnt"]
-    if rocq_root.is_dir():
-        args += [
-            "--dir", str(rocq_root.parent),
-            "--dir", str(rocq_root),
-            "--ro-bind", str(rocq_root), str(rocq_root),
-        ]
-    args += [
-        "--bind", str(workspace), "/workspace",
-        "--proc", "/proc", "--dev", "/dev",
-        "--chdir", "/workspace",
-    ]
+    for source, target, readonly in mounts:
+        args += ["--ro-bind" if readonly else "--bind", str(source), str(target)]
+    for directory in masked:
+        args += ["--tmpfs", str(directory)]
+    for name, value in env.items():
+        args += ["--setenv", name, value]
+    return args + ["--proc", "/proc", "--dev", "/dev", "--chdir", "/workspace"]
+
+def docker_command(name, mounts, masked, env, offline, interactive):
+    args = ["docker", "run", "--rm", "--pull=never", "--name", name,
+            "--user", f"{os.getuid()}:{os.getgid()}", "--workdir", "/workspace",
+            "--read-only", "--tmpfs", "/tmp:rw,nosuid,nodev,exec,mode=1777",
+            "--cap-drop", "ALL", "--security-opt", "no-new-privileges",
+            "--network", "none" if offline else "bridge", "--log-driver", "none"]
+    if interactive:
+        args += ["--interactive"]
+    for source, target, readonly in mounts:
+        args += ["--mount", f"type=bind,source={source},target={target}" + (",readonly" if readonly else "")]
+    for directory in masked:
+        args += ["--tmpfs", f"{directory}:ro"]
+    for key, value in env.items():
+        args += ["--env", f"{key}={value}"]
+    return args + [os.environ["PLBENCH_DOCKER_IMAGE"]]
+
+def run_isolated(workspace, command, *, offline=False, mounts=(), env=None,
+                 input=None, auth_token=None, **kwargs):
+    """Give each invocation its own workspace and mount only its inputs and tools."""
+    if auth_token:
+        # Claude reads the token from a pipe so neither prompt tools nor their
+        # subprocesses inherit it as an environment variable or a file.
+        if "\n" in auth_token or "\r" in auth_token:
+            raise ValueError("The Claude subscription token must fit on one line")
+        input = auth_token + "\n" + input
+        command = ["/bin/bash", "-c", 'IFS= read -r token || exit 1\n'
+                   'exec 3< <(printf "%s\\n" "$token")\nunset token\n'
+                   'export CLAUDE_CODE_OAUTH_TOKEN_FILE_DESCRIPTOR=3\nexec "$@"',
+                   "plbench-claude", *command]
+    project = _RESEARCH_PROJECTS[workspace]
+    bindings = [(workspace, "/workspace", False), (ROCQ_ROOT, ROCQ_ROOT, True)]
     if project:
-        args += project.mounts(workspace)
-    return args + list(harness_args) + command
+        bindings.extend((workspace / path, Path("/workspace") / path, True)
+                        for path in project.read_only_paths())
+    bindings.extend(mounts)
+    masked = []
+    if os.environ.get("PLBENCH_ROCQ_DEPS"):
+        # Build-time packages enter the case only through its staged .rocq-deps.
+        contributed = ROCQ_ROOT / "lib/coq/user-contrib"
+        build_paths = [contributed / name for name in ("Autosubst", "OLlibs", "RecordUpdate", "TLC")]
+        build_paths.append(ROCQ_ROOT / ".opam-switch")
+        masked = [path for path in build_paths if path.is_dir()]
+    settings = {"PATH": f"{ROCQ_ROOT}/bin:/usr/bin:/bin", "HOME": "/tmp"} | (env or {})
+    if SANDBOX == "bwrap":
+        args = bwrap_command(bindings, masked, settings, offline)
+        return subprocess.run(args + command, input=input, env={}, **kwargs)
+    if SANDBOX != "docker":
+        raise ValueError(f"Unknown sandbox: {SANDBOX}")
+
+    name = f"plbench-{workspace.name}"
+    args = docker_command(name, bindings, masked, settings, offline, input is not None)
+    try:
+        return subprocess.run(args + command, input=input, **kwargs)
+    except BaseException:
+        # Killing the attached Docker CLI does not stop the container itself.
+        subprocess.run(["docker", "rm", "-f", name], stdout=subprocess.DEVNULL,
+                       stderr=subprocess.DEVNULL, timeout=15, check=False)
+        raise
 
 def new_workspace(problem):
     WORKSPACE_ROOT.mkdir(parents=True, exist_ok=True)
@@ -174,34 +219,39 @@ def prepare_workspace(benchmark, problem):
 
 def verify_isolation(workspace):
     """Fail closed if the private namespace exposes repository data."""
-    probe = isolated_command(workspace, [
+    probe = run_isolated(workspace, [
         "/bin/bash", "-c",
         "test -f /workspace/Task.v && "
         "test -f /workspace/card.md && "
+        "test ! -w /workspace/Task.v.orig && "
+        "test ! -w /workspace/card.md && "
         f"test ! -e {shlex.quote(str(ROOT))} && "
         f"test ! -e {shlex.quote(str(WORKSPACE_ROOT))} && "
         f"test ! -e {shlex.quote(str(Path.home() / '.claude'))} && "
         f"test ! -e {shlex.quote(str(Path.home() / '.codex'))} && "
         "touch /workspace/.isolation-write-test"
-    ])
-    subprocess.run(probe, check=True, stdout=subprocess.DEVNULL,
-                   stderr=subprocess.PIPE, text=True)
+    ], offline=True, capture_output=True, text=True, timeout=30)
+    if probe.returncode:
+        raise SystemExit(f"Sandbox preflight: {SANDBOX} isolation check failed\n{probe.stderr}")
     (workspace / ".isolation-write-test").unlink()
 
 class ClaudeHarness:
+    binary_mount = (CLAUDE_BINARY, "/mnt/claude", True)
+    home = "/mnt/claude-home"
+
     @staticmethod
     def prepare(workspace):
         private_agent_home(workspace).mkdir(mode=0o700)
 
-    @staticmethod
-    def sandbox_args(workspace):
-        mount = "/mnt/claude-home"
-        return [
-            "--ro-bind", str(CLAUDE_BINARY), "/mnt/claude",
-            "--dir", mount, "--bind", str(private_agent_home(workspace)), mount,
-            "--setenv", "HOME", mount, "--setenv", "CLAUDE_CONFIG_DIR", mount,
-            "--setenv", "DISABLE_AUTOUPDATER", "1",
-        ]
+    def run(self, workspace, command, card, timeout, token):
+        return run_isolated(
+            workspace, command, input=card, capture_output=True, text=True, timeout=timeout,
+            mounts=(self.binary_mount, (private_agent_home(workspace), self.home, False)),
+            env={"HOME": self.home, "CLAUDE_CONFIG_DIR": self.home, "DISABLE_AUTOUPDATER": "1",
+                 "CLAUDE_CODE_SUBPROCESS_ENV_SCRUB": "0",
+                 "CLAUDE_CODE_EFFORT_LEVEL": os.environ["CLAUDE_CODE_EFFORT_LEVEL"]},
+            auth_token=token,
+        )
 
     @staticmethod
     def command(session_id):
@@ -225,20 +275,59 @@ class ClaudeHarness:
 CLAUDE = ClaudeHarness()
 
 
+def claude_auth(deadline):
+    token = os.environ.get("CLAUDE_CODE_OAUTH_TOKEN")
+    if token:
+        return token, float("inf")
+    if os.environ.get("PLBENCH_USE_CLAUDE_LOGIN") != "1":
+        raise SystemExit("Set CLAUDE_CODE_OAUTH_TOKEN or select the stored Claude login.")
+
+    config = os.environ.get("CLAUDE_SECURESTORAGE_CONFIG_DIR", os.environ.get("CLAUDE_CONFIG_DIR"))
+    credentials = (Path(config) if config else Path.home() / ".claude") / ".credentials.json"
+
+    def read_login():
+        try:
+            oauth = json.loads(credentials.read_text())["claudeAiOauth"]
+            return oauth["accessToken"], oauth["expiresAt"] / 1000 - time.time()
+        except (OSError, KeyError, TypeError, ValueError):
+            raise SystemExit("The stored Claude subscription login is unavailable.") from None
+
+    with (WORKSPACE_ROOT / ".claude-auth-refresh.lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        token, lifetime = read_login()
+        if lifetime <= 120 and time.monotonic() < deadline:
+            # Let the native CLI renew its login. Only the access token enters a case sandbox.
+            env = {key: os.environ[key] for key in ("HOME", "PATH", "CLAUDE_CONFIG_DIR",
+                   "CLAUDE_SECURESTORAGE_CONFIG_DIR") if key in os.environ}
+            try:
+                subprocess.run([
+                    str(CLAUDE_BINARY), "--setting-sources", "", "--strict-mcp-config", "--mcp-config",
+                    '{"mcpServers":{}}', "--disable-slash-commands", "--tools", "",
+                    "--no-session-persistence", "--model", "claude-haiku-5-5", "--effort", "low",
+                    "-p", "Reply with OK.",
+                ], cwd="/tmp", env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                   timeout=min(45, max(1, deadline - time.monotonic())), check=False)
+            except subprocess.TimeoutExpired:
+                pass
+            token, lifetime = read_login()
+        if not token or lifetime <= 60:
+            raise SystemExit("Claude Code could not renew the stored subscription login.")
+        return token, lifetime - 60
+
+
 def run_agent(problem, workspace, timeout, trace_dir, session_id=None,
               harness=CLAUDE):
     """Run one agent invocation with the card as its only input text."""
     card = (workspace / "card.md").read_text()
     command = harness.command(session_id)
-    sandbox_args = harness.sandbox_args(workspace)
     start = time.monotonic()
+    token, auth_window = claude_auth(start + timeout)
+    remaining = timeout - (time.monotonic() - start)
+    if remaining <= 0:
+        return {"exit": "timeout", "returncode": None, "elapsed": time.monotonic() - start,
+                "metrics": _empty_metrics(), "session_id": session_id}
     try:
-        process = subprocess.run(
-            isolated_command(workspace, command, harness_args=sandbox_args), input=card,
-            capture_output=True, text=True, cwd=workspace, timeout=timeout,
-            env={k: os.environ[k] for k in ("CLAUDE_CODE_OAUTH_TOKEN", "CLAUDE_CODE_EFFORT_LEVEL")
-                 } | {"CLAUDE_CODE_SUBPROCESS_ENV_SCRUB": "1", "PATH": "/usr/bin:/bin"},
-        )
+        process = harness.run(workspace, command, card, min(remaining, auth_window), token)
         stdout, stderr = process.stdout, process.stderr
         exit_status, returncode = "ok", process.returncode
     except subprocess.TimeoutExpired as exc:
@@ -247,8 +336,7 @@ def run_agent(problem, workspace, timeout, trace_dir, session_id=None,
             stdout = stdout.decode(errors="replace")
         if isinstance(stderr, bytes):
             stderr = stderr.decode(errors="replace")
-        exit_status, returncode = "timeout", None
-    token = os.environ["CLAUDE_CODE_OAUTH_TOKEN"]
+        exit_status, returncode = ("reauth" if auth_window < remaining else "timeout"), None
     stdout, stderr = (s.replace(token, "[REDACTED]") for s in (stdout, stderr))
     _save_trace(trace_dir, problem, stdout)
     with (trace_dir / f"{problem}.stderr.log").open("a") as stream:
@@ -299,7 +387,7 @@ def run_until_done(problem, workspace, timeout, trace_dir, harness=CLAUDE):
         if compiled:
             raw.update(exit="ok", returncode=0)
             break
-        if raw["returncode"] == 0 and not session_id:
+        if (raw["returncode"] == 0 or raw["exit"] == "reauth") and not session_id:
             # Never silently replace an existing conversation with a fresh one.
             raw["returncode"] = 1
             print(f"[ERROR] {problem}: no session ID to resume", flush=True)
@@ -340,14 +428,16 @@ def compile_research(project, source, timeout=300, *, preflight=False):
                 if line.strip() not in {"CheckTargets.v", "./CheckTargets.v"}
             ))
         policy = getattr(project, "axiom_policy", None)
-        checker_args = []
+        checker_mounts = ()
+        checker_env = {}
         if policy and not preflight:
             nonce = policy.nonce()
             (workspace / "Task.v").write_text(policy.instrument(source, nonce))
-            checker_args = ["--ro-bind", str(PLUGIN), "/checker", "--setenv", "OCAMLPATH", "/checker"]
-        built = subprocess.run(
-            isolated_command(workspace, ["make", "-s"], offline=True, harness_args=checker_args),
-            capture_output=True, text=True, cwd=workspace, timeout=timeout, env={},
+            checker_mounts = ((PLUGIN, "/checker", True),)
+            checker_env = {"OCAMLPATH": "/checker"}
+        built = run_isolated(
+            workspace, ["make", "-s"], offline=True, mounts=checker_mounts, env=checker_env,
+            capture_output=True, text=True, timeout=timeout,
         )
         if policy and not built.returncode:
             if preflight:
@@ -429,6 +519,11 @@ def main(parser, args, harness=CLAUDE):
         workspace = prepare()
         try:
             check_sandbox(workspace, min(300, args.timeout))
+            cli = run_isolated(workspace, ["/mnt/claude", "--version"], offline=True,
+                               mounts=(harness.binary_mount,), capture_output=True,
+                               text=True, timeout=30)
+            if cli.returncode:
+                raise SystemExit(f"Sandbox preflight: Claude Code could not start\n{cli.stderr}")
             print(f"[OK] {args.benchmark}: sandbox preflight passed")
         finally:
             cleanup_workspace(workspace)

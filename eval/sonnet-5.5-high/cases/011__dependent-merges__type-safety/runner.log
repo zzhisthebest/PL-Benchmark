@@ -1,0 +1,8 @@
+Case:    011__dependent-merges__type-safety
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/011__dependent-merges__type-safety/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/011__dependent-merges__type-safety/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/011__dependent-merges__type-safety.fxnwrx5z
+[DONE] 011__dependent-merges__type-safety: proved (1202s)
+[SKIP] 011__dependent-merges__type-safety: proved
+[SKIP] 011__dependent-merges__type-safety: proved

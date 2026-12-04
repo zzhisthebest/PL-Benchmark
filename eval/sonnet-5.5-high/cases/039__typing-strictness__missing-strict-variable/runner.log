@@ -1,0 +1,7 @@
+Case:    039__typing-strictness__missing-strict-variable
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/039__typing-strictness__missing-strict-variable/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/039__typing-strictness__missing-strict-variable/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/039__typing-strictness__missing-strict-variable.v_s5atct
+[DONE] 039__typing-strictness__missing-strict-variable: proved (1288s)
+[SKIP] 039__typing-strictness__missing-strict-variable: proved

@@ -1,0 +1,8 @@
+Case:    031__local-contextual-typing__decidability
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/031__local-contextual-typing__decidability/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/031__local-contextual-typing__decidability/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/031__local-contextual-typing__decidability.6r6ceuv5
+[DONE] 031__local-contextual-typing__decidability: proved (1099s)
+[SKIP] 031__local-contextual-typing__decidability: proved
+[SKIP] 031__local-contextual-typing__decidability: proved

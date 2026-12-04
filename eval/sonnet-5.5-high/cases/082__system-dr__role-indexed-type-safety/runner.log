@@ -1,0 +1,8 @@
+Case:    082__system-dr__role-indexed-type-safety
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/082__system-dr__role-indexed-type-safety/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/082__system-dr__role-indexed-type-safety/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/082__system-dr__role-indexed-type-safety.2yw64xu2
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 2, 16823s remaining; preserving proof and session
+[DONE] 082__system-dr__role-indexed-type-safety: proved (3502s)
+[SKIP] 082__system-dr__role-indexed-type-safety: proved

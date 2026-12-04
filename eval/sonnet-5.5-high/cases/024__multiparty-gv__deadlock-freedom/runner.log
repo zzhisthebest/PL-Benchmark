@@ -1,0 +1,8 @@
+Case:    024__multiparty-gv__deadlock-freedom
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/024__multiparty-gv__deadlock-freedom/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/024__multiparty-gv__deadlock-freedom/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/024__multiparty-gv__deadlock-freedom.xz5f82bl
+[DONE] 024__multiparty-gv__deadlock-freedom: proved (3320s)
+[SKIP] 024__multiparty-gv__deadlock-freedom: proved
+[SKIP] 024__multiparty-gv__deadlock-freedom: proved

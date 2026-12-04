@@ -1,0 +1,1 @@
+Background tasks still running 10m after the last turn (subagent "Module Sb: aworklist_subst lemmas", shell "/tmp/sb/pre.sh 139 100; /tmp/sb/pre.sh 158 100; /tmp/sb/pre."); stopping them. Set CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=0 to wait indefinitely.

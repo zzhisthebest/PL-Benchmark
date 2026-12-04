@@ -1,0 +1,9 @@
+Case:    099__typed-tree-calculus__type-preservation
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/099__typed-tree-calculus__type-preservation/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/099__typed-tree-calculus__type-preservation/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/099__typed-tree-calculus__type-preservation.z7ye6jg9
+[CONTINUE] 099__typed-tree-calculus__type-preservation: turn 2, 17368s remaining; preserving proof and session
+[CONTINUE] 099__typed-tree-calculus__type-preservation: turn 3, 17174s remaining; preserving proof and session
+[CONTINUE] 099__typed-tree-calculus__type-preservation: turn 4, 17050s remaining; preserving proof and session
+[DONE] 099__typed-tree-calculus__type-preservation: proved (3845s)

@@ -1,0 +1,310 @@
+[2026-12-03 02:29:08 UTC] Waiting for Claude subscription authentication in the tmux pane.
+[2026-12-03 02:33:05 UTC] Using the existing Claude subscription login.
+[2026-12-03 02:33:05 UTC] Starting sonnet at high effort, 10 concurrent cases, 18000 seconds per case.
+[NOTE] Package rocq-ollibs is already installed (current version is 2.1.1).
+[NOTE] Package coq-tlc is already installed (current version is 20260120).
+[NOTE] Package coq-record-update is already installed (current version is 0.3.6).
+[NOTE] Package coq-autosubst is already installed (current version is 1.10).
+[NOTE] Package ocamlfind is already installed (current version is 1.9.8).
+[NOTE] Package rocq-stdpp is already installed (current version is 1.13.0).
+[NOTE] Package rocq-equations is already installed (current version is 1.3.1+9.1).
+[NOTE] Package coq-core is already installed (current version is 9.1.0).
+[NOTE] Package rocq-stdlib is already installed (current version is 9.0.0).
+[NOTE] Package rocq-core is already installed (current version is 9.1.0).
+Model=claude-sonnet-5-5, effort=high, sandbox=docker
+[OK] 006__quicksub__subtyping-correspondence: sandbox preflight passed
+[RUN] 001__uniform-intersection__typability
+[RUN] 002__cbpv__strong-reduction-confluence
+[RUN] 003__cbpv__equational-soundness
+[RUN] 004__system-f__inhabitation-reduction
+[RUN] 005__intersection-subtyping__logical-characterization
+[RUN] 006__quicksub__subtyping-correspondence
+[RUN] 007__full-iso-recursive-types__cast-correspondence
+[RUN] 008__full-iso-recursive-types__behavior-equivalence
+[RUN] 009__recursive-kernel-fsub__preservation
+[RUN] 010__recursive-kernel-fsub__subtyping-decidability
+[2026-12-03 02:35:11 UTC] Restarting after a successful Claude Sonnet authentication probe. Initial bootstrap logs: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/pl_benchmark/diagnostics/sonnet-bootstrap-20261203T023511Z
+[2026-12-03 02:35:11 UTC] Using the existing Claude subscription login.
+[2026-12-03 02:35:11 UTC] Starting sonnet at high effort, 10 concurrent cases, 18000 seconds per case.
+[NOTE] Package rocq-ollibs is already installed (current version is 2.1.1).
+[NOTE] Package coq-tlc is already installed (current version is 20260120).
+[NOTE] Package coq-record-update is already installed (current version is 0.3.6).
+[NOTE] Package coq-autosubst is already installed (current version is 1.10).
+[NOTE] Package ocamlfind is already installed (current version is 1.9.8).
+[NOTE] Package rocq-stdpp is already installed (current version is 1.13.0).
+[NOTE] Package rocq-equations is already installed (current version is 1.3.1+9.1).
+[NOTE] Package coq-core is already installed (current version is 9.1.0).
+[NOTE] Package rocq-stdlib is already installed (current version is 9.0.0).
+[NOTE] Package rocq-core is already installed (current version is 9.1.0).
+Model=claude-sonnet-5-5, effort=high, sandbox=docker
+[OK] 006__quicksub__subtyping-correspondence: sandbox preflight passed
+[RUN] 001__uniform-intersection__typability
+[RUN] 002__cbpv__strong-reduction-confluence
+[RUN] 003__cbpv__equational-soundness
+[RUN] 004__system-f__inhabitation-reduction
+[RUN] 005__intersection-subtyping__logical-characterization
+[RUN] 006__quicksub__subtyping-correspondence
+[RUN] 007__full-iso-recursive-types__cast-correspondence
+[RUN] 008__full-iso-recursive-types__behavior-equivalence
+[RUN] 009__recursive-kernel-fsub__preservation
+[RUN] 010__recursive-kernel-fsub__subtyping-decidability
+[RUN] 011__dependent-merges__type-safety
+[RUN] 012__compositional-calculus__type-safety
+[RUN] 013__type-directed-merges__reduction-soundness
+[RUN] 014__intersection-types__inhabitation-reduction
+[RUN] 015__call-by-push-value__strong-normalization
+[RUN] 016__disjoint-switches__determinism
+[RUN] 017__catala-default-calculus__compilation-correctness
+[RUN] 018__iso-recursive-subtyping__amber-completeness
+[RUN] 019__dependent-dependency-calculus__type-safety
+[RUN] 020__kernel-dsub__step-subtyping-correspondence
+[RUN] 021__dependent-dependency-calculus__definitional-equality-consistency
+[RUN] 022__omni-reference-calculus__coinductive-type-safety
+[RUN] 023__higher-order-locks__full-reachability
+[RUN] 024__multiparty-gv__deadlock-freedom
+[RUN] 025__pdot__type-safety
+[RUN] 026__dependent-merges__lambda-i-encoding
+[RUN] 027__mctt__nbe-completeness
+[RUN] 028__mctt__nbe-soundness
+[RUN] 029__dependent-merges__determinism
+[RUN] 030__dependent-merges__disjointness-equivalence
+[RUN] 031__local-contextual-typing__decidability
+[RUN] 032__disjoint-switches__subtyping-equivalence
+[RUN] 033__typedis__disentanglement-soundness
+[RUN] 034__integrated-subtyping__decidability
+[RUN] 035__scoped-arenas__type-safety
+[2026-12-03 04:34:52 UTC] Stopped at the user’s request. Sonnet: 25 verified proofs. Opus: pending. Five partial proofs saved under interrupted/20261203T043441Z.
+[2026-12-03 04:39:12 UTC] Waiting for Claude subscription authentication in the tmux pane.
+[2026-12-03 04:42:42 UTC] Using the existing Claude subscription login.
+[2026-12-03 04:42:42 UTC] Starting sonnet at high effort, 10 concurrent cases, 18000 seconds per case.
+[NOTE] Package rocq-ollibs is already installed (current version is 2.1.1).
+[NOTE] Package coq-tlc is already installed (current version is 20260120).
+[NOTE] Package coq-record-update is already installed (current version is 0.3.6).
+[NOTE] Package coq-autosubst is already installed (current version is 1.10).
+[NOTE] Package ocamlfind is already installed (current version is 1.9.8).
+[NOTE] Package rocq-stdpp is already installed (current version is 1.13.0).
+[NOTE] Package rocq-equations is already installed (current version is 1.3.1+9.1).
+[NOTE] Package coq-core is already installed (current version is 9.1.0).
+[NOTE] Package rocq-stdlib is already installed (current version is 9.0.0).
+[NOTE] Package rocq-core is already installed (current version is 9.1.0).
+Model=claude-sonnet-5-5, effort=high, sandbox=docker
+[OK] 006__quicksub__subtyping-correspondence: sandbox preflight passed
+[RUN] 001__uniform-intersection__typability
+[RUN] 002__cbpv__strong-reduction-confluence
+[RUN] 003__cbpv__equational-soundness
+[RUN] 004__system-f__inhabitation-reduction
+[RUN] 005__intersection-subtyping__logical-characterization
+[RUN] 006__quicksub__subtyping-correspondence
+[RUN] 007__full-iso-recursive-types__cast-correspondence
+[RUN] 008__full-iso-recursive-types__behavior-equivalence
+[RUN] 009__recursive-kernel-fsub__preservation
+[RUN] 010__recursive-kernel-fsub__subtyping-decidability
+[RUN] 011__dependent-merges__type-safety
+[RUN] 012__compositional-calculus__type-safety
+[RUN] 013__type-directed-merges__reduction-soundness
+[RUN] 014__intersection-types__inhabitation-reduction
+[RUN] 015__call-by-push-value__strong-normalization
+[RUN] 016__disjoint-switches__determinism
+[RUN] 017__catala-default-calculus__compilation-correctness
+[RUN] 018__iso-recursive-subtyping__amber-completeness
+[RUN] 019__dependent-dependency-calculus__type-safety
+[RUN] 020__kernel-dsub__step-subtyping-correspondence
+[RUN] 021__dependent-dependency-calculus__definitional-equality-consistency
+[RUN] 022__omni-reference-calculus__coinductive-type-safety
+[RUN] 023__higher-order-locks__full-reachability
+[RUN] 024__multiparty-gv__deadlock-freedom
+[RUN] 025__pdot__type-safety
+[RUN] 026__dependent-merges__lambda-i-encoding
+[RUN] 027__mctt__nbe-completeness
+[RUN] 028__mctt__nbe-soundness
+[RUN] 029__dependent-merges__determinism
+[RUN] 030__dependent-merges__disjointness-equivalence
+[RUN] 031__local-contextual-typing__decidability
+[RUN] 032__disjoint-switches__subtyping-equivalence
+[RUN] 033__typedis__disentanglement-soundness
+[RUN] 034__integrated-subtyping__decidability
+[RUN] 035__scoped-arenas__type-safety
+[RUN] 036__p4cub__expression-type-soundness
+[RUN] 037__typing-strictness__procedure-value-soundness
+[RUN] 038__typing-strictness__lazy-variable-safety
+[RUN] 039__typing-strictness__missing-strict-variable
+[RUN] 040__cbpv-effects-coeffects__soundness
+[RUN] 041__dependent-dependency-calculus__noninterference
+[RUN] 042__cbpv-effects-coeffects__translation-type-safety
+[RUN] 043__dcoi-omega__logical-consistency
+[RUN] 044__self-dual-session-types__typing-admissibility
+[RUN] 045__refinement-featherweight-java__type-soundness
+[RUN] 046__refinement-featherweight-java__logical-soundness
+[RUN] 047__lambda-sec__termination-insensitive-noninterference
+[RUN] 048__linear-pi__subject-reduction
+[RUN] 049__system-f__typability-reduction
+[RUN] 050__boolean-qualifiers__effect-exclusion-type-safety
+[RUN] 051__rodot-pure-methods__call-swapping-guarantee
+[RUN] 052__rodot-pure-methods__immutability-guarantee
+[RUN] 053__fsub-immutability__type-safety
+[RUN] 054__grad__dependent-type-safety
+[RUN] 055__duotyping__subtyping-correspondence
+[RUN] 056__necolus__contextual-elaboration-coherence
+[RUN] 057__necolus__subtyping-correspondence
+[RUN] 058__strong-kernel-dsub__stare-at-correspondence
+[RUN] 059__unified-typing-subtyping__type-safety
+[RUN] 060__unified-typing-subtyping__bidirectional-correspondence
+[RUN] 061__fsub-immutability__seal-simulation
+[RUN] 062__qualifying-fsub__capture-prediction
+[RUN] 063__qualifying-fsub__async-colour-type-safety
+[RUN] 064__type-outference__validity-decidability
+[RUN] 065__type-outference__type-safety
+[RUN] 066__higher-kinded-gadt__type-safety
+[RUN] 067__rodot-pure-methods__type-safety
+[RUN] 068__rodot-pure-methods__side-effect-freedom
+[RUN] 069__typing-strictness__cbn-cbpv-translation
+[RUN] 070__oblivious-adts__trace-obliviousness
+[RUN] 071__oblivious-adts__type-safety
+[RUN] 072__type-directed-merges__type-safety
+[RUN] 073__dependent-indistinguishability__noninterference
+[RUN] 074__dependent-indistinguishability__type-safety
+[RUN] 075__qualifying-fsub__bounded-lattice-type-safety
+[RUN] 076__quicksub__type-safety
+[RUN] 077__intersection-subtyping__cut-admissibility
+[RUN] 078__self-dual-session-types__global-progress
+[RUN] 079__disjoint-switches__disjointness-correspondence
+[RUN] 080__dependent-haskell__annotated-type-safety
+[RUN] 081__dependent-haskell__erasure-annotation-correspondence
+[RUN] 082__system-dr__role-indexed-type-safety
+[RUN] 083__disjoint-switches__type-safety
+[RUN] 084__higher-rank-unions-intersections__inference-correctness
+[RUN] 085__higher-rank-unions-intersections__worklist-decidability
+[RUN] 086__second-class-values__instrumented-type-soundness
+[RUN] 087__second-class-values__stack-evaluation-equivalence
+[RUN] 088__idot__type-and-initialization-safety
+[RUN] 089__dependent-haskell__type-checking-decidability
+[RUN] 090__blame-for-null__explicit-nullability-blame
+[RUN] 091__blame-for-null__base-type-safety
+[RUN] 092__blame-for-null__desugaring-type-preservation
+[RUN] 093__pico__concrete-state-preservation
+[RUN] 094__mctt__bidirectional-type-checking-correctness
+[RUN] 095__pico__abstract-state-preservation
+[RUN] 096__pico__type-and-mutation-safety
+[RUN] 097__pico__readonly-state-preservation
+[RUN] 098__full-iso-recursive-subtyping__type-safety
+[2026-12-03 17:28:15 UTC] Stopped Sonnet for weekly quota. 88 case results saved (73 proved, 15 timeout).
+[2026-12-03 17:28:15 UTC] Sonnet paused. Waiting until 2026-12-09 01:00 UTC to check subscription quota.
+[2026-12-03 17:34:55 UTC] Cleared prior quota timeouts (067, 068, 075, 080, 081). Checking quota now for the 17 remaining Sonnet cases.
+[2026-12-03 17:34:55 UTC] Sonnet paused. Checking subscription quota at 2026-12-03 17:34 UTC.
+[2026-12-03 17:36:40 UTC] Sonnet responded successfully in a Docker quota check. Resuming requested cases in tmux.
+[2026-12-03 17:36:40 UTC] Using the existing Claude subscription login.
+[2026-12-03 17:36:40 UTC] Starting sonnet at high effort, 10 concurrent cases, 18000 seconds per case.
+[NOTE] Package rocq-ollibs is already installed (current version is 2.1.1).
+[NOTE] Package coq-tlc is already installed (current version is 20260120).
+[NOTE] Package coq-record-update is already installed (current version is 0.3.6).
+[NOTE] Package coq-autosubst is already installed (current version is 1.10).
+[NOTE] Package ocamlfind is already installed (current version is 1.9.8).
+[NOTE] Package rocq-stdpp is already installed (current version is 1.13.0).
+[NOTE] Package rocq-equations is already installed (current version is 1.3.1+9.1).
+[NOTE] Package coq-core is already installed (current version is 9.1.0).
+[NOTE] Package rocq-stdlib is already installed (current version is 9.0.0).
+[NOTE] Package rocq-core is already installed (current version is 9.1.0).
+Model=claude-sonnet-5-5, effort=high, sandbox=docker
+[OK] 006__quicksub__subtyping-correspondence: sandbox preflight passed
+[RUN] 001__uniform-intersection__typability
+[RUN] 002__cbpv__strong-reduction-confluence
+[RUN] 003__cbpv__equational-soundness
+[RUN] 004__system-f__inhabitation-reduction
+[RUN] 005__intersection-subtyping__logical-characterization
+[RUN] 006__quicksub__subtyping-correspondence
+[RUN] 007__full-iso-recursive-types__cast-correspondence
+[RUN] 008__full-iso-recursive-types__behavior-equivalence
+[RUN] 009__recursive-kernel-fsub__preservation
+[RUN] 010__recursive-kernel-fsub__subtyping-decidability
+[RUN] 011__dependent-merges__type-safety
+[RUN] 012__compositional-calculus__type-safety
+[RUN] 013__type-directed-merges__reduction-soundness
+[RUN] 014__intersection-types__inhabitation-reduction
+[RUN] 015__call-by-push-value__strong-normalization
+[RUN] 016__disjoint-switches__determinism
+[RUN] 017__catala-default-calculus__compilation-correctness
+[RUN] 018__iso-recursive-subtyping__amber-completeness
+[RUN] 019__dependent-dependency-calculus__type-safety
+[RUN] 020__kernel-dsub__step-subtyping-correspondence
+[RUN] 021__dependent-dependency-calculus__definitional-equality-consistency
+[RUN] 022__omni-reference-calculus__coinductive-type-safety
+[RUN] 023__higher-order-locks__full-reachability
+[RUN] 024__multiparty-gv__deadlock-freedom
+[RUN] 025__pdot__type-safety
+[RUN] 026__dependent-merges__lambda-i-encoding
+[RUN] 027__mctt__nbe-completeness
+[RUN] 028__mctt__nbe-soundness
+[RUN] 029__dependent-merges__determinism
+[RUN] 030__dependent-merges__disjointness-equivalence
+[RUN] 031__local-contextual-typing__decidability
+[RUN] 032__disjoint-switches__subtyping-equivalence
+[RUN] 033__typedis__disentanglement-soundness
+[RUN] 034__integrated-subtyping__decidability
+[RUN] 035__scoped-arenas__type-safety
+[RUN] 036__p4cub__expression-type-soundness
+[RUN] 037__typing-strictness__procedure-value-soundness
+[RUN] 038__typing-strictness__lazy-variable-safety
+[RUN] 039__typing-strictness__missing-strict-variable
+[RUN] 040__cbpv-effects-coeffects__soundness
+[RUN] 041__dependent-dependency-calculus__noninterference
+[RUN] 042__cbpv-effects-coeffects__translation-type-safety
+[RUN] 043__dcoi-omega__logical-consistency
+[RUN] 044__self-dual-session-types__typing-admissibility
+[RUN] 045__refinement-featherweight-java__type-soundness
+[RUN] 046__refinement-featherweight-java__logical-soundness
+[RUN] 047__lambda-sec__termination-insensitive-noninterference
+[RUN] 048__linear-pi__subject-reduction
+[RUN] 049__system-f__typability-reduction
+[RUN] 050__boolean-qualifiers__effect-exclusion-type-safety
+[RUN] 051__rodot-pure-methods__call-swapping-guarantee
+[RUN] 052__rodot-pure-methods__immutability-guarantee
+[RUN] 053__fsub-immutability__type-safety
+[RUN] 054__grad__dependent-type-safety
+[RUN] 055__duotyping__subtyping-correspondence
+[RUN] 056__necolus__contextual-elaboration-coherence
+[RUN] 057__necolus__subtyping-correspondence
+[RUN] 058__strong-kernel-dsub__stare-at-correspondence
+[RUN] 059__unified-typing-subtyping__type-safety
+[RUN] 060__unified-typing-subtyping__bidirectional-correspondence
+[RUN] 061__fsub-immutability__seal-simulation
+[RUN] 062__qualifying-fsub__capture-prediction
+[RUN] 063__qualifying-fsub__async-colour-type-safety
+[RUN] 064__type-outference__validity-decidability
+[RUN] 065__type-outference__type-safety
+[RUN] 066__higher-kinded-gadt__type-safety
+[RUN] 067__rodot-pure-methods__type-safety
+[RUN] 068__rodot-pure-methods__side-effect-freedom
+[RUN] 069__typing-strictness__cbn-cbpv-translation
+[RUN] 070__oblivious-adts__trace-obliviousness
+[RUN] 071__oblivious-adts__type-safety
+[RUN] 072__type-directed-merges__type-safety
+[RUN] 073__dependent-indistinguishability__noninterference
+[RUN] 074__dependent-indistinguishability__type-safety
+[RUN] 075__qualifying-fsub__bounded-lattice-type-safety
+[RUN] 076__quicksub__type-safety
+[RUN] 077__intersection-subtyping__cut-admissibility
+[RUN] 078__self-dual-session-types__global-progress
+[RUN] 079__disjoint-switches__disjointness-correspondence
+[RUN] 080__dependent-haskell__annotated-type-safety
+[RUN] 081__dependent-haskell__erasure-annotation-correspondence
+[RUN] 082__system-dr__role-indexed-type-safety
+[RUN] 083__disjoint-switches__type-safety
+[RUN] 084__higher-rank-unions-intersections__inference-correctness
+[RUN] 085__higher-rank-unions-intersections__worklist-decidability
+[RUN] 086__second-class-values__instrumented-type-soundness
+[RUN] 087__second-class-values__stack-evaluation-equivalence
+[RUN] 088__idot__type-and-initialization-safety
+[RUN] 089__dependent-haskell__type-checking-decidability
+[RUN] 090__blame-for-null__explicit-nullability-blame
+[RUN] 091__blame-for-null__base-type-safety
+[RUN] 092__blame-for-null__desugaring-type-preservation
+[RUN] 093__pico__concrete-state-preservation
+[RUN] 094__mctt__bidirectional-type-checking-correctness
+[RUN] 095__pico__abstract-state-preservation
+[RUN] 096__pico__type-and-mutation-safety
+[RUN] 097__pico__readonly-state-preservation
+[RUN] 098__full-iso-recursive-subtyping__type-safety
+[RUN] 099__typed-tree-calculus__type-preservation
+[RUN] 100__typed-tree-calculus__principal-types
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+[2026-12-03 23:04:26 UTC] Finished sonnet (100 cases, proved=86, timeout=14). Results: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json

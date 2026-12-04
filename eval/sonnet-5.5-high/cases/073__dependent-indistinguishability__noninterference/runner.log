@@ -1,0 +1,7 @@
+Case:    073__dependent-indistinguishability__noninterference
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/073__dependent-indistinguishability__noninterference/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/073__dependent-indistinguishability__noninterference/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/073__dependent-indistinguishability__noninterference.bn380z05
+[DONE] 073__dependent-indistinguishability__noninterference: proved (3148s)
+[SKIP] 073__dependent-indistinguishability__noninterference: proved

@@ -1,0 +1,8 @@
+Case:    005__intersection-subtyping__logical-characterization
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/005__intersection-subtyping__logical-characterization/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/005__intersection-subtyping__logical-characterization/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/005__intersection-subtyping__logical-characterization.rxmsdy9v
+[DONE] 005__intersection-subtyping__logical-characterization: proved (137s)
+[SKIP] 005__intersection-subtyping__logical-characterization: proved
+[SKIP] 005__intersection-subtyping__logical-characterization: proved

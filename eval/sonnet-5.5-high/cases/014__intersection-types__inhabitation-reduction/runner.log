@@ -1,0 +1,8 @@
+Case:    014__intersection-types__inhabitation-reduction
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/014__intersection-types__inhabitation-reduction/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/014__intersection-types__inhabitation-reduction/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/014__intersection-types__inhabitation-reduction.vdk2usa0
+[DONE] 014__intersection-types__inhabitation-reduction: proved (2449s)
+[SKIP] 014__intersection-types__inhabitation-reduction: proved
+[SKIP] 014__intersection-types__inhabitation-reduction: proved

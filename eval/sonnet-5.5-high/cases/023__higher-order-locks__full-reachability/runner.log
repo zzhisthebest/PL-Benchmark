@@ -1,0 +1,8 @@
+Case:    023__higher-order-locks__full-reachability
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/023__higher-order-locks__full-reachability/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/023__higher-order-locks__full-reachability/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/023__higher-order-locks__full-reachability.jm8q3ju3
+[DONE] 023__higher-order-locks__full-reachability: proved (3194s)
+[SKIP] 023__higher-order-locks__full-reachability: proved
+[SKIP] 023__higher-order-locks__full-reachability: proved

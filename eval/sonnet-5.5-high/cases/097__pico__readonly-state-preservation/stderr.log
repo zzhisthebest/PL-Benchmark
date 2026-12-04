@@ -1,0 +1,6 @@
+docker: Error response from daemon: Conflict. The container name "/plbench-097__pico__readonly-state-preservation.h0u43_1_" is already in use by container "1eeea7e2255cfddef0c6755e435c90c87d5c89118f647ab8651007cbfa0c556f". You have to remove (or rename) that container to be able to reuse that name.
+
+Run 'docker run --help' for more information
+docker: Error response from daemon: Conflict. The container name "/plbench-097__pico__readonly-state-preservation.h0u43_1_" is already in use by container "1eeea7e2255cfddef0c6755e435c90c87d5c89118f647ab8651007cbfa0c556f". You have to remove (or rename) that container to be able to reuse that name.
+
+Run 'docker run --help' for more information

@@ -1,0 +1,25 @@
+Case:    010__recursive-kernel-fsub__subtyping-decidability
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/010__recursive-kernel-fsub__subtyping-decidability/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/010__recursive-kernel-fsub__subtyping-decidability/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/010__recursive-kernel-fsub__subtyping-decidability.iujn7vu6
+[CONTINUE] 010__recursive-kernel-fsub__subtyping-decidability: turn 2, 17997s remaining; preserving proof and session
+[CONTINUE] 010__recursive-kernel-fsub__subtyping-decidability: turn 3, 17994s remaining; preserving proof and session
+[CONTINUE] 010__recursive-kernel-fsub__subtyping-decidability: turn 4, 17991s remaining; preserving proof and session
+[CONTINUE] 010__recursive-kernel-fsub__subtyping-decidability: turn 5, 17988s remaining; preserving proof and session
+[CONTINUE] 010__recursive-kernel-fsub__subtyping-decidability: turn 6, 17985s remaining; preserving proof and session
+[CONTINUE] 010__recursive-kernel-fsub__subtyping-decidability: turn 7, 17982s remaining; preserving proof and session
+[CONTINUE] 010__recursive-kernel-fsub__subtyping-decidability: turn 8, 17979s remaining; preserving proof and session
+[CONTINUE] 010__recursive-kernel-fsub__subtyping-decidability: turn 9, 17976s remaining; preserving proof and session
+[CONTINUE] 010__recursive-kernel-fsub__subtyping-decidability: turn 10, 17973s remaining; preserving proof and session
+[CONTINUE] 010__recursive-kernel-fsub__subtyping-decidability: turn 11, 17969s remaining; preserving proof and session
+[CONTINUE] 010__recursive-kernel-fsub__subtyping-decidability: turn 12, 17966s remaining; preserving proof and session
+[CONTINUE] 010__recursive-kernel-fsub__subtyping-decidability: turn 13, 17963s remaining; preserving proof and session
+[CONTINUE] 010__recursive-kernel-fsub__subtyping-decidability: turn 14, 17960s remaining; preserving proof and session
+[CONTINUE] 010__recursive-kernel-fsub__subtyping-decidability: turn 15, 17957s remaining; preserving proof and session
+[CONTINUE] 010__recursive-kernel-fsub__subtyping-decidability: turn 16, 17954s remaining; preserving proof and session
+[CONTINUE] 010__recursive-kernel-fsub__subtyping-decidability: turn 17, 17951s remaining; preserving proof and session
+[CONTINUE] 010__recursive-kernel-fsub__subtyping-decidability: turn 18, 17948s remaining; preserving proof and session
+[CONTINUE] 010__recursive-kernel-fsub__subtyping-decidability: turn 19, 17945s remaining; preserving proof and session
+[CONTINUE] 010__recursive-kernel-fsub__subtyping-decidability: turn 20, 17942s remaining; preserving proof and session
+[CONTINUE] 010__recursive-kernel-fsub__subtyping-decidability: turn 21, 17938s remaining; preserving proof and session

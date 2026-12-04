@@ -1,0 +1,8 @@
+Case:    002__cbpv__strong-reduction-confluence
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/002__cbpv__strong-reduction-confluence/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/002__cbpv__strong-reduction-confluence/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/002__cbpv__strong-reduction-confluence.ism02w3i
+[DONE] 002__cbpv__strong-reduction-confluence: proved (538s)
+[SKIP] 002__cbpv__strong-reduction-confluence: proved
+[SKIP] 002__cbpv__strong-reduction-confluence: proved

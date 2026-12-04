@@ -1,0 +1,19 @@
+Case:    060__unified-typing-subtyping__bidirectional-correspondence
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/060__unified-typing-subtyping__bidirectional-correspondence/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/060__unified-typing-subtyping__bidirectional-correspondence/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/060__unified-typing-subtyping__bidirectional-correspondence.yc84u03j
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 2, 16638s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 3, 16217s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 4, 15889s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 5, 15871s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 6, 15840s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 7, 15774s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 8, 15763s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 9, 15755s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 10, 15709s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 11, 14083s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 12, 13469s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 13, 12489s remaining; preserving proof and session
+[DONE] 060__unified-typing-subtyping__bidirectional-correspondence: proved (6075s)
+[SKIP] 060__unified-typing-subtyping__bidirectional-correspondence: proved

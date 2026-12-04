@@ -1,0 +1,10 @@
+Case:    064__type-outference__validity-decidability
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/064__type-outference__validity-decidability/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/064__type-outference__validity-decidability/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/064__type-outference__validity-decidability.kyjmc06q
+[CONTINUE] 064__type-outference__validity-decidability: turn 2, 16585s remaining; preserving proof and session
+[CONTINUE] 064__type-outference__validity-decidability: turn 3, 16575s remaining; preserving proof and session
+[CONTINUE] 064__type-outference__validity-decidability: turn 4, 16563s remaining; preserving proof and session
+[DONE] 064__type-outference__validity-decidability: proved (4684s)
+[SKIP] 064__type-outference__validity-decidability: proved
