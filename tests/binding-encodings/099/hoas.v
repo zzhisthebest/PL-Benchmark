@@ -1,6 +1,15 @@
 From Stdlib Require Import Arith Bool Lia.
 From Triage Require Import types subtypes.
 Fail Check Syntax.Q.
+Example nested_fork_body f : Body f ->
+  Body (fun a => All (fun b => Funty a (Funty b (f (Fork a b))))).
+Proof.
+  intro F. apply body2_all, body2_fun; [apply body2_first|].
+  apply body2_fun; [apply body2_second|].
+  apply body2_apply; [exact F|].
+  apply body2_fork; [apply body2_first|apply body2_second].
+Qed.
+Print Assumptions nested_fork_body.
 Example capture :
  subtype (All (fun a=>All (fun _=>a))) (All (fun _=>Var 7)).
 Proof. exact (sub_inst (fun a=>All (fun _=>a)) (Var 7) (body_const_binder _ body_id)). Qed.

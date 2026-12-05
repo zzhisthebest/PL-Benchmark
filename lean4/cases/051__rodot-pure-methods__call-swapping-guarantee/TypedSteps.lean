@@ -10,7 +10,7 @@ def readRef (md : mode) (g : ctx) (e : renv) (fs : stack) (t₀ t₂ r₁ r₂ :
   | .mode_viewpoint_adaptation_same => t₂ = objRef r₁ r₂
   | .mode_viewpoint_adapt_mutability => ∃ strip cap,
       ty_incap md g objctx_empty e t₃ strip ∧ ty_capbnd md typ_refcap_mutability g objctx_empty e t₃ cap ∧
-      ty_stack md g e (typ_and strip (adaptCap w cap)) fs t₀ ∧ t₂ = objRef r₁ (typ_and strip (adaptCap w cap))
+      ty_stack md g e (typ_and strip (adaptCap w cap)) fs t₀ ∧ t₂ = objRef r₁ (adaptCap w cap)
 def locObj (md : mode) (r : typ) :=
   match mode_refcaps' md with
   | .mode_refcaps_none => objRef r typ_top

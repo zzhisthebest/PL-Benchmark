@@ -111,11 +111,13 @@ Inductive dtyping : dir -> env -> trm -> trm -> Prop :=
       alpha a a1 -> alpha b b1 -> dtyping dir G a1 b1 -> dtyping dir G a b
 with dwf : env -> Prop :=
   | dwf_nil : dwf empty
-  | dwf_cons : forall G x e A,
+  | dwf_cons : forall G x e A e0 A0,
       fresh x G ->
       dtyping chk G e [#A#] ->
       dtyping chk G A trm_star ->
-      dwf (extend G x (bind_sub [#e#] [#A#])).
+      alpha [#e#] e0 ->
+      alpha [#A#] A0 ->
+      dwf (extend G x (bind_sub e0 A0)).
 
 Theorem sub_to_bidir : forall G e1 e2 A,
   sub G e1 e2 A ->

@@ -95,6 +95,9 @@ Parameter names : exp -> atoms.
 Parameter binder_names : binder -> atoms.
 Parameter open_type : nat -> typ -> exp -> exp.
 Parameter under_type : nat -> typ -> binder -> binder.
+Parameter open_type_run : forall k U b u,
+  (forall j, open_type j U u = u) ->
+  open_type k U (run b u) = run (under_type k U b) u.
 Parameter replace : atom -> exp -> exp -> exp.
 Parameter under_replace : atom -> exp -> binder -> binder.
 Parameter e_var_b : nat -> exp.
@@ -402,6 +405,18 @@ Fixpoint replace (x:atom) (u:exp) (e:raw) : raw := match e with
  end.
 Definition under_replace x u (b:binder):=replace x u b.
 Definition run (b:binder) (u:exp) := fill 0 u b.
+Local Lemma open_type_fill : forall b p k U u,
+  (forall j, open_type j U u = u) ->
+  open_type k U (fill p u b) = fill p u (open_type k U b).
+Proof.
+  induction b; intros; simpl; try reflexivity; try solve [f_equal; eauto].
+  repeat destruct lt_eq_lt_dec; simpl; auto.
+  destruct s; simpl; auto.
+Qed.
+Lemma open_type_run k U b u :
+  (forall j, open_type j U u = u) ->
+  open_type k U (run b u) = run (under_type k U b) u.
+Proof. apply open_type_fill. Qed.
 Definition abstract x (e:exp) := close 0 x e.
 Definition bind (f:exp->exp) := let x:=proj1_sig (atom_fresh (names (f e_top))) in abstract x (f (e_var_f x)).
 Definition Body (f:exp->exp) := exists b,forall u,f u=run b u.

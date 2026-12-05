@@ -185,6 +185,51 @@ Parameter view_False : view (a_False ) = v_False .
 Parameter view_If : forall (a:tm) (b0:tm) (b1:tm), view (a_If a b0 b1) = v_If a b0 b1.
 Parameter context_If : forall (a:tm -> tm) (b0:tm -> tm) (b1:tm -> tm), Body a -> Body b0 -> Body b1 -> Body (fun u=>a_If (a u) (b0 u) (b1 u)).
 Parameter replace : atom -> tm -> tm -> tm.
+Parameter scoped : nat -> tm -> Prop.
+Parameter free_names : tm -> atoms.
+Parameter scoped_view : forall k t, scoped k t <-> match view t with
+| v_TyUnit => True
+| v_TmUnit => True
+| v_Pi psi A B => scoped k A /\ (forall z, scoped k (B (a_Var_f z)))
+| v_Abs psi A a => scoped k A /\ (forall z, scoped k (a (a_Var_f z)))
+| v_App a psi b => scoped k a /\ scoped k b
+| v_Type s => True
+| v_Var_b i => i < k
+| v_Var_f x => True
+| v_CEq psi a b psi0 A => scoped k a /\ scoped k b /\ scoped k A
+| v_Refl => True
+| v_Transp a b => scoped k a /\ scoped k b
+| v_T psi A => scoped k A
+| v_Box psi a => scoped k a
+| v_Unbox psi a => scoped k a
+| v_SSigma psi A B => scoped k A /\ (forall z, scoped k (B (a_Var_f z)))
+| v_SPair a psi b => scoped k a /\ scoped k b
+| v_Proj1 psi a => scoped k a
+| v_Proj2 psi a => scoped k a
+| v_Bool => True
+| v_True => True
+| v_False => True
+| v_If a b0 b1 => scoped k a /\ scoped k b0 /\ scoped k b1
+end.
+Parameter free_names_variable : forall x, free_names (a_Var_f x) = singleton x.
+Parameter free_names_unit : free_names a_TmUnit = empty.
+Parameter free_names_true : free_names a_True = empty.
+Parameter replace_variable : forall x y u,
+  replace x u (a_Var_f y) = if Atom.eq_dec y x then u else a_Var_f y.
+Parameter replace_bool : forall x u, replace x u a_Bool = a_Bool.
+Parameter replace_true : forall x u, replace x u a_True = a_True.
+Parameter replace_Pi : forall x y q A e u,
+  x <> y -> scoped 0 e -> scoped 0 u -> ~ AtomSetImpl.In y (free_names u) ->
+  replace x u (a_Pi q A (fun v => replace y v e)) =
+    a_Pi q (replace x u A) (fun v => replace y v (replace x u e)).
+Parameter replace_Abs : forall x y q A e u,
+  x <> y -> scoped 0 e -> scoped 0 u -> ~ AtomSetImpl.In y (free_names u) ->
+  replace x u (a_Abs q A (fun v => replace y v e)) =
+    a_Abs q (replace x u A) (fun v => replace y v (replace x u e)).
+Parameter replace_SSigma : forall x y q A e u,
+  x <> y -> scoped 0 e -> scoped 0 u -> ~ AtomSetImpl.In y (free_names u) ->
+  replace x u (a_SSigma q A (fun v => replace y v e)) =
+    a_SSigma q (replace x u A) (fun v => replace y v (replace x u e)).
 Parameter body_template : forall f, Body f <-> exists x t, forall u,f u=replace x u t.
 Parameter fresh_eta : forall f g, Body f -> Body g -> exists L:atoms,
  forall x, ~ AtomSetImpl.In x L -> f (a_Var_f x)=g (a_Var_f x) -> forall u,f u=g u.
@@ -577,5 +622,214 @@ Lemma body_head : forall f, Body f -> (forall u,f u=u) \/ (forall u v,head (view
 Proof.
  intros f [w Hw]; destruct w; try solve [right; intros u v; rewrite (Hw u); rewrite (Hw v); reflexivity].
  destruct i; [left; exact Hw|right; intros u v; rewrite (Hw u); rewrite (Hw v); reflexivity].
+Qed.
+
+Fixpoint scoped (k:nat) (t:raw) : Prop := match t with
+| r_TyUnit => True
+| r_TmUnit => True
+| r_Pi psi A B => scoped k A /\ scoped (S k) B
+| r_Abs psi A a => scoped k A /\ scoped (S k) a
+| r_App a psi b => scoped k a /\ scoped k b
+| r_Type s => True
+| r_Var_b i => i < k
+| r_Var_f x => True
+| r_CEq psi a b psi0 A => scoped k a /\ scoped k b /\ scoped k A
+| r_Refl => True
+| r_Transp a b => scoped k a /\ scoped k b
+| r_T psi A => scoped k A
+| r_Box psi a => scoped k a
+| r_Unbox psi a => scoped k a
+| r_SSigma psi A B => scoped k A /\ scoped (S k) B
+| r_SPair a psi b => scoped k a /\ scoped k b
+| r_Proj1 psi a => scoped k a
+| r_Proj2 psi a => scoped k a
+| r_Bool => True
+| r_True => True
+| r_False => True
+| r_If a b0 b1 => scoped k a /\ scoped k b0 /\ scoped k b1
+end.
+Definition free_names := fv.
+Lemma free_names_variable x : free_names (a_Var_f x) = singleton x.
+Proof. reflexivity. Qed.
+Lemma free_names_unit : free_names a_TmUnit = empty.
+Proof. reflexivity. Qed.
+Lemma free_names_true : free_names a_True = empty.
+Proof. reflexivity. Qed.
+
+Lemma replace_variable x y u :
+  replace x u (a_Var_f y) = if Atom.eq_dec y x then u else a_Var_f y.
+Proof.
+  unfold replace, a_Var_f. simpl. destruct (Atom.eq_dec y x); reflexivity.
+Qed.
+
+Lemma replace_bool : forall x u, replace x u a_Bool = a_Bool.
+Proof. reflexivity. Qed.
+Lemma replace_true : forall x u, replace x u a_True = a_True.
+Proof. reflexivity. Qed.
+
+Local Lemma scoped_open_name e : forall d k x, d <= k ->
+  scoped (S k) e <-> scoped k (opening d (a_Var_f x) e).
+Proof.
+  induction e; intros d k z H; simpl; try reflexivity.
+  all: repeat match goal with
+    | H : forall d k x, d <= k -> _ <-> _ |- context [scoped ?j (opening ?i (a_Var_f ?x) _)] =>
+        progress rewrite <- (H i j x) by lia
+    end; try reflexivity.
+  destruct (i <? d) eqn:E.
+  - apply Nat.ltb_lt in E. simpl. split; lia.
+  - apply Nat.ltb_ge in E. destruct (i =? d) eqn:D; simpl.
+    + apply Nat.eqb_eq in D. split; intros; auto; lia.
+    + apply Nat.eqb_neq in D. split; lia.
+Qed.
+Local Lemma scoped_body_open k b :
+  scoped (S k) b <-> forall x, scoped k (inst b (a_Var_f x)).
+Proof.
+  split.
+  - intros H x. apply (scoped_open_name b 0 k x); [lia|exact H].
+  - intro H. destruct (atom_fresh empty) as [x _].
+    apply (scoped_open_name b 0 k x); [lia|apply H].
+Qed.
+Lemma scoped_view k t : scoped k t <-> match view t with
+| v_TyUnit => True
+| v_TmUnit => True
+| v_Pi psi A B => scoped k A /\ (forall z, scoped k (B (a_Var_f z)))
+| v_Abs psi A a => scoped k A /\ (forall z, scoped k (a (a_Var_f z)))
+| v_App a psi b => scoped k a /\ scoped k b
+| v_Type s => True
+| v_Var_b i => i < k
+| v_Var_f x => True
+| v_CEq psi a b psi0 A => scoped k a /\ scoped k b /\ scoped k A
+| v_Refl => True
+| v_Transp a b => scoped k a /\ scoped k b
+| v_T psi A => scoped k A
+| v_Box psi a => scoped k a
+| v_Unbox psi a => scoped k a
+| v_SSigma psi A B => scoped k A /\ (forall z, scoped k (B (a_Var_f z)))
+| v_SPair a psi b => scoped k a /\ scoped k b
+| v_Proj1 psi a => scoped k a
+| v_Proj2 psi a => scoped k a
+| v_Bool => True
+| v_True => True
+| v_False => True
+| v_If a b0 b1 => scoped k a /\ scoped k b0 /\ scoped k b1
+end.
+Proof. destruct t; simpl; try reflexivity; now rewrite scoped_body_open. Qed.
+
+Local Lemma close_avoids_name e : forall k x,
+  ~ AtomSetImpl.In x (fv e) -> closing k x e = weaken k e.
+Proof.
+  induction e; intros; simpl in *; try reflexivity;
+    try solve [f_equal; match goal with IH : forall _ _, _ -> _ = _ |- _ => apply IH; fsetdec end].
+  destruct (Atom.eq_dec x x0); [subst; exfalso; fsetdec|reflexivity].
+Qed.
+
+Local Lemma scoped_mono e : forall i j, i <= j -> scoped i e -> scoped j e.
+Proof.
+  induction e; intros; simpl in *; try lia; intuition eauto with arith.
+Qed.
+Local Lemma weaken_scoped e : forall k, scoped k e -> weaken k e = e.
+Proof.
+  induction e; intros; simpl in *; try reflexivity;
+    try solve [f_equal; intuition eauto].
+  assert ((i <? k) = true) as E by now apply Nat.ltb_lt.
+  now rewrite E.
+Qed.
+
+Local Lemma close_below k i x : i < k ->
+  closing k x (r_Var_b i) = r_Var_b i.
+Proof.
+  intro H. cbn [closing]. assert ((i <? k) = true) by now apply Nat.ltb_lt.
+  now rewrite H0.
+Qed.
+Local Lemma open_below k i u : i < k ->
+  opening k u (r_Var_b i) = r_Var_b i.
+Proof.
+  intro H. cbn [opening]. assert ((i <? k) = true) by now apply Nat.ltb_lt.
+  now rewrite H0.
+Qed.
+Local Lemma open_here k u : opening k u (r_Var_b k) = u.
+Proof. cbn [opening]. rewrite Nat.ltb_irrefl. now rewrite Nat.eqb_refl. Qed.
+Local Lemma close_named k x : closing k x (r_Var_f x) = r_Var_b k.
+Proof.
+  change ((if Atom.eq_dec x x then r_Var_b k else r_Var_f x) = r_Var_b k).
+  destruct (Atom.eq_dec x x) as [E|E]; [reflexivity|contradiction].
+Qed.
+Local Lemma close_other k x y : y <> x -> closing k x (r_Var_f y) = r_Var_f y.
+Proof.
+  intro D.
+  change ((if Atom.eq_dec y x then r_Var_b k else r_Var_f y) = r_Var_f y).
+  destruct (Atom.eq_dec y x) as [E|E]; [contradiction|reflexivity].
+Qed.
+Local Lemma open_named k u x : opening k u (r_Var_f x) = r_Var_f x.
+Proof. reflexivity. Qed.
+
+Local Lemma open_under_close e : forall k x y u,
+  x <> y -> scoped k e -> scoped 0 u -> ~ AtomSetImpl.In y (fv u) ->
+  opening (S k) u (closing (S k) x (closing k y e)) =
+    closing k y (opening k u (closing k x e)).
+Proof.
+  induction e; intros k z y u D C U F; try reflexivity.
+  all: try solve [simpl in *; f_equal; intuition eauto].
+  - change (i < k) in C.
+    assert (i < S k) as J by lia.
+    rewrite (close_below k i y C).
+    rewrite (close_below (S k) i z J).
+    rewrite (close_below k i z C).
+    rewrite (open_below (S k) i u J).
+    rewrite (open_below k i u C).
+    symmetry. exact (close_below k i y C).
+  - destruct (Atom.eq_dec x y) as [->|Hxy].
+    + assert (k < S k) as J by lia.
+      assert (y <> z) as R by congruence.
+      rewrite (close_named k y).
+      rewrite (close_below (S k) k z J).
+      rewrite (open_below (S k) k u J).
+      rewrite (close_other k z y R).
+      rewrite open_named.
+      symmetry. apply close_named.
+    + destruct (Atom.eq_dec x z) as [->|Hxz].
+      * rewrite (close_other k y z D).
+        repeat rewrite close_named.
+        repeat rewrite open_here.
+        rewrite (close_avoids_name u k y F).
+        symmetry. apply weaken_scoped. eapply scoped_mono; [|exact U]. lia.
+      * rewrite (close_other k y x Hxy).
+        rewrite (close_other (S k) z x Hxz).
+        rewrite (close_other k z x Hxz).
+        repeat rewrite open_named.
+        symmetry. exact (close_other k y x Hxy).
+Qed.
+
+Lemma replace_Pi x y q A e u :
+  x <> y -> scoped 0 e -> scoped 0 u -> ~ AtomSetImpl.In y (free_names u) ->
+  replace x u (a_Pi q A (fun v => replace y v e)) =
+    a_Pi q (replace x u A) (fun v => replace y v (replace x u e)).
+Proof.
+  intros. unfold replace, a_Pi.
+  change (quote_body (fun v => opening 0 v (closing 0 y e))) with (quote_body (inst (closing 0 y e))).
+  rewrite !quote_inst.
+  simpl. f_equal. now apply open_under_close.
+Qed.
+
+Lemma replace_Abs x y q A e u :
+  x <> y -> scoped 0 e -> scoped 0 u -> ~ AtomSetImpl.In y (free_names u) ->
+  replace x u (a_Abs q A (fun v => replace y v e)) =
+    a_Abs q (replace x u A) (fun v => replace y v (replace x u e)).
+Proof.
+  intros. unfold replace, a_Abs.
+  change (quote_body (fun v => opening 0 v (closing 0 y e))) with (quote_body (inst (closing 0 y e))).
+  rewrite !quote_inst.
+  simpl. f_equal. now apply open_under_close.
+Qed.
+
+Lemma replace_SSigma x y q A e u :
+  x <> y -> scoped 0 e -> scoped 0 u -> ~ AtomSetImpl.In y (free_names u) ->
+  replace x u (a_SSigma q A (fun v => replace y v e)) =
+    a_SSigma q (replace x u A) (fun v => replace y v (replace x u e)).
+Proof.
+  intros. unfold replace, a_SSigma.
+  change (quote_body (fun v => opening 0 v (closing 0 y e))) with (quote_body (inst (closing 0 y e))).
+  rewrite !quote_inst.
+  simpl. f_equal. now apply open_under_close.
 Qed.
 End Syntax.

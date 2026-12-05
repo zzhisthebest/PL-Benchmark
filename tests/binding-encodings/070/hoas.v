@@ -1,8 +1,22 @@
 From oadt Require Import lang_oadt.base lang_oadt.syntax lang_oadt.semantics lang_oadt.typing.
 Require Import Task.
+From Stdlib Require Import Strings.String Lia.
 Fail Check Syntax.raw.
 Fail Check Syntax.at_depth.
 Fail Check (EBVar 0 : binder).
+
+Local Open Scope string_scope.
+Example nested_constant_body_ignores_outer_argument :
+  run (abstract_atom "a" (ELet EUnitV (abstract_atom "b" (ELit false)))) (EBoxedLit true) =
+    ELet EUnitV (abstract_atom "b" (ELit false)).
+Proof.
+  rewrite open_template_ELet, open_template_EUnitV, under_abstract.
+  - now rewrite open_template_ELit.
+  - discriminate.
+  - rewrite scoped_view, view_ELit. exact I.
+  - rewrite name_bound_boxed_lit. simpl. lia.
+Qed.
+Print Assumptions nested_constant_body_ignores_outer_argument.
 
 Definition ident := bind (fun u=>u).
 Definition unit_val := bind (fun _=> EUnitV).

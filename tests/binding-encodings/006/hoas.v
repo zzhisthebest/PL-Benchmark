@@ -2,6 +2,16 @@ Require Import Metalib.Metatheory Rules.
 Import Core Core.Syntax.
 Fail Check Core.Syntax.Q.
 
+Example one_fresh_sample f g x :
+  Body f -> Body g -> fresh (All f) <= x -> fresh (All g) <= x ->
+  f (Var x) = g (Var x) -> All f = All g.
+Proof.
+  intros F G Hf Hg E. apply all_ext; intro u.
+  rewrite <- (replace_fresh_open f x F Hf u), <- (replace_fresh_open g x G Hg u), E.
+  reflexivity.
+Qed.
+Print Assumptions one_fresh_sample.
+
 Example identity_mu : type (typ_mu (fun x=>x)).
 Proof. apply type_mu with (L:={}); [apply body_id|intros; constructor]. Qed.
 

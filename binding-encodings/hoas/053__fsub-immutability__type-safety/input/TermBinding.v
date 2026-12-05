@@ -197,6 +197,37 @@ Parameter body_id : Body (fun u=>u).
 Parameter size : exp -> nat.
 Parameter rsize : rec_comp -> nat.
 Parameter from_atom : atom -> exp -> exp -> exp.
+Parameter scoped : nat -> exp -> Prop.
+Parameter scoped_record : nat -> rec_comp -> Prop.
+Parameter free_names : exp -> atoms.
+Parameter free_names_ref : forall l, free_names (exp_ref l) = {}.
+Parameter free_names_seal : forall e, free_names (exp_seal e) = free_names e.
+Parameter free_names_empty : free_names (exp_record rec_empty) = {}.
+Parameter from_atom_fvar : forall x y u,
+  from_atom x (exp_fvar y) u = if y == x then u else exp_fvar y.
+Parameter from_atom_abs : forall x y T e u,
+  x <> y -> scoped 0 e -> y `notin` free_names u ->
+  from_atom x (exp_abs T (from_atom y e)) u =
+    exp_abs T (from_atom y (from_atom x e u)).
+Parameter from_atom_let : forall x y a e u,
+  x <> y -> scoped 0 e -> y `notin` free_names u ->
+  from_atom x (exp_let a (from_atom y e)) u =
+    exp_let (from_atom x a u) (from_atom y (from_atom x e u)).
+Parameter scoped_view : forall k e, scoped k e <-> match view e with
+ | v_exp_bvar i => i < k
+ | v_exp_abs _ f => forall x, scoped (S k) (f (exp_fvar x))
+ | v_exp_let a f => scoped k a /\ forall x, scoped (S k) (f (exp_fvar x))
+ | v_exp_app a b | v_exp_set_box a b | v_exp_record_write a _ b => scoped k a /\ scoped k b
+ | v_exp_tabs _ a | v_exp_tapp a _ | v_exp_box a | v_exp_unbox a | v_exp_seal a
+ | v_exp_record_read a _ => scoped k a
+ | v_exp_record r => scoped_record k r
+ | _ => True
+ end.
+Parameter scoped_rview : forall k r, scoped_record k r <-> match rview r with
+ | v_rec_empty => True
+ | v_rec_exp _ e r => scoped k e /\ scoped_record k r
+ | v_rec_ref _ _ r => scoped_record k r
+ end.
 Parameter body_template : forall f, Body f <-> exists x t, forall u,f u=from_atom x t u.
 Parameter size_view : forall t,match view t with
 | v_exp_bvar i => True
@@ -684,5 +715,120 @@ Proof.
  assert (Fb:x `notin` fv b) by fsetdec. assert (Fc:x `notin` fv c) by fsetdec.
  rewrite (proj1 cancel b 0 x Fb),(proj1 cancel c 0 x Fc) in E.
  rewrite (B u),(C u); now subst.
+Qed.
+
+Fixpoint scoped (k:nat) (e:raw) : Prop := match e with
+ | r_exp_bvar i => i < k
+ | r_exp_abs _ b => scoped (S k) b
+ | r_exp_let a b => scoped k a /\ scoped (S k) b
+ | r_exp_app a b | r_exp_set_box a b | r_exp_record_write a _ b => scoped k a /\ scoped k b
+ | r_exp_tabs _ a | r_exp_tapp a _ | r_exp_box a | r_exp_unbox a | r_exp_seal a
+ | r_exp_record_read a _ => scoped k a
+ | r_exp_record r => scoped_record k r
+ | _ => True
+ end
+with scoped_record (k:nat) (r:rawrec) : Prop := match r with
+ | r_rec_empty => True
+ | r_rec_exp _ e r => scoped k e /\ scoped_record k r
+ | r_rec_ref _ _ r => scoped_record k r
+ end.
+Definition free_names := fv.
+Lemma free_names_ref l : free_names (exp_ref l) = {}.
+Proof. reflexivity. Qed.
+Lemma free_names_seal e : free_names (exp_seal e) = free_names e.
+Proof. reflexivity. Qed.
+Lemma free_names_empty : free_names (exp_record rec_empty) = {}.
+Proof. reflexivity. Qed.
+Lemma from_atom_fvar x y u :
+  from_atom x (exp_fvar y) u = if y == x then u else exp_fvar y.
+Proof.
+  unfold from_atom, inst, exp_fvar. simpl.
+  destruct (y == x); reflexivity.
+Qed.
+
+Local Lemma scoped_open_name :
+  (forall e d k x, d < k -> scoped k e <-> scoped k (open_ee_rec d (exp_fvar x) e)) /\
+  (forall r d k x, d < k -> scoped_record k r <-> scoped_record k (open_ee_record_rec d (exp_fvar x) r)).
+Proof.
+  apply raw_induction; intros; simpl; try reflexivity.
+  { destruct (d == n); simpl; try reflexivity. subst; tauto. }
+  all: repeat match goal with
+    | H : forall d k x, d < k -> _ <-> _ |- context [scoped ?j (open_ee_rec ?i (exp_fvar ?x) _)] =>
+        progress rewrite <- (H i j x) by lia
+    | H : forall d k x, d < k -> _ <-> _ |- context [scoped_record ?j (open_ee_record_rec ?i (exp_fvar ?x) _)] =>
+        progress rewrite <- (H i j x) by lia
+    end; reflexivity.
+Qed.
+Local Lemma scoped_body_open k b :
+  scoped (S k) b <-> forall x, scoped (S k) (inst b (exp_fvar x)).
+Proof.
+  split.
+  - intros H x. apply (proj1 scoped_open_name b 0 (S k) x); [lia|exact H].
+  - intro H. destruct (atom_fresh {}) as [x _].
+    apply (proj1 scoped_open_name b 0 (S k) x); [lia|apply H].
+Qed.
+Lemma scoped_view k e : scoped k e <-> match view e with
+ | v_exp_bvar i => i < k
+ | v_exp_abs _ f => forall x, scoped (S k) (f (exp_fvar x))
+ | v_exp_let a f => scoped k a /\ forall x, scoped (S k) (f (exp_fvar x))
+ | v_exp_app a b | v_exp_set_box a b | v_exp_record_write a _ b => scoped k a /\ scoped k b
+ | v_exp_tabs _ a | v_exp_tapp a _ | v_exp_box a | v_exp_unbox a | v_exp_seal a
+ | v_exp_record_read a _ => scoped k a
+ | v_exp_record r => scoped_record k r
+ | _ => True
+ end.
+Proof. destruct e; simpl; try reflexivity; now rewrite scoped_body_open. Qed.
+Lemma scoped_rview k r : scoped_record k r <-> match rview r with
+ | v_rec_empty => True
+ | v_rec_exp _ e r => scoped k e /\ scoped_record k r
+ | v_rec_ref _ _ r => scoped_record k r
+ end.
+Proof. destruct r; reflexivity. Qed.
+
+Local Lemma close_avoids_name :
+  (forall e k y, y `notin` fv e -> close k y e = e) /\
+  (forall r k y, y `notin` fv_r r -> close_r k y r = r).
+Proof.
+  apply raw_induction; intros; simpl in *; try reflexivity.
+  { destruct (a == y); [subst; exfalso; fsetdec|reflexivity]. }
+  all: f_equal; match goal with H : forall _ _, _ -> _ = _ |- _ => apply H; fsetdec end.
+Qed.
+
+Local Lemma open_under_close :
+  (forall e k x y u, x <> y -> scoped k e -> y `notin` fv u ->
+    open_ee_rec (S k) u (close (S k) x (close k y e)) =
+      close k y (open_ee_rec k u (close k x e))) /\
+  (forall r k x y u, x <> y -> scoped_record k r -> y `notin` fv u ->
+    open_ee_record_rec (S k) u (close_r (S k) x (close_r k y r)) =
+      close_r k y (open_ee_record_rec k u (close_r k x r))).
+Proof.
+  apply raw_induction; intros; try reflexivity.
+  { cbn [scoped close open_ee_rec] in *. destruct (S k == n), (k == n); simpl; try reflexivity; lia. }
+  { cbn [close]. destruct (a == y) as [->|F].
+    - cbn [close]. destruct (y == x); [congruence|].
+      cbn [open_ee_rec close]. destruct (S k == k); [lia|].
+      destruct (y == y); congruence.
+    - cbn [close]. destruct (a == x).
+      + cbn [open_ee_rec]. destruct (S k == S k), (k == k); try congruence.
+        symmetry. now apply (proj1 close_avoids_name).
+      + cbn [open_ee_rec close]. destruct (a == y); congruence. }
+  all: simpl in *; f_equal; intuition eauto.
+Qed.
+
+Lemma from_atom_abs x y T e u :
+  x <> y -> scoped 0 e -> y `notin` free_names u ->
+  from_atom x (exp_abs T (from_atom y e)) u =
+    exp_abs T (from_atom y (from_atom x e u)).
+Proof.
+  intros. unfold from_atom, exp_abs. rewrite !quote_inst.
+  unfold inst. simpl. f_equal. now apply (proj1 open_under_close).
+Qed.
+Lemma from_atom_let x y a e u :
+  x <> y -> scoped 0 e -> y `notin` free_names u ->
+  from_atom x (exp_let a (from_atom y e)) u =
+    exp_let (from_atom x a u) (from_atom y (from_atom x e u)).
+Proof.
+  intros. unfold from_atom, exp_let. rewrite !quote_inst.
+  unfold inst. simpl. f_equal. now apply (proj1 open_under_close).
 Qed.
 End Syntax.

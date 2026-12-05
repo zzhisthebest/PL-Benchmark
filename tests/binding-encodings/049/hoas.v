@@ -2,6 +2,10 @@ From Stdlib Require Import List Arith Lia.
 Require Import SysF.
 Import ListNotations.
 Fail Check Syntax.Q.
+Example replacing_a_type_variable x (u : dtype) :
+  replace x u (Funty (Var x) (Var x)) = Funty u u.
+Proof. now rewrite replace_fun, replace_var, Nat.eqb_refl. Qed.
+Print Assumptions replacing_a_type_variable.
 Example id_poly : type_assignment [] (pure_abs (pure_var 0))
  (poly_abs (fun a=>poly_arr a a)).
 Proof.

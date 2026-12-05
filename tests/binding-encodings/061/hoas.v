@@ -5,6 +5,20 @@ Print Assumptions pack_view.
 Print Assumptions body_template.
 Print Assumptions fresh_eta.
 
+(* A runtime argument must be inserted unchanged below a lambda. *)
+Example nested_seal_argument (x y:atom) (l:label) (T:typ) :
+  x <> y ->
+  from_atom x (exp_abs T (from_atom y (exp_fvar x))) (exp_seal (exp_ref l)) =
+    exp_abs T (from_atom y (exp_seal (exp_ref l))).
+Proof.
+  intro D. rewrite from_atom_abs.
+  - rewrite from_atom_fvar. destruct (x == x); congruence.
+  - exact D.
+  - rewrite scoped_view, view_exp_fvar. exact I.
+  - rewrite free_names_seal, free_names_ref. fsetdec.
+Qed.
+Print Assumptions nested_seal_argument.
+
 (* The field x is a label, whereas the field's payload is the bound
    variable. Substituting a reference changes only the payload. *)
 Example record_body (x:atom) (l:label) :

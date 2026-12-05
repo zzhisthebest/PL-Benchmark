@@ -23,6 +23,13 @@ Parameter body_fun : forall f g, Body f -> Body g -> Body (fun u=>Funty (f u) (g
 Parameter body_const : forall t, Body (fun _=>t).
 Parameter body_replace : forall x t, Body (fun u=>replace x u t).
 Parameter body_template : forall f, Body f <-> exists x t, forall u,f u=replace x u t.
+Parameter replace_var : forall x u y,
+  replace x u (Var y) = if Nat.eqb x y then u else Var y.
+Parameter replace_fun : forall x u A B,
+  replace x u (Funty A B) = Funty (replace x u A) (replace x u B).
+Parameter replace_all : forall x u f, Body f ->
+  exists g, Body g /\ replace x u (All f) = All g /\
+    forall v, replace x u v = v -> g v = replace x u (f v).
 Parameter all_ext : forall f g, (forall u, f u = g u) -> All f = All g.
 Parameter fresh_bound : forall t x, fresh t <= x -> free x t = false.
 Parameter body_const_binder : forall f, Body f -> Body (fun u=>All (fun _=>f u)).
@@ -220,4 +227,41 @@ Lemma free_all f x y : Body f -> x<>y -> free x (All f)=free x (f (Var y)).
 Proof. intros [b H] D. rewrite (all_ext f (inst b) H),repack,H.
  unfold free,inst; simpl. f_equal. symmetry; apply max_bind. intros [a|]; simpl; auto.
  apply Nat.eqb_neq in D; now rewrite D. Qed.
+
+Lemma replace_var x u y :
+  replace x u (Var y) = if Nat.eqb x y then u else Var y.
+Proof. reflexivity. Qed.
+Lemma replace_fun x u A B :
+  replace x u (Funty A B) = Funty (replace x u A) (replace x u B).
+Proof. reflexivity. Qed.
+
+Local Lemma bind_comp {A:Set} (t:syn A) :
+  forall (B C:Set) (f:A->syn B) (g:B->syn C) h,
+    (forall a, bind g (f a) = h a) -> bind g (bind f t) = bind h t.
+Proof.
+  induction t; intros; simpl; auto; try solve [f_equal; eauto].
+  f_equal. apply IHt. intros [a|]; simpl; auto.
+  transitivity (bind (fun x => ren (@Some C) (g x)) (f a)).
+  - apply bind_ren; reflexivity.
+  - rewrite <- H. symmetry. apply ren_bind; reflexivity.
+Qed.
+
+Lemma replace_all x u f : Body f ->
+  exists g, Body g /\ replace x u (All f) = All g /\
+    forall v, replace x u v = v -> g v = replace x u (f v).
+Proof.
+  intros [b E].
+  rewrite (all_ext f (inst b) E), repack.
+  set (b' := bind (fun o => match o with
+    | Some a => ren (@Some nat) (replace x u (Var a))
+    | None => V None end) b).
+  exists (inst b'). split; [eexists; reflexivity |].
+  split; [rewrite repack; reflexivity |].
+  intros v H. rewrite E. unfold b', inst.
+  rewrite bind_comp with (h:=fun a => match a with
+    | Some z => replace x u (Var z) | None => v end).
+  - symmetry. apply bind_comp. intros [y|]; simpl; auto.
+  - intros [y|]; simpl; auto.
+    rewrite bind_ren with (h:=@V nat); [apply bind_id; reflexivity | reflexivity].
+Qed.
 End Syntax.

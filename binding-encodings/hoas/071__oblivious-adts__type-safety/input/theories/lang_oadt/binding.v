@@ -247,6 +247,26 @@ Parameter open_template_EMux : forall z a b c u, run (abstract_atom z (EMux a b 
 Parameter open_template_EBoxedLit : forall z l u, run (abstract_atom z (EBoxedLit l)) u = EBoxedLit l.
 Parameter open_template_EBoxedInj : forall z l a b u, run (abstract_atom z (EBoxedInj l a b)) u = EBoxedInj l a b.
 Parameter abstract_after_read : forall b, exists n, forall x,n < String.length x -> abstract_atom x (run b (EFVar x))=b.
+Parameter scoped : nat -> expr -> Prop.
+Parameter scoped_binder : nat -> binder -> Prop.
+Parameter local_name_bound : expr -> nat.
+Parameter scoped_view : forall k e, scoped k e <-> match view e with
+ | v_EBVar i => i < k
+ | v_EProd a b | v_ESum _ a b | v_EApp a b | v_EPair a b | v_EInj _ _ a b =>
+     scoped k a /\ scoped k b
+ | v_EPi _ a b | v_EAbs _ a b | v_ELet a b => scoped k a /\ scoped_binder k b
+ | v_ECase _ a b c => scoped k a /\ scoped_binder k b /\ scoped_binder k c
+ | v_EIte _ a b c | v_EMux a b c => scoped k a /\ scoped k b /\ scoped k c
+ | v_EProj _ a | v_EFold _ a | v_EUnfold _ a | v_ESec a | v_ETape a => scoped k a
+ | _ => True
+ end.
+Parameter scoped_read : forall k b x, scoped_binder k b <-> scoped (S k) (run b (EFVar x)).
+Parameter name_bound_unit : local_name_bound EUnitV = 0.
+Parameter name_bound_lit : forall l, local_name_bound (ELit l) = 0.
+Parameter name_bound_boxed_lit : forall l, local_name_bound (EBoxedLit l) = 0.
+Parameter under_abstract : forall x y e u,
+  x <> y -> scoped 0 e -> local_name_bound u < String.length y ->
+  under_atom x (abstract_atom y e) u = abstract_atom y (run (abstract_atom x e) u).
 End HigherOrder.
 Module Export Syntax : HigherOrder.
 Inductive raw :=
@@ -676,4 +696,90 @@ Lemma open_template_EBoxedInj : forall z l a b u, run (abstract_atom z (EBoxedIn
 Proof. intros; reflexivity. Qed.
 Lemma abstract_after_read : forall b, exists n, forall x,n < String.length x -> abstract_atom x (run b (EFVar x))=b.
 Proof. intros b; exists (ceiling b); intros; apply cancel; assumption. Qed.
+
+(* Closing a fresh name and substituting in a nested binder commute. Boxed
+   injections are opaque to both operations, exactly as in the source. *)
+Fixpoint scoped (k:nat) (e:raw) : Prop := match e with
+ | r_EBVar i => i < k
+ | r_EProd a b | r_ESum _ a b | r_EApp a b | r_EPair a b | r_EInj _ _ a b =>
+     scoped k a /\ scoped k b
+ | r_EPi _ a b | r_EAbs _ a b | r_ELet a b => scoped k a /\ scoped (S k) b
+ | r_ECase _ a b c => scoped k a /\ scoped (S k) b /\ scoped (S k) c
+ | r_EIte _ a b c | r_EMux a b c => scoped k a /\ scoped k b /\ scoped k c
+ | r_EProj _ a | r_EFold _ a | r_EUnfold _ a | r_ESec a | r_ETape a => scoped k a
+ | _ => True
+ end.
+Definition scoped_binder k (b:binder) := scoped (S k) b.
+Definition local_name_bound := ceiling.
+Lemma scoped_view k e : scoped k e <-> match view e with
+ | v_EBVar i => i < k
+ | v_EProd a b | v_ESum _ a b | v_EApp a b | v_EPair a b | v_EInj _ _ a b =>
+     scoped k a /\ scoped k b
+ | v_EPi _ a b | v_EAbs _ a b | v_ELet a b => scoped k a /\ scoped_binder k b
+ | v_ECase _ a b c => scoped k a /\ scoped_binder k b /\ scoped_binder k c
+ | v_EIte _ a b c | v_EMux a b c => scoped k a /\ scoped k b /\ scoped k c
+ | v_EProj _ a | v_EFold _ a | v_EUnfold _ a | v_ESec a | v_ETape a => scoped k a
+ | _ => True
+ end.
+Proof. destruct e; reflexivity. Qed.
+
+Local Lemma scoped_open_name e : forall d k x, d < k ->
+  scoped k e <-> scoped k (at_depth d (EFVar x) e).
+Proof.
+  induction e; intros d k z Hdk; simpl; try reflexivity.
+  { destruct (d =? i) eqn:E; simpl; try reflexivity.
+    apply Nat.eqb_eq in E; subst i; tauto. }
+  all: repeat match goal with
+    | H : forall d k x, d < k -> _ <-> _ |- context [scoped ?j (at_depth ?i (EFVar ?x) _)] =>
+        progress rewrite <- (H i j x) by lia
+    end; reflexivity.
+Qed.
+Lemma scoped_read k b x : scoped_binder k b <-> scoped (S k) (run b (EFVar x)).
+Proof. apply scoped_open_name. lia. Qed.
+
+Lemma name_bound_unit : local_name_bound EUnitV = 0.
+Proof. reflexivity. Qed.
+Lemma name_bound_lit l : local_name_bound (ELit l) = 0.
+Proof. reflexivity. Qed.
+Lemma name_bound_boxed_lit l : local_name_bound (EBoxedLit l) = 0.
+Proof. reflexivity. Qed.
+
+Local Lemma close_above_bound e : forall k y, ceiling e < String.length y -> close k y e = e.
+Proof.
+  induction e; intros; simpl in *; try reflexivity.
+  { destruct (String.eqb y x) eqn:E; [apply String.eqb_eq in E; subst; lia|reflexivity]. }
+  all: f_equal; match goal with H : forall _ _, _ -> _ = _ |- _ => apply H; lia end.
+Qed.
+
+Local Lemma open_under_close e : forall k x y u,
+  x <> y -> scoped k e -> ceiling u < String.length y ->
+  at_depth (S k) u (close (S k) x (close k y e)) = close k y (at_depth k u (close k x e)).
+Proof.
+  induction e; intros k z y u D C F; try reflexivity.
+  { change ((if S k =? i then u else r_EBVar i) =
+      close k y (if k =? i then u else r_EBVar i)).
+    change (i < k) in C.
+    assert ((S k =? i) = false) as E by (apply Nat.eqb_neq; lia).
+    assert ((k =? i) = false) as G by (apply Nat.eqb_neq; lia).
+    now rewrite E,G. }
+  { cbn [close]. destruct (String.eqb y x) eqn:Ey.
+    - apply String.eqb_eq in Ey; subst x.
+      assert (String.eqb z y = false) as E by now apply String.eqb_neq.
+      assert ((S k =? k) = false) as N by (apply Nat.eqb_neq; lia).
+      cbn [close]. rewrite E.
+      change ((if S k =? k then u else r_EBVar k) =
+        (if String.eqb y y then r_EBVar k else r_EFVar y)).
+      now rewrite N, String.eqb_refl.
+    - destruct (String.eqb z x) eqn:Ex; cbn [close]; rewrite ?Ex.
+      + change ((if S k =? S k then u else r_EBVar (S k)) =
+          close k y (if k =? k then u else r_EBVar k)).
+        now rewrite !Nat.eqb_refl, close_above_bound.
+      + cbn [at_depth close]. now rewrite Ey. }
+  all: simpl in *; f_equal; intuition eauto.
+Qed.
+
+Lemma under_abstract x y e u :
+  x <> y -> scoped 0 e -> local_name_bound u < String.length y ->
+  under_atom x (abstract_atom y e) u = abstract_atom y (run (abstract_atom x e) u).
+Proof. apply open_under_close. Qed.
 End Syntax.

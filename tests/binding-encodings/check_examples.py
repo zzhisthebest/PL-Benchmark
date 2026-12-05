@@ -20,6 +20,7 @@ supplied = {
     ("046", "hoas"): ("RefCT", "RefIT", "Object"),
     ("054", "de-bruijn"): ("Lin", "usage"),
     ("060", "locally-nameless"): ("fun_ext_dep", "indefinite_description", "prop_ext"),
+    ("073", "hoas"): ("grade", "sort_sig.sort"),
 }
 
 
@@ -34,9 +35,11 @@ def check(pair):
         return re.findall(r"(?m)^Theorem\s+(\w+)", (p / "input/Task.v").read_text())
 
     assert targets(case) == targets(original), case
-    result = run([sys.executable, str(here / "check_project.py"), str(case),
-                  str(here / i / (mode + ".v")), *supplied.get(pair, ())])
-    return result.returncode == 0
+    examples = [here / i / (mode + ".v")]
+    if i == "060" and mode in ("named", "nominal"):
+        examples.append(here / i / "context-alpha.v")
+    return all(run([sys.executable, str(here / "check_project.py"), str(case),
+                    str(example), *supplied.get(pair, ())]).returncode == 0 for example in examples)
 
 
 with ThreadPoolExecutor(max_workers=4) as pool:

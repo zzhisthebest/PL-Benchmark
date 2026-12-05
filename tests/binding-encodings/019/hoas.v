@@ -12,6 +12,43 @@ Print Assumptions case_does_not_bind.
 Fail Check Syntax.raw.
 Fail Check Syntax.opening.
 
+Local Lemma scoped_free x : scoped 0 (a_Var_f x).
+Proof. rewrite scoped_view, view_Var_f. exact I. Qed.
+
+Local Lemma scoped_inner p b x :
+  scoped 0 (a_Abs p a_TyUnit (fun v => replace b v (a_Var_f x))).
+Proof.
+  assert (Body (fun v => replace b v (a_Var_f x))) as B.
+  { apply body_template. exists b, (a_Var_f x). reflexivity. }
+  destruct (view_Abs p a_TyUnit _ B) as [g [V G]].
+  rewrite scoped_view, V. split.
+  - rewrite scoped_view, view_TyUnit. exact I.
+  - intro z. rewrite G, replace_variable.
+    destruct (Atom.eq_dec x b); apply scoped_free.
+Qed.
+
+(* Substitution under two binders must leave the inserted atom free. *)
+Example nested_substitution_keeps_free p x b c w :
+  x <> b -> x <> c -> b <> w -> c <> w ->
+  replace x (a_Var_f w)
+    (a_Abs p a_TyUnit (fun u =>
+      replace b u (a_Abs p a_TyUnit (fun v => replace c v (a_Var_f x))))) =
+  let A := replace x (a_Var_f w) a_TyUnit in
+  a_Abs p A (fun u =>
+    replace b u (a_Abs p A (fun v => replace c v (a_Var_f w)))).
+Proof.
+  intros Dbc Dcc Dbw Dcw. cbv zeta.
+  assert (~ AtomSetImpl.In b (free_names (a_Var_f w))) as Fb by
+    (rewrite free_names_variable; fsetdec).
+  assert (~ AtomSetImpl.In c (free_names (a_Var_f w))) as Fc by
+    (rewrite free_names_variable; fsetdec).
+  rewrite (replace_Abs x b p a_TyUnit _ _ Dbc (scoped_inner p c x) (scoped_free w) Fb).
+  rewrite (replace_Abs x c p a_TyUnit _ _ Dcc (scoped_free x) (scoped_free w) Fc).
+  rewrite replace_variable.
+  destruct (Atom.eq_dec x x); [reflexivity|contradiction].
+Qed.
+Print Assumptions nested_substitution_keeps_free.
+
 (* The pair's first component becomes the function annotation. The second
    component stays outside the lambda until the following beta step. *)
 Definition branch := fun first => a_Abs q_Bot first (fun second : tm => second).

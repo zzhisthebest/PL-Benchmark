@@ -1,5 +1,10 @@
 Require Import Infrastructure.
 
+Example type_open_preserves_the_inserted_literal k U b z :
+  open_type k U (run b (e_lit z)) = run (under_type k U b) (e_lit z).
+Proof. apply open_type_run. intro j. apply open_type_e_lit. Qed.
+Print Assumptions type_open_preserves_the_inserted_literal.
+
 Definition id_body := bind (fun u=>u).
 Lemma id_applies : forall u,run id_body u=u.
 Proof. apply run_bind, body_id. Qed.

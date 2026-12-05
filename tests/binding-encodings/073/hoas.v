@@ -4,6 +4,31 @@ Require Import Metalib.Metatheory.
 Local Open Scope order_scope.
 Fail Check Syntax.raw.
 Fail Check Syntax.opening.
+
+(* A public Boolean inserted below another binder must keep its value. *)
+Example nested_hidden_body_keeps_true p x y :
+  x <> y ->
+  exists g,
+    view (replace x a_True (a_Abs p a_Bool (fun t => replace y t (a_Var_f x)))) =
+      v_Abs p a_Bool g /\
+    forall t, g t = a_True.
+Proof.
+  intro D.
+  assert (scoped 0 (a_Var_f x)) as Sx by (rewrite scoped_view view_Var_f; exact I).
+  assert (scoped 0 a_True) as St by (rewrite scoped_view view_True; exact I).
+  assert (~ AtomSetImpl.In y (free_names a_True)) as Fresh by (rewrite free_names_true; fsetdec).
+  rewrite (replace_Abs x y p a_Bool (a_Var_f x) a_True D Sx St Fresh).
+  rewrite replace_bool.
+  assert (replace x a_True (a_Var_f x) = a_True) as E.
+  { rewrite replace_variable. destruct (Atom.eq_dec x x) as [H|H]; [reflexivity|contradiction]. }
+  rewrite E.
+  assert (Body (fun t => replace y t a_True)) as B.
+  { apply body_template. exists y, a_True. reflexivity. }
+  destruct (view_Abs p a_Bool _ B) as [g [V G]].
+  exists g. split; [exact V|].
+  intro t. rewrite G. apply replace_true.
+Qed.
+Print Assumptions nested_hidden_body_keeps_true.
 Section Observer.
 Variables public secret : grade.
 Variables s u : sort_sig.sort.

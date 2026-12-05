@@ -1,5 +1,16 @@
 Require Import Rules.
 
+Example term_argument_keeps_its_type_abstraction b k x :
+  let value := exp_tabs typ_top (abstract_e x exp_nat) in
+  run_e (term_under k value b) typ_nat = open_ee_rec k value (run_e b typ_nat).
+Proof.
+  cbv zeta. apply run_e_term_under. intro j.
+  rewrite type_open_e_tabs, type_open_t_top, type_open_under_abstract, type_open_e_nat.
+  - reflexivity.
+  - rewrite names_view_t, view_typ_nat. fsetdec.
+Qed.
+Print Assumptions term_argument_keeps_its_type_abstraction.
+
 Definition poly_body := bind_e (fun A => exp_abs A exp_nat).
 Lemma poly_apply : forall A, run_e poly_body A = exp_abs A exp_nat.
 Proof. intro A; apply run_bind_e. apply body_exp_abs; [apply body_t_id | apply body_exp_nat]. Qed.

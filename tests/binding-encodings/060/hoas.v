@@ -3,6 +3,19 @@ Require Import Main_ott Main_Infra Task.
 Fail Check Syntax.raw.
 Fail Check Syntax.at_depth.
 
+(* Instantiating a product with Top must never poison the domain. *)
+Example top_substitution_preserves_product :
+  from_atom 0 (trm_prod trm_star trm_star (from_atom 1 (trm_var_f 1))) trm_top =
+    trm_prod trm_star trm_star (from_atom 1 (trm_var_f 1)).
+Proof.
+  rewrite from_prod.
+  - rewrite !from_star, from_var. reflexivity.
+  - discriminate.
+  - rewrite scoped_view, view_trm_var_f. exact I.
+  - rewrite names_view, view_trm_top. lia.
+Qed.
+Print Assumptions top_substitution_preserves_product.
+
 Example identity_beta : forall e, lc_trm e ->
  reduct (trm_app (trm_abs trm_top trm_star (fun u => u)) e) e.
 Proof.

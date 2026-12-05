@@ -69,3 +69,11 @@ Example dependent_domain_outside_binder :
   subst "x" EUnitT (EPi "x" false (EFVar "x") (EFVar "x")) =
   EPi "aa" false EUnitT (EFVar "aa").
 Proof. reflexivity. Qed.
+
+(* Substituting for an absent name must not turn a bound occurrence into
+   the substituted value, even if the name was the old freshness seed. *)
+Example absent_subject_stays_absent :
+  subst "a" (ELit true) (ELet "" (EBoxedLit false) (EFVar "")) =
+  ELet "aa" (EBoxedLit false) (EFVar "aa").
+Proof. reflexivity. Qed.
+Print Assumptions absent_subject_stays_absent.

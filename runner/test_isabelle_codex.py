@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Use the shared benchmark loop with Codex 0.171.0 and Isabelle2025."""
+"""Use the shared benchmark loop with Codex 0.171.0 for Rocq or Isabelle."""
 
 import json
 import os

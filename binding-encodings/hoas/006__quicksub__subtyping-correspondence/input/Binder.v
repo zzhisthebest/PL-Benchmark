@@ -43,6 +43,8 @@ Parameter support_const : forall c,support (Const c)=c::nil.
 Parameter support_arr : forall a b,support (Funty a b)=support a ++ support b.
 Parameter support_mu : forall f u,Body f -> support u=nil -> support (All f)=support (f u).
 Parameter all_inj : forall f g, Body f -> Body g -> All f=All g -> forall u,f u=g u.
+Parameter replace_fresh_open : forall f x, Body f -> fresh (All f) <= x ->
+  forall u, replace x u (f (Var x)) = f u.
 Parameter size_const : forall c,size(Const c)=0.
 Parameter under_mu : forall f u, Body f -> size u=0 -> size(f u)<size(All f).
 End SYNTAX.
@@ -252,6 +254,30 @@ Proof. intros [b E] H. rewrite (all_ext f (inst b) E),repack,E.
 Lemma all_inj f g : Body f -> Body g -> All f=All g -> forall u,f u=g u.
 Proof. intros F G H u. destruct (view_all _ F) as [p [P E]], (view_all _ G) as [q [Q' D]].
  rewrite H,Q' in P. injection P as P. subst; congruence. Qed.
+Local Lemma all_atoms_bounded {A:Set} (b:syn A) :
+  forall k n, maxatom k b <= n -> Every (fun a => k a <= n) b.
+Proof.
+  induction b; intros k n H; simpl in *; try tauto; auto.
+  - specialize (IHb (fun o => match o with Some a => k a | None => 0 end) n H).
+    eapply every_mono; [|exact IHb]. intros [a|]; simpl; auto.
+  - split; [apply IHb1 | apply IHb2]; lia.
+Qed.
+Lemma replace_fresh_open f x : Body f -> fresh (All f) <= x ->
+  forall u, replace x u (f (Var x)) = f u.
+Proof.
+  intros [b E] H u.
+  rewrite (all_ext f (inst b) E), repack in H.
+  rewrite !E, <- open_close.
+  assert (C : close_var x (inst b (Var x)) = b).
+  { unfold close_var, inst. apply undo.
+    unfold fresh in H; simpl in H.
+    eapply every_mono; [|apply all_atoms_bounded; exact H].
+    intros [a|] Ha; simpl in *.
+    - assert (x =? a = false) as N by (apply Nat.eqb_neq; lia).
+      now rewrite N.
+    - now rewrite Nat.eqb_refl. }
+  now rewrite C.
+Qed.
 Lemma size_const c : size(Const c)=0. Proof. reflexivity. Qed.
 Lemma under_mu f u : Body f -> size u=0 -> size(f u)<size(All f).
 Proof. intros [b E] H. rewrite (all_ext f (inst b) E),repack,E.

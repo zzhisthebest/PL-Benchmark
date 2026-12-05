@@ -1,10 +1,12 @@
 """Axiom policy for the published PL-Benchmark. Never part of the agent prompt."""
 from pathlib import Path
+import json
 import re
 import secrets
 from research_sandbox import command_spans
 
 PLUGIN = Path(__file__).parent.resolve() / "axiom_checker/build"
+INTERFACE_FILE = Path(__file__).with_name("supplied_interfaces.json")
 
 
 def current_name(name):
@@ -25,29 +27,24 @@ class AxiomPolicy:
         self.allowed = {current_name(s) for s in re.findall(r"`([^`]+)`", rule)}
         if not self.names or (not self.allowed and rule != "None"):
             raise ValueError(f"Invalid grading policy: {project.card}")
-        self.interfaces = "supplied language parameters and interface laws may be used" in card
+        if "supplied language parameters and interface laws may be used" in card:
+            # Only exact names from this case's trusted, compiled starter.
+            self.allowed.update(json.loads(INTERFACE_FILE.read_text())[project.card.parent.name])
         source = (project.input_dir / "Task.v").read_text()
         functor = re.search(r"^Module (\w+)\s*\(", source, re.M)
         self.functor = functor[1] if functor else None
         self.targets = {}
 
     def read_starter(self, project, workspace):
-        """Use only trusted preflight .glob files, never the submitted .glob."""
-        for path in project.files:
-            if path.suffix != ".v":
-                continue
-            lines = (workspace / path.with_suffix(".glob")).read_text().splitlines()
-            library = next(line[1:] for line in lines if line.startswith("F"))
-            for line in lines:
-                match = re.fullmatch(r"(ax|prf) \d+:\d+ (\S+) (\S+)", line)
-                if not match:
-                    continue
-                kind, module, name = match.groups()
-                full = ".".join([library, *([] if module == "<>" else [module]), name])
-                if kind == "ax" and self.interfaces:
-                    self.allowed.add(full)
-                if kind == "prf" and path == Path("Task.v") and name in self.names:
-                    self.targets[name] = full
+        """Resolve target names from the trusted starter, not the submitted file."""
+        lines = (workspace / "Task.glob").read_text().splitlines()
+        library = next(line[1:] for line in lines if line.startswith("F"))
+        for line in lines:
+            match = re.fullmatch(r"prf \d+:\d+ (\S+) (\S+)", line)
+            if match:
+                module, name = match.groups()
+                if name in self.names:
+                    self.targets[name] = ".".join([library, *([] if module == "<>" else [module]), name])
         if set(self.names) != self.targets.keys():
             raise ValueError(f"Target names disagree with the card: {project.card}")
 

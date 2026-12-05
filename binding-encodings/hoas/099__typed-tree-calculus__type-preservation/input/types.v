@@ -65,6 +65,16 @@ Parameter replace_all_shape : forall x u t f, view t = sq f -> exists g, view (r
 Parameter all_ext : forall f g, (forall u, f u = g u) -> All f = All g.
 Parameter fresh_bound : forall t x, fresh t <= x -> free x t = false.
 Parameter body_const_binder : forall f, Body f -> Body (fun u=>All (fun _=>f u)).
+Parameter Body2 : (dtype -> dtype -> dtype) -> Prop.
+Parameter body2_first : Body2 (fun a _ => a).
+Parameter body2_second : Body2 (fun _ b => b).
+Parameter body2_fun : forall f g, Body2 f -> Body2 g ->
+  Body2 (fun a b => Funty (f a b) (g a b)).
+Parameter body2_fork : forall f g, Body2 f -> Body2 g ->
+  Body2 (fun a b => Fork (f a b) (g a b)).
+Parameter body2_apply : forall f g, Body f -> Body2 g ->
+  Body2 (fun a b => f (g a b)).
+Parameter body2_all : forall f, Body2 f -> Body (fun a => All (f a)).
 End BINDING.
 
 Module Export Syntax : BINDING.
@@ -338,6 +348,58 @@ Proof. intros [b H]. exists (Q (ren (@Some (option nat)) b)); intro u.
  rewrite const_all, H. unfold inst; simpl. f_equal.
  rewrite (ren_bind b _ _ _ (@Some nat) (fun o=>ren (@Some nat) (match o with None=>u|Some x=>Var x end))); [|reflexivity].
  symmetry; apply bind_ren. reflexivity.
+Qed.
+
+(* Two holes describe a syntactic body shared by two nested binders. *)
+Local Definition inst2 (t:syn (option (option nat))) (a b:dtype) :=
+  bind (fun o => match o with
+    | None => b | Some None => a | Some (Some x) => Var x end) t.
+Definition Body2 (f:dtype -> dtype -> dtype) :=
+  exists t, forall a b, f a b = inst2 t a b.
+
+Lemma body2_first : Body2 (fun a _ => a).
+Proof. exists (V (Some None)); reflexivity. Qed.
+Lemma body2_second : Body2 (fun _ b => b).
+Proof. exists (V None); reflexivity. Qed.
+Lemma body2_fun f g : Body2 f -> Body2 g ->
+  Body2 (fun a b => Funty (f a b) (g a b)).
+Proof. intros [s F] [t G]. exists (Arr s t). intros a b. rewrite F,G. reflexivity. Qed.
+Lemma body2_fork f g : Body2 f -> Body2 g ->
+  Body2 (fun a b => Fork (f a b) (g a b)).
+Proof. intros [s F] [t G]. exists (Fk s t). intros a b. rewrite F,G. reflexivity. Qed.
+
+Local Lemma bind_comp {A:Set} (t:syn A) :
+  forall (B C:Set) (f:A->syn B) (g:B->syn C) h,
+    (forall a, bind g (f a) = h a) -> bind g (bind f t) = bind h t.
+Proof.
+  induction t; intros; simpl; auto; try solve [f_equal; eauto].
+  f_equal. apply IHt. intros [a|]; simpl; auto.
+  transitivity (bind (fun x => ren (@Some C) (g x)) (f a)).
+  - apply bind_ren; reflexivity.
+  - rewrite <- H. symmetry. apply ren_bind; reflexivity.
+Qed.
+
+Lemma body2_apply f g : Body f -> Body2 g ->
+  Body2 (fun a b => f (g a b)).
+Proof.
+  intros [s F] [t G].
+  exists (bind (fun o => match o with
+    | None => t | Some x => V (Some (Some x)) end) s).
+  intros a b. rewrite F, G. unfold inst, inst2.
+  symmetry. apply bind_comp. intros [x|]; reflexivity.
+Qed.
+
+Lemma body2_all f : Body2 f -> Body (fun a => All (f a)).
+Proof.
+  intros [s F]. exists (Q s). intros a.
+  change (All (f a) = Q (bind (fun o => match o with
+    | None => V None
+    | Some v => ren (@Some nat) (match v with
+      | None => a | Some x => Var x end) end) s)).
+  rewrite <- repack. apply all_ext. intros b. rewrite F.
+  unfold inst, inst2. symmetry. apply bind_comp.
+  intros [[x|]|]; try reflexivity.
+  rewrite bind_ren with (h:=@V nat); [apply bind_id; reflexivity | reflexivity].
 Qed.
 
 End Syntax.

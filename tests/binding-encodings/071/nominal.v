@@ -33,3 +33,10 @@ Example let_preserves_global_name Σ b :
 Proof.
  exact (SLet Σ "x" _ _ (WBoxedLit b)).
 Qed.
+
+Example nested_identity_does_not_return_unit Σ :
+  step Σ
+    (ELet "a" EUnitV (EAbs "" false (EBool false) (EFVar "")))
+    (EAbs "aa" false (EBool false) (EFVar "aa")).
+Proof. exact (SLet Σ "a" _ _ (WUnitV)). Qed.
+Print Assumptions nested_identity_does_not_return_unit.

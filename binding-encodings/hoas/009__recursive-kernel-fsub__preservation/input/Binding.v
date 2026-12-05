@@ -159,9 +159,22 @@ Parameter view_exp_rcd_cons : forall p q r, view_exp (exp_rcd_cons p q r) = s_ex
 Parameter view_exp_rcd_proj : forall p q, view_exp (exp_rcd_proj p q) = s_exp_rcd_proj p q.
 Parameter open_ee_rec : nat -> exp -> exp -> exp.
 Parameter term_under : nat -> exp -> ebinder -> ebinder.
+Parameter type_open_t : nat -> typ -> typ -> typ.
+Parameter type_open_e : nat -> typ -> exp -> exp.
+Parameter type_open_under : nat -> typ -> ebinder -> ebinder.
+Parameter type_open_t_nat : forall k U, type_open_t k U typ_nat = typ_nat.
+Parameter type_open_t_top : forall k U, type_open_t k U typ_top = typ_top.
+Parameter type_open_e_nat : forall k U, type_open_e k U exp_nat = exp_nat.
+Parameter type_open_e_abs : forall k U T e,
+  type_open_e k U (exp_abs T e) = exp_abs (type_open_t k U T) (type_open_e k U e).
+Parameter type_open_e_tabs : forall k U T b,
+  type_open_e k U (exp_tabs T b) = exp_tabs (type_open_t k U T) (type_open_under (S k) U b).
 Parameter height_t : typ->nat.
 Parameter height_bt : tbinder->nat.
 Parameter names_t : typ->atoms.
+Parameter type_open_under_abstract : forall k U x e,
+  x \notin names_t U -> type_open_under (S k) U (abstract_e x e) =
+    abstract_e x (type_open_e (S k) U e).
 Parameter names_bt : tbinder->atoms.
 Parameter names_view_t : forall a, names_t a = match view_typ a with
  | s_typ_nat  => {}
@@ -312,6 +325,9 @@ Parameter replace_exp_rcd_proj : forall x u p q,replace_e x u (exp_rcd_proj p q)
 Parameter instantiate_e_fresh : forall b x u, x \notin names_be b -> run_e b u=replace_e x u (run_e b (typ_fvar x)).
 Parameter replace_be_fresh : forall x u b y,y<>x -> y \notin names_be b -> y \notin names_t u ->
  replace_be x u b=abstract_e y (replace_e x u (run_e b (typ_fvar y))).
+Parameter run_e_term_under : forall k f b U,
+  (forall j, type_open_e j U f = f) ->
+  run_e (term_under k f b) U = open_ee_rec k f (run_e b U).
 End HigherOrder.
 
 Module Export Syntax : HigherOrder.
@@ -652,6 +668,33 @@ Fixpoint open_ee_rec (k : nat) (f : raw_exp) (e : raw_exp)  {struct e} : raw_exp
 Definition run_t (b:tbinder) (u:typ) := open_tt_rec 0 u b.
 Definition run_e (b:ebinder) (u:typ) := open_te_rec 0 u b.
 Definition term_under k e (b:ebinder) := open_ee_rec k e b.
+Definition type_open_t := open_tt_rec.
+Definition type_open_e := open_te_rec.
+Definition type_open_under k U (b:ebinder) : ebinder := open_te_rec k U b.
+Lemma type_open_t_nat k U : type_open_t k U typ_nat = typ_nat.
+Proof. reflexivity. Qed.
+Lemma type_open_t_top k U : type_open_t k U typ_top = typ_top.
+Proof. reflexivity. Qed.
+Lemma type_open_e_nat k U : type_open_e k U exp_nat = exp_nat.
+Proof. reflexivity. Qed.
+Lemma type_open_e_abs k U T e :
+  type_open_e k U (exp_abs T e) = exp_abs (type_open_t k U T) (type_open_e k U e).
+Proof. reflexivity. Qed.
+Lemma type_open_e_tabs k U T b :
+  type_open_e k U (exp_tabs T b) = exp_tabs (type_open_t k U T) (type_open_under (S k) U b).
+Proof. reflexivity. Qed.
+
+Local Lemma type_open_term_open e : forall d k U f,
+  (forall j, type_open_e j U f = f) ->
+  type_open_e d U (open_ee_rec k f e) = open_ee_rec k f (type_open_e d U e).
+Proof.
+  induction e; intros; simpl; try reflexivity; try solve [f_equal; eauto].
+  destruct (k == n); simpl; auto.
+Qed.
+Lemma run_e_term_under k f b U :
+  (forall j, type_open_e j U f = f) ->
+  run_e (term_under k f b) U = open_ee_rec k f (run_e b U).
+Proof. apply type_open_term_open. Qed.
 Definition abstract_t x (a:typ) := close_t 0 x a.
 Definition bind_t (f:typ->typ) : tbinder := let x:=proj1_sig (atom_fresh (names_t (f typ_nat))) in abstract_t x (f (typ_fvar x)).
 Definition Body_t (f:typ->typ) := exists b, forall u,f u=run_t b u.
@@ -667,6 +710,30 @@ Proof. induction b; intros k x F; cbn in *;
  repeat match goal with |- context [if Atom.eq_dec ?x ?y then _ else _] => destruct (Atom.eq_dec x y) end; try solve [subst; reflexivity|congruence|subst; exfalso; fsetdec];
  f_equal; first [match goal with I:forall k x, _ -> _ = ?v |- _ = ?v => apply I end]; fsetdec. Qed.
 Definition abstract_e x (a:exp) := close_e 0 x a.
+Local Lemma close_t_fresh T : forall k x, x \notin names_t T -> close_t k x T = T.
+Proof.
+  induction T; intros; simpl in *; try reflexivity.
+  all: try solve [f_equal; eauto; fsetdec].
+  destruct (Atom.eq_dec x a); [subst; exfalso; fsetdec|reflexivity].
+Qed.
+Local Lemma open_close_t_other T : forall d c U x, d <> c -> x \notin names_t U ->
+  open_tt_rec d U (close_t c x T) = close_t c x (open_tt_rec d U T).
+Proof.
+  induction T; intros; simpl; try reflexivity; try solve [f_equal; eauto; f_equal; auto].
+  - destruct (d === n); [symmetry; apply close_t_fresh; assumption|reflexivity].
+  - destruct (Atom.eq_dec x a); simpl; try reflexivity.
+    destruct (d === c); congruence.
+Qed.
+Local Lemma open_close_e_other e : forall d c U x, d <> c -> x \notin names_t U ->
+  open_te_rec d U (close_e c x e) = close_e c x (open_te_rec d U e).
+Proof.
+  induction e; intros; simpl; try reflexivity;
+    f_equal; eauto using open_close_t_other; f_equal; auto.
+Qed.
+Lemma type_open_under_abstract k U x e :
+  x \notin names_t U -> type_open_under (S k) U (abstract_e x e) =
+    abstract_e x (type_open_e (S k) U e).
+Proof. apply open_close_e_other. discriminate. Qed.
 Definition bind_e (f:typ->exp) : ebinder := let x:=proj1_sig (atom_fresh (names_e (f typ_nat))) in abstract_e x (f (typ_fvar x)).
 Definition Body_e (f:typ->exp) := exists b, forall u,f u=run_e b u.
 Lemma probe_e : forall b k,names_e (open_te_rec k typ_nat b)=names_e b.

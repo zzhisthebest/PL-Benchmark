@@ -99,6 +99,26 @@ Parameter abs_ext : forall a A f g,(forall u,f u=g u)->trm_abs a A f=trm_abs a A
 Parameter prod_ext : forall a A f g,(forall u,f u=g u)->trm_prod a A f=trm_prod a A g.
 Parameter from_var : forall x y u, from_atom x (trm_var_f y) u = if Nat.eqb x y then u else trm_var_f y.
 Parameter from_app : forall x a b u, from_atom x (trm_app a b) u=trm_app (from_atom x a u) (from_atom x b u).
+Parameter from_star : forall x u, from_atom x trm_star u = trm_star.
+Parameter from_top : forall x u, from_atom x trm_top u = trm_top.
+Parameter scoped : nat -> trm -> Prop.
+Parameter scoped_view : forall k t, scoped k t <-> match view t with
+ | v_trm_dangling i => i < k
+ | v_trm_abs a b f | v_trm_prod a b f =>
+     scoped k a /\ scoped k b /\ forall x, scoped (S k) (f (trm_var_f x))
+ | v_trm_app a b | v_trm_castup a b | v_trm_anno a b =>
+     scoped k a /\ scoped k b
+ | v_trm_castdn a => scoped k a
+ | _ => True
+ end.
+Parameter from_prod : forall x y A B e u,
+  x <> y -> scoped 0 e -> names_bound u < y ->
+  from_atom x (trm_prod A B (from_atom y e)) u =
+    trm_prod (from_atom x A u) (from_atom x B u) (from_atom y (from_atom x e u)).
+Parameter from_abs : forall x y A B e u,
+  x <> y -> scoped 0 e -> names_bound u < y ->
+  from_atom x (trm_abs A B (from_atom y e)) u =
+    trm_abs (from_atom x A u) (from_atom x B u) (from_atom y (from_atom x e u)).
 Parameter body_star : Body (fun _=>trm_star).
 Parameter body_anno : forall f g,Body f -> Body g -> Body (fun u=>trm_anno (f u) (g u)).
 End HOAS.
@@ -282,4 +302,94 @@ Lemma body_star : Body (fun _=>trm_star).
 Proof. exists r_trm_star; reflexivity. Qed.
 Lemma body_anno : forall f g,Body f -> Body g -> Body (fun u=>trm_anno (f u) (g u)).
 Proof. intros f g [a H] [b K]; exists (r_trm_anno a b); intro; rewrite H,K; reflexivity. Qed.
+Lemma from_star x u : from_atom x trm_star u = trm_star.
+Proof. reflexivity. Qed.
+Lemma from_top x u : from_atom x trm_top u = trm_top.
+Proof. reflexivity. Qed.
+
+Fixpoint scoped (k:nat) (t:raw) : Prop := match t with
+ | r_trm_dangling i => i < k
+ | r_trm_abs a b t | r_trm_prod a b t => scoped k a /\ scoped k b /\ scoped (S k) t
+ | r_trm_app a b | r_trm_castup a b | r_trm_anno a b => scoped k a /\ scoped k b
+ | r_trm_castdn a => scoped k a
+ | _ => True
+ end.
+Local Lemma scoped_open_name e : forall d k x, d < k ->
+  scoped k e <-> scoped k (at_depth d (trm_var_f x) e).
+Proof.
+  induction e; intros d k z Hdk; simpl; try reflexivity.
+  { destruct (d =? i) eqn:E; simpl; try reflexivity.
+    apply Nat.eqb_eq in E; subst i; tauto. }
+  all: repeat match goal with
+    | H : forall d k x, d < k -> _ <-> _ |- context [scoped ?j (at_depth ?i (trm_var_f ?x) _)] =>
+        progress rewrite <- (H i j x) by lia
+    end; reflexivity.
+Qed.
+Lemma scoped_view k t : scoped k t <-> match view t with
+ | v_trm_dangling i => i < k
+ | v_trm_abs a b f | v_trm_prod a b f =>
+     scoped k a /\ scoped k b /\ forall x, scoped (S k) (f (trm_var_f x))
+ | v_trm_app a b | v_trm_castup a b | v_trm_anno a b =>
+     scoped k a /\ scoped k b
+ | v_trm_castdn a => scoped k a
+ | _ => True
+ end.
+Proof.
+  destruct t; simpl; try reflexivity; unfold inst;
+  rewrite (scoped_open_name t3 0 (S k) 0) by lia;
+  split; intros [a [b H]]; repeat split; auto;
+  intro z; rewrite <- (scoped_open_name t3 0 (S k) z), (scoped_open_name t3 0 (S k) 0) by lia; exact H.
+Qed.
+
+Local Lemma close_above_bound e : forall k y, names_bound e < y -> close k y e = e.
+Proof.
+  induction e; intros; simpl in *; try reflexivity.
+  { destruct (y =? x) eqn:E; [apply Nat.eqb_eq in E; subst; lia|reflexivity]. }
+  all: f_equal; match goal with H : forall _ _, _ -> _ = _ |- _ => apply H; lia end.
+Qed.
+
+Local Lemma open_under_close e : forall k x y u,
+  x <> y -> scoped k e -> names_bound u < y ->
+  at_depth (S k) u (close (S k) x (close k y e)) =
+    close k y (at_depth k u (close k x e)).
+Proof.
+  induction e; intros k z y u D C F; try reflexivity.
+  { change ((if S k =? i then u else r_trm_dangling i) =
+      close k y (if k =? i then u else r_trm_dangling i)).
+    change (i < k) in C.
+    assert ((S k =? i) = false) as E by (apply Nat.eqb_neq; lia).
+    assert ((k =? i) = false) as G by (apply Nat.eqb_neq; lia).
+    now rewrite E,G. }
+  { cbn [close]. destruct (y =? x) eqn:Ey.
+    - apply Nat.eqb_eq in Ey; subst x.
+      assert ((z =? y) = false) as E by now apply Nat.eqb_neq.
+      assert ((S k =? k) = false) as N by (apply Nat.eqb_neq; lia).
+      cbn [close]. rewrite E.
+      change ((if S k =? k then u else r_trm_dangling k) =
+        (if Nat.eqb y y then r_trm_dangling k else r_trm_var_f y)).
+      now rewrite N, Nat.eqb_refl.
+    - destruct (z =? x) eqn:Ex; cbn [close]; rewrite ?Ex.
+      + change ((if S k =? S k then u else r_trm_dangling (S k)) =
+          close k y (if k =? k then u else r_trm_dangling k)).
+        now rewrite !Nat.eqb_refl, close_above_bound.
+      + cbn [at_depth close]. now rewrite Ey. }
+  all: simpl in *; f_equal; intuition eauto.
+Qed.
+
+Lemma from_prod x y A B e u :
+  x <> y -> scoped 0 e -> names_bound u < y ->
+  from_atom x (trm_prod A B (from_atom y e)) u =
+    trm_prod (from_atom x A u) (from_atom x B u) (from_atom y (from_atom x e u)).
+Proof.
+  intros. unfold from_atom, trm_prod. rewrite !quote_inst.
+  unfold inst. simpl. f_equal. now apply open_under_close.
+Qed.
+Lemma from_abs x y A B e u :
+  x <> y -> scoped 0 e -> names_bound u < y ->
+  from_atom x (trm_abs A B (from_atom y e)) u =
+    trm_abs (from_atom x A u) (from_atom x B u) (from_atom y (from_atom x e u)).
+Proof.
+  intros. unfold from_atom, trm_abs. rewrite !quote_inst.
+  unfold inst. simpl. f_equal. now apply open_under_close.
+Qed.
 End Syntax.

@@ -138,4 +138,4 @@ Fixpoint descend (x0 : atom) (arg : expr) (perm : atom -> atom) (n : nat) (t : e
   end.
 Definition subst (x : atom) (arg body : expr) : expr :=
   descend x arg (fun z => z)
-       (S (Nat.max (max_name arg) (max_name body))) body.
+       (S (Nat.max (String.length x) (Nat.max (max_name arg) (max_name body)))) body.
