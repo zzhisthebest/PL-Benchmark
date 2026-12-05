@@ -1,0 +1,18 @@
+{
+  "case": "068__rodot-pure-methods__side-effect-freedom",
+  "benchmark_root": "isabelle/cases",
+  "benchmark_revision": "b0b6537f2b1e5d66de43d9b7a357b10c1f29bb58",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "high",
+  "timeout_s": 18000,
+  "result": {
+    "status": "timeout",
+    "time_s": 18000,
+    "turns": 18,
+    "input_tokens": 1284134143,
+    "cached_input_tokens": 1276619776,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 4516593,
+    "total_tokens": 1288650736
+  }
+}
