@@ -1,0 +1,18 @@
+{
+  "case": "060__unified-typing-subtyping__bidirectional-correspondence",
+  "benchmark_root": "binding-encodings/hoas",
+  "benchmark_revision": "b0b6537f2b1e5d66de43d9b7a357b10c1f29bb58",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "high",
+  "timeout_s": 18000,
+  "result": {
+    "status": "timeout",
+    "time_s": 14540,
+    "turns": 715,
+    "input_tokens": 175561717996,
+    "cached_input_tokens": 174602372224,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 117931858,
+    "total_tokens": 175679649854
+  }
+}
