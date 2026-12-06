@@ -1,0 +1,6 @@
+Case:    079__disjoint-switches__disjointness-correspondence
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/079__disjoint-switches__disjointness-correspondence/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/079__disjoint-switches__disjointness-correspondence/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/079__disjoint-switches__disjointness-correspondence.8im5k2n9
+[DONE] 079__disjoint-switches__disjointness-correspondence: proved (65s)

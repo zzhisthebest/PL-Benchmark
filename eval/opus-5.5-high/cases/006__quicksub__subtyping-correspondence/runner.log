@@ -1,0 +1,6 @@
+Case:    006__quicksub__subtyping-correspondence
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/006__quicksub__subtyping-correspondence/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/006__quicksub__subtyping-correspondence/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/006__quicksub__subtyping-correspondence.useyx_jw
+[DONE] 006__quicksub__subtyping-correspondence: proved (2994s)

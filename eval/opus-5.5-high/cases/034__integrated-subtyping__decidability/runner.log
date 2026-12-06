@@ -1,0 +1,6 @@
+Case:    034__integrated-subtyping__decidability
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/034__integrated-subtyping__decidability/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/034__integrated-subtyping__decidability/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/034__integrated-subtyping__decidability.rleul96t
+[DONE] 034__integrated-subtyping__decidability: proved (925s)

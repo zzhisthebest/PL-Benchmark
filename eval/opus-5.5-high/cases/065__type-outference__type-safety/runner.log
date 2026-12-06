@@ -1,0 +1,6 @@
+Case:    065__type-outference__type-safety
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/065__type-outference__type-safety/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/065__type-outference__type-safety/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/065__type-outference__type-safety.p3nl4ts8
+[DONE] 065__type-outference__type-safety: proved (204s)

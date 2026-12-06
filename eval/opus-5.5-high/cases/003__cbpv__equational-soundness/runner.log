@@ -1,0 +1,6 @@
+Case:    003__cbpv__equational-soundness
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/003__cbpv__equational-soundness/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/003__cbpv__equational-soundness/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/003__cbpv__equational-soundness.59tjmhal
+[DONE] 003__cbpv__equational-soundness: proved (878s)

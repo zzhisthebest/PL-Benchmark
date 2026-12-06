@@ -1,0 +1,6 @@
+Case:    025__pdot__type-safety
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/025__pdot__type-safety/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/025__pdot__type-safety/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/025__pdot__type-safety.eekd7mom
+[DONE] 025__pdot__type-safety: proved (3728s)

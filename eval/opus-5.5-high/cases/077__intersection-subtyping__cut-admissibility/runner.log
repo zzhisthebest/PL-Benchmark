@@ -1,0 +1,6 @@
+Case:    077__intersection-subtyping__cut-admissibility
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/077__intersection-subtyping__cut-admissibility/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/077__intersection-subtyping__cut-admissibility/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/077__intersection-subtyping__cut-admissibility._6to_1_w
+[DONE] 077__intersection-subtyping__cut-admissibility: proved (954s)

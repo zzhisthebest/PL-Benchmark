@@ -1,0 +1,6 @@
+Case:    050__boolean-qualifiers__effect-exclusion-type-safety
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/050__boolean-qualifiers__effect-exclusion-type-safety/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/050__boolean-qualifiers__effect-exclusion-type-safety/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/050__boolean-qualifiers__effect-exclusion-type-safety.1bw951g3
+[DONE] 050__boolean-qualifiers__effect-exclusion-type-safety: proved (3894s)

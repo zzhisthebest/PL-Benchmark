@@ -1,0 +1,6 @@
+Case:    054__grad__dependent-type-safety
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/054__grad__dependent-type-safety/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/054__grad__dependent-type-safety/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/054__grad__dependent-type-safety.ikf081du
+[DONE] 054__grad__dependent-type-safety: proved (3710s)

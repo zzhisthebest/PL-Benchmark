@@ -1,0 +1,6 @@
+Case:    029__dependent-merges__determinism
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/029__dependent-merges__determinism/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/029__dependent-merges__determinism/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/029__dependent-merges__determinism.9byc778s
+[DONE] 029__dependent-merges__determinism: proved (348s)

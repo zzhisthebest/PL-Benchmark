@@ -1,0 +1,6 @@
+Case:    045__refinement-featherweight-java__type-soundness
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/045__refinement-featherweight-java__type-soundness/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/045__refinement-featherweight-java__type-soundness/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/045__refinement-featherweight-java__type-soundness.gxajsb5s
+[DONE] 045__refinement-featherweight-java__type-soundness: proved (979s)

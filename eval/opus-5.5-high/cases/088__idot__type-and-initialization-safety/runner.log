@@ -1,0 +1,7 @@
+Case:    088__idot__type-and-initialization-safety
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/088__idot__type-and-initialization-safety/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/088__idot__type-and-initialization-safety/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/088__idot__type-and-initialization-safety.0t4ye951
+[CONTINUE] 088__idot__type-and-initialization-safety: turn 2, 13394s remaining; preserving proof and session
+[DONE] 088__idot__type-and-initialization-safety: proved (4976s)

@@ -1,0 +1,6 @@
+Case:    053__fsub-immutability__type-safety
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/053__fsub-immutability__type-safety/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/053__fsub-immutability__type-safety/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/053__fsub-immutability__type-safety.m_r6wdlb
+[DONE] 053__fsub-immutability__type-safety: proved (1712s)

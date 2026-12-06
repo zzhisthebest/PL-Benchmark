@@ -1,0 +1,9 @@
+Case:    004__system-f__inhabitation-reduction
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/004__system-f__inhabitation-reduction/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/004__system-f__inhabitation-reduction/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/004__system-f__inhabitation-reduction.s4ltzmhw
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 2, 11869s remaining; preserving proof and session
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 3, 6373s remaining; preserving proof and session
+[VERIFY] 004__system-f__inhabitation-reduction: checking the saved proof after timeout
+[DONE] 004__system-f__inhabitation-reduction: timeout (18000s)

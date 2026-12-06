@@ -1,0 +1,6 @@
+Case:    094__mctt__bidirectional-type-checking-correctness
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/094__mctt__bidirectional-type-checking-correctness/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/094__mctt__bidirectional-type-checking-correctness/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/094__mctt__bidirectional-type-checking-correctness.bk8i64dx
+[DONE] 094__mctt__bidirectional-type-checking-correctness: proved (8621s)

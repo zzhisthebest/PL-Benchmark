@@ -1,0 +1,6 @@
+Case:    040__cbpv-effects-coeffects__soundness
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/040__cbpv-effects-coeffects__soundness/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/040__cbpv-effects-coeffects__soundness/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/040__cbpv-effects-coeffects__soundness.dq2sr64v
+[DONE] 040__cbpv-effects-coeffects__soundness: proved (262s)

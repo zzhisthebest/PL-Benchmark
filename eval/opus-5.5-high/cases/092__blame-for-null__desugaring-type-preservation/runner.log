@@ -1,0 +1,6 @@
+Case:    092__blame-for-null__desugaring-type-preservation
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/092__blame-for-null__desugaring-type-preservation/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/092__blame-for-null__desugaring-type-preservation/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/092__blame-for-null__desugaring-type-preservation.sio_7lqd
+[DONE] 092__blame-for-null__desugaring-type-preservation: proved (94s)

@@ -1,0 +1,6 @@
+Case:    058__strong-kernel-dsub__stare-at-correspondence
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/058__strong-kernel-dsub__stare-at-correspondence/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/058__strong-kernel-dsub__stare-at-correspondence/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/058__strong-kernel-dsub__stare-at-correspondence.qte5h213
+[DONE] 058__strong-kernel-dsub__stare-at-correspondence: proved (1265s)

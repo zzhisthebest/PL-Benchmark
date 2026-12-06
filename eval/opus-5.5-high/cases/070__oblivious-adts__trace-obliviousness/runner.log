@@ -1,0 +1,7 @@
+Case:    070__oblivious-adts__trace-obliviousness
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/070__oblivious-adts__trace-obliviousness/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/070__oblivious-adts__trace-obliviousness/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/070__oblivious-adts__trace-obliviousness.cs0ni3i0
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 2, 12277s remaining; preserving proof and session
+[DONE] 070__oblivious-adts__trace-obliviousness: proved (7373s)

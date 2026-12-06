@@ -1,0 +1,6 @@
+Case:    063__qualifying-fsub__async-colour-type-safety
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/063__qualifying-fsub__async-colour-type-safety/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/063__qualifying-fsub__async-colour-type-safety/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/063__qualifying-fsub__async-colour-type-safety.ucr0uv32
+[DONE] 063__qualifying-fsub__async-colour-type-safety: proved (2777s)

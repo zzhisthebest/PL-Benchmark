@@ -1,0 +1,6 @@
+Case:    023__higher-order-locks__full-reachability
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/023__higher-order-locks__full-reachability/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/023__higher-order-locks__full-reachability/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/023__higher-order-locks__full-reachability.8m0yjnpy
+[DONE] 023__higher-order-locks__full-reachability: proved (3660s)

@@ -1,0 +1,6 @@
+Case:    061__fsub-immutability__seal-simulation
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/061__fsub-immutability__seal-simulation/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/061__fsub-immutability__seal-simulation/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/061__fsub-immutability__seal-simulation.w4zp9jls
+[DONE] 061__fsub-immutability__seal-simulation: proved (3059s)

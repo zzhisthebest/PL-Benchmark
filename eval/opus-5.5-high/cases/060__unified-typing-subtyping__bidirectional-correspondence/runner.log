@@ -1,0 +1,7 @@
+Case:    060__unified-typing-subtyping__bidirectional-correspondence
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/060__unified-typing-subtyping__bidirectional-correspondence/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/060__unified-typing-subtyping__bidirectional-correspondence/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/060__unified-typing-subtyping__bidirectional-correspondence.dur83pz5
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 2, 10078s remaining; preserving proof and session
+[DONE] 060__unified-typing-subtyping__bidirectional-correspondence: proved (8856s)

@@ -1,0 +1,6 @@
+Case:    010__recursive-kernel-fsub__subtyping-decidability
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/010__recursive-kernel-fsub__subtyping-decidability/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/010__recursive-kernel-fsub__subtyping-decidability/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/010__recursive-kernel-fsub__subtyping-decidability._f03omzs
+[DONE] 010__recursive-kernel-fsub__subtyping-decidability: proved (2807s)

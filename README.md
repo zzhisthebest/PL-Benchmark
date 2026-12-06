@@ -37,3 +37,5 @@ Set `PLBENCH_USE_CLAUDE_LOGIN=1` to use an existing Claude subscription login on
 Each case gets its own sandbox. The only task prompt is its original `card.md`, including on continuation in the same session. The verifier rebuilds the submitted proof offline and checks every target's axiom dependencies. Results, proofs, traces and logs go under `benchmarkResults/pl_benchmark/<tag>/`. Run the same command again to skip finished cases. Interrupted cases without a result restart from scratch. Keep raw traces private until reviewed.
 
 See the [Claude Sonnet 5.5 high-effort evaluation](eval/sonnet-5.5-high/) for per-case results, proofs and run logs.
+
+See the [Claude Opus 5.5 high-effort evaluation](eval/opus-5.5-high/) for the corresponding Opus results, proofs and run logs.

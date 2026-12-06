@@ -1,0 +1,6 @@
+Case:    100__typed-tree-calculus__principal-types
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/100__typed-tree-calculus__principal-types/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/100__typed-tree-calculus__principal-types/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/100__typed-tree-calculus__principal-types.jekcr6qb
+[DONE] 100__typed-tree-calculus__principal-types: proved (751s)

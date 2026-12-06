@@ -1,0 +1,6 @@
+Case:    037__typing-strictness__procedure-value-soundness
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/037__typing-strictness__procedure-value-soundness/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/037__typing-strictness__procedure-value-soundness/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/037__typing-strictness__procedure-value-soundness.r_oq4sd5
+[DONE] 037__typing-strictness__procedure-value-soundness: proved (361s)

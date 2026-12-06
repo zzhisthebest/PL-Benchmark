@@ -1,0 +1,6 @@
+Case:    020__kernel-dsub__step-subtyping-correspondence
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/020__kernel-dsub__step-subtyping-correspondence/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/020__kernel-dsub__step-subtyping-correspondence/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/020__kernel-dsub__step-subtyping-correspondence.j3bc86rg
+[DONE] 020__kernel-dsub__step-subtyping-correspondence: proved (1475s)

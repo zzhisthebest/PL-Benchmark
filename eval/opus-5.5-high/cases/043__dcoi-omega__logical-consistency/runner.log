@@ -1,0 +1,6 @@
+Case:    043__dcoi-omega__logical-consistency
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/043__dcoi-omega__logical-consistency/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/043__dcoi-omega__logical-consistency/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/043__dcoi-omega__logical-consistency.l3xdpctn
+[DONE] 043__dcoi-omega__logical-consistency: proved (3519s)

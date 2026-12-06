@@ -1,0 +1,7 @@
+Case:    067__rodot-pure-methods__type-safety
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/067__rodot-pure-methods__type-safety/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/067__rodot-pure-methods__type-safety/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/067__rodot-pure-methods__type-safety.48ei98q4
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 2, 10398s remaining; preserving proof and session
+[DONE] 067__rodot-pure-methods__type-safety: proved (9402s)

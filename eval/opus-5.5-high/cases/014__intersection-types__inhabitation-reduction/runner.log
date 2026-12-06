@@ -1,0 +1,6 @@
+Case:    014__intersection-types__inhabitation-reduction
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/014__intersection-types__inhabitation-reduction/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/014__intersection-types__inhabitation-reduction/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/014__intersection-types__inhabitation-reduction.tj0m6k4n
+[DONE] 014__intersection-types__inhabitation-reduction: proved (2234s)

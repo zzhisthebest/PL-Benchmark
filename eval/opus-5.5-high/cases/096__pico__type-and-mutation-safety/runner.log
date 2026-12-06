@@ -1,0 +1,6 @@
+Case:    096__pico__type-and-mutation-safety
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/096__pico__type-and-mutation-safety/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/096__pico__type-and-mutation-safety/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/096__pico__type-and-mutation-safety.w3js9wsm
+[DONE] 096__pico__type-and-mutation-safety: proved (844s)

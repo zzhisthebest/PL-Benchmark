@@ -1,0 +1,6 @@
+Case:    030__dependent-merges__disjointness-equivalence
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/030__dependent-merges__disjointness-equivalence/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/030__dependent-merges__disjointness-equivalence/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/030__dependent-merges__disjointness-equivalence.u27d2con
+[DONE] 030__dependent-merges__disjointness-equivalence: proved (47s)
