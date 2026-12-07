@@ -7,12 +7,14 @@
   "timeout_s": 18000,
   "result": {
     "status": "timeout",
-    "time_s": 18000,
-    "turns": 1506,
-    "input_tokens": 112590190,
-    "cached_input_tokens": 111548800,
+    "time_s": 16725,
+    "turns": 53,
+    "input_tokens": 6511333861,
+    "cached_input_tokens": 6481313664,
     "cache_creation_input_tokens": 0,
-    "output_tokens": 745749,
-    "total_tokens": 113335939
-  }
+    "output_tokens": 15378789,
+    "total_tokens": 6526712650
+  },
+  "attempt": "quota-clean-rerun",
+  "outcome_reason": "time_limit"
 }
