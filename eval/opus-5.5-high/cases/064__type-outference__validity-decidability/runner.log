@@ -1,0 +1,6 @@
+Case:    064__type-outference__validity-decidability
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/064__type-outference__validity-decidability/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/064__type-outference__validity-decidability/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/064__type-outference__validity-decidability.v3eao6gn
+[DONE] 064__type-outference__validity-decidability: proved (3139s)

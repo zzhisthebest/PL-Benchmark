@@ -1,0 +1,6 @@
+Case:    090__blame-for-null__explicit-nullability-blame
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/090__blame-for-null__explicit-nullability-blame/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/090__blame-for-null__explicit-nullability-blame/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/090__blame-for-null__explicit-nullability-blame.e51avle1
+[DONE] 090__blame-for-null__explicit-nullability-blame: proved (243s)

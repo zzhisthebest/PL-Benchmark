@@ -1,0 +1,8 @@
+Case:    016__disjoint-switches__determinism
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/016__disjoint-switches__determinism/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/016__disjoint-switches__determinism/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/016__disjoint-switches__determinism.pvxkda51
+[DONE] 016__disjoint-switches__determinism: proved (77s)
+[SKIP] 016__disjoint-switches__determinism: proved
+[SKIP] 016__disjoint-switches__determinism: proved

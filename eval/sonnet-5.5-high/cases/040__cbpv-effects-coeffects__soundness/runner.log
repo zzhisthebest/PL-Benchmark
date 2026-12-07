@@ -1,0 +1,7 @@
+Case:    040__cbpv-effects-coeffects__soundness
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/040__cbpv-effects-coeffects__soundness/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/040__cbpv-effects-coeffects__soundness/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/040__cbpv-effects-coeffects__soundness.ey8pcvq3
+[DONE] 040__cbpv-effects-coeffects__soundness: proved (287s)
+[SKIP] 040__cbpv-effects-coeffects__soundness: proved

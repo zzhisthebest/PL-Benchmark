@@ -1,0 +1,7 @@
+Case:    072__type-directed-merges__type-safety
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/072__type-directed-merges__type-safety/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/072__type-directed-merges__type-safety/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/072__type-directed-merges__type-safety.dks31u7r
+[DONE] 072__type-directed-merges__type-safety: proved (936s)
+[SKIP] 072__type-directed-merges__type-safety: proved

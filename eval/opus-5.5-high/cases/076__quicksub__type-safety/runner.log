@@ -1,0 +1,7 @@
+Case:    076__quicksub__type-safety
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/076__quicksub__type-safety/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/076__quicksub__type-safety/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/076__quicksub__type-safety.tlkna5iz
+[CONTINUE] 076__quicksub__type-safety: turn 2, 17573s remaining; preserving proof and session
+[DONE] 076__quicksub__type-safety: proved (1502s)

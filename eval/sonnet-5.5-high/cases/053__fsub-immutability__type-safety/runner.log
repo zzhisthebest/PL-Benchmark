@@ -1,0 +1,7 @@
+Case:    053__fsub-immutability__type-safety
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/053__fsub-immutability__type-safety/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/053__fsub-immutability__type-safety/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/053__fsub-immutability__type-safety.ux0qxwrv
+[DONE] 053__fsub-immutability__type-safety: proved (1322s)
+[SKIP] 053__fsub-immutability__type-safety: proved

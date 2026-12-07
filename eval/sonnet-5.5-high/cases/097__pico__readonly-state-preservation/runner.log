@@ -1,0 +1,124 @@
+Case:    097__pico__readonly-state-preservation
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/097__pico__readonly-state-preservation/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/097__pico__readonly-state-preservation/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/097__pico__readonly-state-preservation.3p_1x4i5
+[CONTINUE] 097__pico__readonly-state-preservation: turn 2, 17993s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 3, 17986s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 4, 17979s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 5, 17972s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 6, 17964s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 7, 17958s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 8, 17951s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 9, 17943s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 10, 17936s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 11, 17929s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 12, 17922s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 13, 17915s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 14, 17908s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 15, 17901s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 16, 17894s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 17, 17887s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 18, 17880s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 19, 17873s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 20, 17866s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 21, 17859s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 22, 17852s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 23, 17845s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 24, 17837s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 25, 17830s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 26, 17823s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 27, 17816s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 28, 17809s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 29, 17801s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 30, 17794s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 31, 17787s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 32, 17779s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 33, 17772s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 34, 17765s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 35, 17758s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 36, 17751s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 37, 17744s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 38, 17737s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 39, 17730s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 40, 17723s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 41, 17715s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 42, 17709s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 43, 17701s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 44, 17694s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 45, 17687s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 46, 17680s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 47, 17673s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 48, 17666s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 49, 17659s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 50, 17652s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 51, 17645s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 52, 17637s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 53, 17631s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 54, 17623s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 55, 17616s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 56, 17609s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 57, 17602s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 58, 17595s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 59, 17588s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 60, 17581s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 61, 17573s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 62, 17566s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 63, 17559s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 64, 17552s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 65, 17545s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 66, 17538s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 67, 17531s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 68, 17524s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 69, 17516s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 70, 17509s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 71, 17502s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 72, 17495s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 73, 17488s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 74, 17480s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 75, 17473s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 76, 17466s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 77, 17459s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 78, 17452s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 79, 17445s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 80, 17438s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 81, 17431s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 82, 17423s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 83, 17416s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 84, 17409s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 85, 17402s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 86, 17395s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 87, 17388s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 88, 17380s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 89, 17373s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 90, 17366s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 91, 17359s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 92, 17351s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 93, 17344s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 94, 17337s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 95, 17330s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 96, 17323s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 97, 17316s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 98, 17309s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 99, 17302s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 100, 17295s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 101, 17288s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 102, 17280s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 103, 17274s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 104, 17266s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 105, 17259s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 106, 17252s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 107, 17245s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 108, 17238s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 109, 17231s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 110, 17224s remaining; preserving proof and session
+Case:    097__pico__readonly-state-preservation
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/097__pico__readonly-state-preservation/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/097__pico__readonly-state-preservation/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/097__pico__readonly-state-preservation.h0u43_1_
+[CONTINUE] 097__pico__readonly-state-preservation: turn 2, 15775s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 3, 11274s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 4, 7950s remaining; preserving proof and session
+[CONTINUE] 097__pico__readonly-state-preservation: turn 5, 7946s remaining; preserving proof and session
+[DONE] 097__pico__readonly-state-preservation: proved (10311s)

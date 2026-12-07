@@ -1,0 +1,6 @@
+Case:    086__second-class-values__instrumented-type-soundness
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/086__second-class-values__instrumented-type-soundness/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/086__second-class-values__instrumented-type-soundness/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/086__second-class-values__instrumented-type-soundness.stvy5q_d
+[DONE] 086__second-class-values__instrumented-type-soundness: proved (110s)

@@ -1,0 +1,6 @@
+Case:    026__dependent-merges__lambda-i-encoding
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/026__dependent-merges__lambda-i-encoding/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/026__dependent-merges__lambda-i-encoding/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/026__dependent-merges__lambda-i-encoding.ti8k1na7
+[DONE] 026__dependent-merges__lambda-i-encoding: proved (64s)

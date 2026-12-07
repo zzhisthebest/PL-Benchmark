@@ -1,0 +1,24 @@
+Case:    009__recursive-kernel-fsub__preservation
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/009__recursive-kernel-fsub__preservation/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/009__recursive-kernel-fsub__preservation/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/009__recursive-kernel-fsub__preservation.130iyvu0
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 2, 17997s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 3, 17994s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 4, 17991s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 5, 17988s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 6, 17984s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 7, 17981s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 8, 17978s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 9, 17975s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 10, 17971s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 11, 17968s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 12, 17965s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 13, 17962s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 14, 17958s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 15, 17955s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 16, 17952s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 17, 17948s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 18, 17945s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 19, 17942s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 20, 17939s remaining; preserving proof and session

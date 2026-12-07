@@ -1,0 +1,10 @@
+Case:    068__rodot-pure-methods__side-effect-freedom
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/068__rodot-pure-methods__side-effect-freedom/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/068__rodot-pure-methods__side-effect-freedom/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/068__rodot-pure-methods__side-effect-freedom.r6i1pdmf
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 2, 16884s remaining; preserving proof and session
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 3, 16245s remaining; preserving proof and session
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 4, 15940s remaining; preserving proof and session
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 5, 11785s remaining; preserving proof and session
+[DONE] 068__rodot-pure-methods__side-effect-freedom: proved (15902s)

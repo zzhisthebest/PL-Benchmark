@@ -1,0 +1,19 @@
+Case:    003__cbpv__equational-soundness
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/003__cbpv__equational-soundness/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/003__cbpv__equational-soundness/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/003__cbpv__equational-soundness.9agb84cy
+[CONTINUE] 003__cbpv__equational-soundness: turn 2, 17996s remaining; preserving proof and session
+[CONTINUE] 003__cbpv__equational-soundness: turn 3, 17992s remaining; preserving proof and session
+[CONTINUE] 003__cbpv__equational-soundness: turn 4, 17988s remaining; preserving proof and session
+[CONTINUE] 003__cbpv__equational-soundness: turn 5, 17983s remaining; preserving proof and session
+[CONTINUE] 003__cbpv__equational-soundness: turn 6, 17979s remaining; preserving proof and session
+[CONTINUE] 003__cbpv__equational-soundness: turn 7, 17975s remaining; preserving proof and session
+[CONTINUE] 003__cbpv__equational-soundness: turn 8, 17970s remaining; preserving proof and session
+[CONTINUE] 003__cbpv__equational-soundness: turn 9, 17966s remaining; preserving proof and session
+[CONTINUE] 003__cbpv__equational-soundness: turn 10, 17961s remaining; preserving proof and session
+[CONTINUE] 003__cbpv__equational-soundness: turn 11, 17957s remaining; preserving proof and session
+[CONTINUE] 003__cbpv__equational-soundness: turn 12, 17953s remaining; preserving proof and session
+[CONTINUE] 003__cbpv__equational-soundness: turn 13, 17948s remaining; preserving proof and session
+[CONTINUE] 003__cbpv__equational-soundness: turn 14, 17944s remaining; preserving proof and session
+[CONTINUE] 003__cbpv__equational-soundness: turn 15, 17939s remaining; preserving proof and session

@@ -1,0 +1,7 @@
+Case:    044__self-dual-session-types__typing-admissibility
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/044__self-dual-session-types__typing-admissibility/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/044__self-dual-session-types__typing-admissibility/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/044__self-dual-session-types__typing-admissibility.0fb4mnxp
+[DONE] 044__self-dual-session-types__typing-admissibility: proved (371s)
+[SKIP] 044__self-dual-session-types__typing-admissibility: proved

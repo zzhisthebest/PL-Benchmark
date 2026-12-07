@@ -1,0 +1,8 @@
+Case:    032__disjoint-switches__subtyping-equivalence
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/032__disjoint-switches__subtyping-equivalence/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/032__disjoint-switches__subtyping-equivalence/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/032__disjoint-switches__subtyping-equivalence.x6c6ewa2
+[DONE] 032__disjoint-switches__subtyping-equivalence: proved (1062s)
+[SKIP] 032__disjoint-switches__subtyping-equivalence: proved
+[SKIP] 032__disjoint-switches__subtyping-equivalence: proved

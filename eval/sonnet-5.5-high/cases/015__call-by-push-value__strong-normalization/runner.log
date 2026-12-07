@@ -1,0 +1,8 @@
+Case:    015__call-by-push-value__strong-normalization
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/015__call-by-push-value__strong-normalization/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/015__call-by-push-value__strong-normalization/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/015__call-by-push-value__strong-normalization.l_g28zyf
+[DONE] 015__call-by-push-value__strong-normalization: proved (1431s)
+[SKIP] 015__call-by-push-value__strong-normalization: proved
+[SKIP] 015__call-by-push-value__strong-normalization: proved

@@ -1,0 +1,6 @@
+Case:    098__full-iso-recursive-subtyping__type-safety
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/098__full-iso-recursive-subtyping__type-safety/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/098__full-iso-recursive-subtyping__type-safety/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/098__full-iso-recursive-subtyping__type-safety.a8zz0igc
+[DONE] 098__full-iso-recursive-subtyping__type-safety: proved (1482s)

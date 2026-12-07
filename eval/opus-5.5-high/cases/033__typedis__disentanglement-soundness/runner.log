@@ -1,0 +1,10 @@
+Case:    033__typedis__disentanglement-soundness
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/033__typedis__disentanglement-soundness/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/033__typedis__disentanglement-soundness/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/033__typedis__disentanglement-soundness.856wt_7m
+[CONTINUE] 033__typedis__disentanglement-soundness: turn 2, 8665s remaining; preserving proof and session
+[CONTINUE] 033__typedis__disentanglement-soundness: turn 3, 8073s remaining; preserving proof and session
+[CONTINUE] 033__typedis__disentanglement-soundness: turn 4, 7458s remaining; preserving proof and session
+[CONTINUE] 033__typedis__disentanglement-soundness: turn 5, 7011s remaining; preserving proof and session
+[DONE] 033__typedis__disentanglement-soundness: proved (13721s)

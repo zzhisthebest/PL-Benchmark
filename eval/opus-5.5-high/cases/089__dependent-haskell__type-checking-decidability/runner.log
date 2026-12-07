@@ -1,0 +1,6 @@
+Case:    089__dependent-haskell__type-checking-decidability
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/089__dependent-haskell__type-checking-decidability/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/089__dependent-haskell__type-checking-decidability/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/089__dependent-haskell__type-checking-decidability.hz8b_yol
+[DONE] 089__dependent-haskell__type-checking-decidability: proved (10961s)

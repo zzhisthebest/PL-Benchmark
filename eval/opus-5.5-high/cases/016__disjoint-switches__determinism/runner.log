@@ -1,0 +1,6 @@
+Case:    016__disjoint-switches__determinism
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/016__disjoint-switches__determinism/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/016__disjoint-switches__determinism/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/016__disjoint-switches__determinism.va6j61dm
+[DONE] 016__disjoint-switches__determinism: proved (82s)

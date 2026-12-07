@@ -1,0 +1,6 @@
+Case:    097__pico__readonly-state-preservation
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/097__pico__readonly-state-preservation/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/097__pico__readonly-state-preservation/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/097__pico__readonly-state-preservation.43tucqpt
+[DONE] 097__pico__readonly-state-preservation: proved (2960s)

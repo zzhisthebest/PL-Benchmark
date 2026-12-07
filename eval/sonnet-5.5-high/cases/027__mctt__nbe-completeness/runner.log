@@ -1,0 +1,8 @@
+Case:    027__mctt__nbe-completeness
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/027__mctt__nbe-completeness/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/027__mctt__nbe-completeness/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/027__mctt__nbe-completeness.z5sly4w5
+[DONE] 027__mctt__nbe-completeness: proved (2035s)
+[SKIP] 027__mctt__nbe-completeness: proved
+[SKIP] 027__mctt__nbe-completeness: proved

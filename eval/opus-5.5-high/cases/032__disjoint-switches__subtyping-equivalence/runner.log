@@ -1,0 +1,6 @@
+Case:    032__disjoint-switches__subtyping-equivalence
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/032__disjoint-switches__subtyping-equivalence/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/032__disjoint-switches__subtyping-equivalence/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/032__disjoint-switches__subtyping-equivalence.61hmtuc8
+[DONE] 032__disjoint-switches__subtyping-equivalence: proved (1823s)

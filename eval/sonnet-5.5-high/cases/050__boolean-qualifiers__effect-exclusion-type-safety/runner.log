@@ -1,0 +1,7 @@
+Case:    050__boolean-qualifiers__effect-exclusion-type-safety
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/050__boolean-qualifiers__effect-exclusion-type-safety/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/050__boolean-qualifiers__effect-exclusion-type-safety/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/050__boolean-qualifiers__effect-exclusion-type-safety.755dfgwv
+[DONE] 050__boolean-qualifiers__effect-exclusion-type-safety: proved (1928s)
+[SKIP] 050__boolean-qualifiers__effect-exclusion-type-safety: proved

@@ -1,0 +1,6 @@
+Case:    055__duotyping__subtyping-correspondence
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/055__duotyping__subtyping-correspondence/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/055__duotyping__subtyping-correspondence/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/055__duotyping__subtyping-correspondence.1lej_4_v
+[DONE] 055__duotyping__subtyping-correspondence: proved (51s)

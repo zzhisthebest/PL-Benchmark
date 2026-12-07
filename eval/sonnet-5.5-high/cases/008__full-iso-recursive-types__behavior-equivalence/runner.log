@@ -1,0 +1,8 @@
+Case:    008__full-iso-recursive-types__behavior-equivalence
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/008__full-iso-recursive-types__behavior-equivalence/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/008__full-iso-recursive-types__behavior-equivalence/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/008__full-iso-recursive-types__behavior-equivalence.4gfgad7z
+[DONE] 008__full-iso-recursive-types__behavior-equivalence: proved (940s)
+[SKIP] 008__full-iso-recursive-types__behavior-equivalence: proved
+[SKIP] 008__full-iso-recursive-types__behavior-equivalence: proved

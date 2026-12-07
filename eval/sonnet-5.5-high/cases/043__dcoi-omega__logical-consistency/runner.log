@@ -1,0 +1,7 @@
+Case:    043__dcoi-omega__logical-consistency
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/043__dcoi-omega__logical-consistency/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/043__dcoi-omega__logical-consistency/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/043__dcoi-omega__logical-consistency.l23ejkbb
+[DONE] 043__dcoi-omega__logical-consistency: proved (2058s)
+[SKIP] 043__dcoi-omega__logical-consistency: proved

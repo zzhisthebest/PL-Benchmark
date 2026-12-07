@@ -1,0 +1,7 @@
+Case:    069__typing-strictness__cbn-cbpv-translation
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/069__typing-strictness__cbn-cbpv-translation/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/069__typing-strictness__cbn-cbpv-translation/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/069__typing-strictness__cbn-cbpv-translation.7i9pzff6
+[DONE] 069__typing-strictness__cbn-cbpv-translation: proved (671s)
+[SKIP] 069__typing-strictness__cbn-cbpv-translation: proved

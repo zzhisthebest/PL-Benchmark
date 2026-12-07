@@ -1,0 +1,7 @@
+Case:    073__dependent-indistinguishability__noninterference
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/073__dependent-indistinguishability__noninterference/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/073__dependent-indistinguishability__noninterference/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/073__dependent-indistinguishability__noninterference.0ld1pffj
+[CONTINUE] 073__dependent-indistinguishability__noninterference: turn 2, 13338s remaining; preserving proof and session
+[DONE] 073__dependent-indistinguishability__noninterference: proved (6782s)

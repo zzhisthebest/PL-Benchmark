@@ -1,0 +1,6 @@
+Case:    015__call-by-push-value__strong-normalization
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/015__call-by-push-value__strong-normalization/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/015__call-by-push-value__strong-normalization/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/015__call-by-push-value__strong-normalization.top62wqm
+[DONE] 015__call-by-push-value__strong-normalization: proved (474s)

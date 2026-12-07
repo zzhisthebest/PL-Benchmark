@@ -1,0 +1,6 @@
+Case:    052__rodot-pure-methods__immutability-guarantee
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/052__rodot-pure-methods__immutability-guarantee/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/052__rodot-pure-methods__immutability-guarantee/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/052__rodot-pure-methods__immutability-guarantee.wytqe53u
+[DONE] 052__rodot-pure-methods__immutability-guarantee: proved (8058s)

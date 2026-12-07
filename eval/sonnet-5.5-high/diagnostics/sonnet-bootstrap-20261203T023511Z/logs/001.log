@@ -1,0 +1,32 @@
+Case:    001__uniform-intersection__typability
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/001__uniform-intersection__typability/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/001__uniform-intersection__typability/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/001__uniform-intersection__typability.mz3tzghu
+[CONTINUE] 001__uniform-intersection__typability: turn 2, 17998s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 3, 17996s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 4, 17994s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 5, 17991s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 6, 17989s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 7, 17987s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 8, 17984s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 9, 17982s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 10, 17980s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 11, 17977s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 12, 17975s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 13, 17973s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 14, 17970s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 15, 17968s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 16, 17965s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 17, 17963s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 18, 17961s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 19, 17958s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 20, 17956s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 21, 17954s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 22, 17951s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 23, 17949s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 24, 17947s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 25, 17944s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 26, 17942s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 27, 17940s remaining; preserving proof and session
+[CONTINUE] 001__uniform-intersection__typability: turn 28, 17937s remaining; preserving proof and session

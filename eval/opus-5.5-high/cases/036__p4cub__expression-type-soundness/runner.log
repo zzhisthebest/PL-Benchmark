@@ -1,0 +1,6 @@
+Case:    036__p4cub__expression-type-soundness
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/036__p4cub__expression-type-soundness/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/036__p4cub__expression-type-soundness/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/036__p4cub__expression-type-soundness.sdojllqk
+[DONE] 036__p4cub__expression-type-soundness: proved (445s)

@@ -1,0 +1,7 @@
+Case:    090__blame-for-null__explicit-nullability-blame
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/090__blame-for-null__explicit-nullability-blame/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/090__blame-for-null__explicit-nullability-blame/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/090__blame-for-null__explicit-nullability-blame.2f_tid1b
+[DONE] 090__blame-for-null__explicit-nullability-blame: proved (225s)
+[SKIP] 090__blame-for-null__explicit-nullability-blame: proved

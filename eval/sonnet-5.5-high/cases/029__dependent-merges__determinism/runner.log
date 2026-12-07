@@ -1,0 +1,7 @@
+Case:    029__dependent-merges__determinism
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/029__dependent-merges__determinism/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/029__dependent-merges__determinism/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/029__dependent-merges__determinism.njdegb6p
+[DONE] 029__dependent-merges__determinism: proved (658s)
+[SKIP] 029__dependent-merges__determinism: proved

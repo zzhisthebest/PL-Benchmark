@@ -1,0 +1,6 @@
+Case:    035__scoped-arenas__type-safety
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/035__scoped-arenas__type-safety/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/035__scoped-arenas__type-safety/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/035__scoped-arenas__type-safety.x_blgj6d
+[DONE] 035__scoped-arenas__type-safety: proved (9751s)

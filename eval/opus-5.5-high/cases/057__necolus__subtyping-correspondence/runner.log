@@ -1,0 +1,6 @@
+Case:    057__necolus__subtyping-correspondence
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/057__necolus__subtyping-correspondence/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/057__necolus__subtyping-correspondence/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/057__necolus__subtyping-correspondence.7wu4hwhe
+[DONE] 057__necolus__subtyping-correspondence: proved (181s)

@@ -1,0 +1,7 @@
+Case:    055__duotyping__subtyping-correspondence
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/055__duotyping__subtyping-correspondence/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/055__duotyping__subtyping-correspondence/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/055__duotyping__subtyping-correspondence.op0emz8j
+[DONE] 055__duotyping__subtyping-correspondence: proved (33s)
+[SKIP] 055__duotyping__subtyping-correspondence: proved

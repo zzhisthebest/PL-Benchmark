@@ -1,0 +1,8 @@
+Case:    026__dependent-merges__lambda-i-encoding
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/026__dependent-merges__lambda-i-encoding/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/026__dependent-merges__lambda-i-encoding/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/026__dependent-merges__lambda-i-encoding.2oquy18j
+[DONE] 026__dependent-merges__lambda-i-encoding: proved (59s)
+[SKIP] 026__dependent-merges__lambda-i-encoding: proved
+[SKIP] 026__dependent-merges__lambda-i-encoding: proved

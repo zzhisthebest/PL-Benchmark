@@ -1,0 +1,25 @@
+Case:    007__full-iso-recursive-types__cast-correspondence
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/007__full-iso-recursive-types__cast-correspondence/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/007__full-iso-recursive-types__cast-correspondence/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/007__full-iso-recursive-types__cast-correspondence.b623gap8
+[CONTINUE] 007__full-iso-recursive-types__cast-correspondence: turn 2, 17997s remaining; preserving proof and session
+[CONTINUE] 007__full-iso-recursive-types__cast-correspondence: turn 3, 17994s remaining; preserving proof and session
+[CONTINUE] 007__full-iso-recursive-types__cast-correspondence: turn 4, 17991s remaining; preserving proof and session
+[CONTINUE] 007__full-iso-recursive-types__cast-correspondence: turn 5, 17988s remaining; preserving proof and session
+[CONTINUE] 007__full-iso-recursive-types__cast-correspondence: turn 6, 17985s remaining; preserving proof and session
+[CONTINUE] 007__full-iso-recursive-types__cast-correspondence: turn 7, 17982s remaining; preserving proof and session
+[CONTINUE] 007__full-iso-recursive-types__cast-correspondence: turn 8, 17979s remaining; preserving proof and session
+[CONTINUE] 007__full-iso-recursive-types__cast-correspondence: turn 9, 17976s remaining; preserving proof and session
+[CONTINUE] 007__full-iso-recursive-types__cast-correspondence: turn 10, 17973s remaining; preserving proof and session
+[CONTINUE] 007__full-iso-recursive-types__cast-correspondence: turn 11, 17969s remaining; preserving proof and session
+[CONTINUE] 007__full-iso-recursive-types__cast-correspondence: turn 12, 17966s remaining; preserving proof and session
+[CONTINUE] 007__full-iso-recursive-types__cast-correspondence: turn 13, 17963s remaining; preserving proof and session
+[CONTINUE] 007__full-iso-recursive-types__cast-correspondence: turn 14, 17960s remaining; preserving proof and session
+[CONTINUE] 007__full-iso-recursive-types__cast-correspondence: turn 15, 17957s remaining; preserving proof and session
+[CONTINUE] 007__full-iso-recursive-types__cast-correspondence: turn 16, 17954s remaining; preserving proof and session
+[CONTINUE] 007__full-iso-recursive-types__cast-correspondence: turn 17, 17951s remaining; preserving proof and session
+[CONTINUE] 007__full-iso-recursive-types__cast-correspondence: turn 18, 17948s remaining; preserving proof and session
+[CONTINUE] 007__full-iso-recursive-types__cast-correspondence: turn 19, 17945s remaining; preserving proof and session
+[CONTINUE] 007__full-iso-recursive-types__cast-correspondence: turn 20, 17942s remaining; preserving proof and session
+[CONTINUE] 007__full-iso-recursive-types__cast-correspondence: turn 21, 17939s remaining; preserving proof and session

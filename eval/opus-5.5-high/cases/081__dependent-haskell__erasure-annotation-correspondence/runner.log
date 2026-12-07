@@ -1,0 +1,7 @@
+Case:    081__dependent-haskell__erasure-annotation-correspondence
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/081__dependent-haskell__erasure-annotation-correspondence/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/081__dependent-haskell__erasure-annotation-correspondence/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/081__dependent-haskell__erasure-annotation-correspondence.gx2khk98
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 2, 8670s remaining; preserving proof and session
+[DONE] 081__dependent-haskell__erasure-annotation-correspondence: proved (9848s)

@@ -1,0 +1,18 @@
+{
+  "case": "070__oblivious-adts__trace-obliviousness",
+  "benchmark_root": "binding-encodings/named",
+  "benchmark_revision": "b0b6537f2b1e5d66de43d9b7a357b10c1f29bb58",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "high",
+  "timeout_s": 18000,
+  "result": {
+    "status": "proved",
+    "time_s": 6406,
+    "turns": 3,
+    "input_tokens": 156870335,
+    "cached_input_tokens": 155989632,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 406138,
+    "total_tokens": 157276473
+  }
+}

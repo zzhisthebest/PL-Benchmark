@@ -1,0 +1,6 @@
+Case:    027__mctt__nbe-completeness
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/027__mctt__nbe-completeness/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/027__mctt__nbe-completeness/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/027__mctt__nbe-completeness.151piddm
+[DONE] 027__mctt__nbe-completeness: proved (2961s)

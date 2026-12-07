@@ -1,0 +1,6 @@
+Case:    017__catala-default-calculus__compilation-correctness
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/017__catala-default-calculus__compilation-correctness/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/017__catala-default-calculus__compilation-correctness/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/017__catala-default-calculus__compilation-correctness.m4ioat30
+[DONE] 017__catala-default-calculus__compilation-correctness: proved (287s)

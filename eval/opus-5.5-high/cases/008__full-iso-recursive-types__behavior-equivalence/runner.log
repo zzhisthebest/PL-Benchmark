@@ -1,0 +1,6 @@
+Case:    008__full-iso-recursive-types__behavior-equivalence
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/008__full-iso-recursive-types__behavior-equivalence/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/008__full-iso-recursive-types__behavior-equivalence/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/008__full-iso-recursive-types__behavior-equivalence.ljehn1bc
+[DONE] 008__full-iso-recursive-types__behavior-equivalence: proved (665s)

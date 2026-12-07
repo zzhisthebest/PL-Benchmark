@@ -1,0 +1,10 @@
+Case:    010__recursive-kernel-fsub__subtyping-decidability
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/010__recursive-kernel-fsub__subtyping-decidability/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/010__recursive-kernel-fsub__subtyping-decidability/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/010__recursive-kernel-fsub__subtyping-decidability.eyrblknc
+[CONTINUE] 010__recursive-kernel-fsub__subtyping-decidability: turn 2, 16791s remaining; preserving proof and session
+[CONTINUE] 010__recursive-kernel-fsub__subtyping-decidability: turn 3, 16454s remaining; preserving proof and session
+[CONTINUE] 010__recursive-kernel-fsub__subtyping-decidability: turn 4, 14627s remaining; preserving proof and session
+[DONE] 010__recursive-kernel-fsub__subtyping-decidability: proved (5819s)
+[SKIP] 010__recursive-kernel-fsub__subtyping-decidability: proved

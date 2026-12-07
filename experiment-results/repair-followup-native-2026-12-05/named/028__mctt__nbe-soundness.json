@@ -1,0 +1,18 @@
+{
+  "case": "028__mctt__nbe-soundness",
+  "benchmark_root": "binding-encodings/named",
+  "benchmark_revision": "b0b6537f2b1e5d66de43d9b7a357b10c1f29bb58",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "high",
+  "timeout_s": 18000,
+  "result": {
+    "status": "proved",
+    "time_s": 14106,
+    "turns": 8,
+    "input_tokens": 741002657,
+    "cached_input_tokens": 731681408,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 2713791,
+    "total_tokens": 743716448
+  }
+}

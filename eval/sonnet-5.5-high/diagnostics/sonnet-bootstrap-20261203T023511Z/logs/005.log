@@ -1,0 +1,32 @@
+Case:    005__intersection-subtyping__logical-characterization
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/005__intersection-subtyping__logical-characterization/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/005__intersection-subtyping__logical-characterization/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/005__intersection-subtyping__logical-characterization.zsc7phz0
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 2, 17998s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 3, 17996s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 4, 17994s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 5, 17991s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 6, 17989s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 7, 17987s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 8, 17984s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 9, 17982s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 10, 17980s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 11, 17977s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 12, 17975s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 13, 17973s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 14, 17970s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 15, 17968s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 16, 17966s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 17, 17963s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 18, 17961s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 19, 17959s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 20, 17956s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 21, 17954s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 22, 17952s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 23, 17949s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 24, 17947s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 25, 17944s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 26, 17942s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 27, 17940s remaining; preserving proof and session
+[CONTINUE] 005__intersection-subtyping__logical-characterization: turn 28, 17937s remaining; preserving proof and session

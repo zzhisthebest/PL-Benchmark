@@ -1,0 +1,18 @@
+{
+  "case": "099__typed-tree-calculus__type-preservation",
+  "benchmark_root": "binding-encodings/named",
+  "benchmark_revision": "b0b6537f2b1e5d66de43d9b7a357b10c1f29bb58",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "high",
+  "timeout_s": 18000,
+  "result": {
+    "status": "proved",
+    "time_s": 3125,
+    "turns": 2,
+    "input_tokens": 23098262,
+    "cached_input_tokens": 22814720,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 169766,
+    "total_tokens": 23268028
+  }
+}

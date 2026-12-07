@@ -1,0 +1,27 @@
+Case:    004__system-f__inhabitation-reduction
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/004__system-f__inhabitation-reduction/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/004__system-f__inhabitation-reduction/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/004__system-f__inhabitation-reduction.ik9f3qjl
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 2, 17998s remaining; preserving proof and session
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 3, 17995s remaining; preserving proof and session
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 4, 17992s remaining; preserving proof and session
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 5, 17989s remaining; preserving proof and session
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 6, 17987s remaining; preserving proof and session
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 7, 17984s remaining; preserving proof and session
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 8, 17981s remaining; preserving proof and session
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 9, 17978s remaining; preserving proof and session
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 10, 17975s remaining; preserving proof and session
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 11, 17973s remaining; preserving proof and session
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 12, 17970s remaining; preserving proof and session
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 13, 17967s remaining; preserving proof and session
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 14, 17964s remaining; preserving proof and session
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 15, 17961s remaining; preserving proof and session
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 16, 17958s remaining; preserving proof and session
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 17, 17955s remaining; preserving proof and session
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 18, 17952s remaining; preserving proof and session
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 19, 17950s remaining; preserving proof and session
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 20, 17947s remaining; preserving proof and session
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 21, 17944s remaining; preserving proof and session
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 22, 17941s remaining; preserving proof and session
+[CONTINUE] 004__system-f__inhabitation-reduction: turn 23, 17938s remaining; preserving proof and session

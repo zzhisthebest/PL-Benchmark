@@ -1,0 +1,8 @@
+Case:    012__compositional-calculus__type-safety
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/012__compositional-calculus__type-safety/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/012__compositional-calculus__type-safety/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/012__compositional-calculus__type-safety.2tfgn4u4
+[DONE] 012__compositional-calculus__type-safety: proved (2454s)
+[SKIP] 012__compositional-calculus__type-safety: proved
+[SKIP] 012__compositional-calculus__type-safety: proved

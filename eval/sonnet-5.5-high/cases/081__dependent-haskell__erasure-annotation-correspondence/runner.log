@@ -1,0 +1,6 @@
+Case:    081__dependent-haskell__erasure-annotation-correspondence
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/081__dependent-haskell__erasure-annotation-correspondence/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/081__dependent-haskell__erasure-annotation-correspondence/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/081__dependent-haskell__erasure-annotation-correspondence.ra4_h1rc
+[DONE] 081__dependent-haskell__erasure-annotation-correspondence: proved (5691s)

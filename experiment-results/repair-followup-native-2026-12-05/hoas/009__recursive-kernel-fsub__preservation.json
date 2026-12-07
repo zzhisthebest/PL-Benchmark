@@ -1,0 +1,20 @@
+{
+  "case": "009__recursive-kernel-fsub__preservation",
+  "benchmark_root": "binding-encodings/hoas",
+  "benchmark_revision": "b0b6537f2b1e5d66de43d9b7a357b10c1f29bb58",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "high",
+  "timeout_s": 18000,
+  "result": {
+    "status": "timeout",
+    "time_s": 1472,
+    "turns": 55,
+    "input_tokens": 20794804719,
+    "cached_input_tokens": 20689226624,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 11212574,
+    "total_tokens": 20806017293
+  },
+  "attempt": "resume-before-quota-error",
+  "outcome_reason": "time_limit"
+}

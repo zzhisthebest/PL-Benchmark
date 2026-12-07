@@ -1,0 +1,8 @@
+Case:    009__recursive-kernel-fsub__preservation
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/009__recursive-kernel-fsub__preservation/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/009__recursive-kernel-fsub__preservation/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/009__recursive-kernel-fsub__preservation.7yc2u3ks
+[DONE] 009__recursive-kernel-fsub__preservation: proved (5877s)
+[SKIP] 009__recursive-kernel-fsub__preservation: proved
+[SKIP] 009__recursive-kernel-fsub__preservation: proved

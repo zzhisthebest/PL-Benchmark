@@ -1,0 +1,6 @@
+Case:    087__second-class-values__stack-evaluation-equivalence
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/087__second-class-values__stack-evaluation-equivalence/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/087__second-class-values__stack-evaluation-equivalence/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/087__second-class-values__stack-evaluation-equivalence.mew0zejp
+[DONE] 087__second-class-values__stack-evaluation-equivalence: proved (971s)

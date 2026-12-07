@@ -1,0 +1,8 @@
+Case:    013__type-directed-merges__reduction-soundness
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/013__type-directed-merges__reduction-soundness/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/013__type-directed-merges__reduction-soundness/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/013__type-directed-merges__reduction-soundness.8zfm_1d9
+[DONE] 013__type-directed-merges__reduction-soundness: proved (132s)
+[SKIP] 013__type-directed-merges__reduction-soundness: proved
+[SKIP] 013__type-directed-merges__reduction-soundness: proved

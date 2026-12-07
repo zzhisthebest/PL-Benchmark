@@ -1,0 +1,8 @@
+Case:    003__cbpv__equational-soundness
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/003__cbpv__equational-soundness/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/003__cbpv__equational-soundness/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/003__cbpv__equational-soundness.hcp7fdom
+[DONE] 003__cbpv__equational-soundness: proved (1405s)
+[SKIP] 003__cbpv__equational-soundness: proved
+[SKIP] 003__cbpv__equational-soundness: proved

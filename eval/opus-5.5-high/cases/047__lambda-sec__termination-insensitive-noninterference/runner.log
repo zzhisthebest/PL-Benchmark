@@ -1,0 +1,6 @@
+Case:    047__lambda-sec__termination-insensitive-noninterference
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/047__lambda-sec__termination-insensitive-noninterference/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/047__lambda-sec__termination-insensitive-noninterference/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/047__lambda-sec__termination-insensitive-noninterference.1koryup6
+[DONE] 047__lambda-sec__termination-insensitive-noninterference: proved (2390s)

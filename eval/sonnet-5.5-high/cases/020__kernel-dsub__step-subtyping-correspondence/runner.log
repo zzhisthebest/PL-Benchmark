@@ -1,0 +1,8 @@
+Case:    020__kernel-dsub__step-subtyping-correspondence
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/020__kernel-dsub__step-subtyping-correspondence/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/020__kernel-dsub__step-subtyping-correspondence/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/020__kernel-dsub__step-subtyping-correspondence.n1ux9vp0
+[DONE] 020__kernel-dsub__step-subtyping-correspondence: proved (619s)
+[SKIP] 020__kernel-dsub__step-subtyping-correspondence: proved
+[SKIP] 020__kernel-dsub__step-subtyping-correspondence: proved

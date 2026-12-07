@@ -1,0 +1,7 @@
+Case:    074__dependent-indistinguishability__type-safety
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/074__dependent-indistinguishability__type-safety/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/074__dependent-indistinguishability__type-safety/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/074__dependent-indistinguishability__type-safety.p027zdzc
+[DONE] 074__dependent-indistinguishability__type-safety: proved (2581s)
+[SKIP] 074__dependent-indistinguishability__type-safety: proved

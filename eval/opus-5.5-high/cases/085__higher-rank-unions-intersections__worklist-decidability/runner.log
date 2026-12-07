@@ -1,0 +1,6 @@
+Case:    085__higher-rank-unions-intersections__worklist-decidability
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/085__higher-rank-unions-intersections__worklist-decidability/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/085__higher-rank-unions-intersections__worklist-decidability/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/085__higher-rank-unions-intersections__worklist-decidability.q60re_ul
+[DONE] 085__higher-rank-unions-intersections__worklist-decidability: proved (4998s)

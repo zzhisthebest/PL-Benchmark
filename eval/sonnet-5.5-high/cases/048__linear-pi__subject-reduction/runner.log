@@ -1,0 +1,18 @@
+Case:    048__linear-pi__subject-reduction
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/048__linear-pi__subject-reduction/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/048__linear-pi__subject-reduction/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/048__linear-pi__subject-reduction.kmxw903p
+[CONTINUE] 048__linear-pi__subject-reduction: turn 2, 17734s remaining; preserving proof and session
+[CONTINUE] 048__linear-pi__subject-reduction: turn 3, 17664s remaining; preserving proof and session
+[CONTINUE] 048__linear-pi__subject-reduction: turn 4, 17590s remaining; preserving proof and session
+[CONTINUE] 048__linear-pi__subject-reduction: turn 5, 17006s remaining; preserving proof and session
+[CONTINUE] 048__linear-pi__subject-reduction: turn 6, 16984s remaining; preserving proof and session
+[CONTINUE] 048__linear-pi__subject-reduction: turn 7, 16795s remaining; preserving proof and session
+[CONTINUE] 048__linear-pi__subject-reduction: turn 8, 16784s remaining; preserving proof and session
+[CONTINUE] 048__linear-pi__subject-reduction: turn 9, 16774s remaining; preserving proof and session
+[CONTINUE] 048__linear-pi__subject-reduction: turn 10, 16764s remaining; preserving proof and session
+[CONTINUE] 048__linear-pi__subject-reduction: turn 11, 16755s remaining; preserving proof and session
+[CONTINUE] 048__linear-pi__subject-reduction: turn 12, 16746s remaining; preserving proof and session
+[DONE] 048__linear-pi__subject-reduction: proved (2881s)
+[SKIP] 048__linear-pi__subject-reduction: proved

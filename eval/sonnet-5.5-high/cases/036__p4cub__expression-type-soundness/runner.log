@@ -1,0 +1,7 @@
+Case:    036__p4cub__expression-type-soundness
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/036__p4cub__expression-type-soundness/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/036__p4cub__expression-type-soundness/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/036__p4cub__expression-type-soundness.p1lr2sr7
+[DONE] 036__p4cub__expression-type-soundness: proved (542s)
+[SKIP] 036__p4cub__expression-type-soundness: proved

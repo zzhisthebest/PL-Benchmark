@@ -1,0 +1,17 @@
+Case:    006__quicksub__subtyping-correspondence
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/006__quicksub__subtyping-correspondence/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/006__quicksub__subtyping-correspondence/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/006__quicksub__subtyping-correspondence.w9d2rp9g
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 2, 17996s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 3, 17991s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 4, 17986s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 5, 17981s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 6, 17976s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 7, 17971s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 8, 17966s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 9, 17961s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 10, 17956s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 11, 17951s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 12, 17946s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 13, 17941s remaining; preserving proof and session

@@ -1,0 +1,6 @@
+Case:    078__self-dual-session-types__global-progress
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/078__self-dual-session-types__global-progress/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/078__self-dual-session-types__global-progress/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/078__self-dual-session-types__global-progress.zzny1sv6
+[DONE] 078__self-dual-session-types__global-progress: proved (1788s)

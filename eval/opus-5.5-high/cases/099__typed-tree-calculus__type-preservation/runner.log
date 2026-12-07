@@ -1,0 +1,6 @@
+Case:    099__typed-tree-calculus__type-preservation
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/099__typed-tree-calculus__type-preservation/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/099__typed-tree-calculus__type-preservation/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/099__typed-tree-calculus__type-preservation.c9duc00g
+[DONE] 099__typed-tree-calculus__type-preservation: proved (3683s)

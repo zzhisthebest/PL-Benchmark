@@ -1,0 +1,7 @@
+Case:    059__unified-typing-subtyping__type-safety
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/059__unified-typing-subtyping__type-safety/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/059__unified-typing-subtyping__type-safety/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/059__unified-typing-subtyping__type-safety.w6to30pu
+[DONE] 059__unified-typing-subtyping__type-safety: proved (1826s)
+[SKIP] 059__unified-typing-subtyping__type-safety: proved

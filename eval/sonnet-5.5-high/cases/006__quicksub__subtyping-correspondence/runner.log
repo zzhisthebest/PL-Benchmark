@@ -1,0 +1,8 @@
+Case:    006__quicksub__subtyping-correspondence
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/006__quicksub__subtyping-correspondence/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/006__quicksub__subtyping-correspondence/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/006__quicksub__subtyping-correspondence.q29xv_2x
+[DONE] 006__quicksub__subtyping-correspondence: proved (3115s)
+[SKIP] 006__quicksub__subtyping-correspondence: proved
+[SKIP] 006__quicksub__subtyping-correspondence: proved

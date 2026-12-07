@@ -1,0 +1,7 @@
+Case:    062__qualifying-fsub__capture-prediction
+Results: benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/results_sonnet55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/062__qualifying-fsub__capture-prediction/proofs_sonnet55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/sonnet55_cc_high_18000s/062__qualifying-fsub__capture-prediction/traces_sonnet55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/062__qualifying-fsub__capture-prediction.6lhi4e15
+[DONE] 062__qualifying-fsub__capture-prediction: proved (158s)
+[SKIP] 062__qualifying-fsub__capture-prediction: proved

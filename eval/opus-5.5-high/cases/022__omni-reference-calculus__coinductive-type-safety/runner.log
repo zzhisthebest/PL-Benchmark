@@ -1,0 +1,6 @@
+Case:    022__omni-reference-calculus__coinductive-type-safety
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/022__omni-reference-calculus__coinductive-type-safety/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/022__omni-reference-calculus__coinductive-type-safety/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/022__omni-reference-calculus__coinductive-type-safety.wyqmm_iy
+[DONE] 022__omni-reference-calculus__coinductive-type-safety: proved (242s)

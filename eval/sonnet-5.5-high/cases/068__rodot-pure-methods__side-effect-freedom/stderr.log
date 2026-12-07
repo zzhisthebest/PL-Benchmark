@@ -1,0 +1,3 @@
+docker: Error response from daemon: Conflict. The container name "/plbench-068__rodot-pure-methods__side-effect-freedom.oqostoal" is already in use by container "83fd5223f24bcc1d73af97bd2884a62d930e5dee89829f0f57e6b738296517ee". You have to remove (or rename) that container to be able to reuse that name.
+
+Run 'docker run --help' for more information

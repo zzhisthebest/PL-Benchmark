@@ -1,0 +1,6 @@
+Case:    009__recursive-kernel-fsub__preservation
+Results: benchmarkResults/pl_benchmark/opus55_cc_high_18000s/results_opus55_cc_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/009__recursive-kernel-fsub__preservation/proofs_opus55_cc_high_18000s/
+Traces:  benchmarkResults/pl_benchmark/opus55_cc_high_18000s/009__recursive-kernel-fsub__preservation/traces_opus55_cc_high_18000s/
+Isolated workspace: /home/chengpeng/Verification/PL-Benchmark/benchmarkResults/.workspaces/009__recursive-kernel-fsub__preservation.1nk96tex
+[DONE] 009__recursive-kernel-fsub__preservation: proved (4748s)
