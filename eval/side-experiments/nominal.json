@@ -1,0 +1,180 @@
+{
+  "expected_cases": 20,
+  "pending_ids": [
+    "060",
+    "070",
+    "071"
+  ],
+  "results": {
+    "006__quicksub__subtyping-correspondence": {
+      "status": "proved",
+      "time_s": 884,
+      "turns": 1,
+      "input_tokens": 3029394,
+      "cached_input_tokens": 2960256,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 27365,
+      "total_tokens": 3056759
+    },
+    "009__recursive-kernel-fsub__preservation": {
+      "status": "proved",
+      "time_s": 4146,
+      "turns": 1,
+      "input_tokens": 40397085,
+      "cached_input_tokens": 40194304,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 132646,
+      "total_tokens": 40529731
+    },
+    "012__compositional-calculus__type-safety": {
+      "status": "proved",
+      "time_s": 3703,
+      "turns": 1,
+      "input_tokens": 36524571,
+      "cached_input_tokens": 36295936,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 138642,
+      "total_tokens": 36663213
+    },
+    "015__call-by-push-value__strong-normalization": {
+      "status": "proved",
+      "time_s": 672,
+      "turns": 1,
+      "input_tokens": 2832934,
+      "cached_input_tokens": 2774144,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 24411,
+      "total_tokens": 2857345
+    },
+    "019__dependent-dependency-calculus__type-safety": {
+      "status": "proved",
+      "time_s": 4380,
+      "turns": 2,
+      "input_tokens": 46282555,
+      "cached_input_tokens": 45822592,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 206905,
+      "total_tokens": 46489460
+    },
+    "027__mctt__nbe-completeness": {
+      "status": "proved",
+      "time_s": 3659,
+      "turns": 2,
+      "input_tokens": 62179889,
+      "cached_input_tokens": 61855232,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 214672,
+      "total_tokens": 62394561
+    },
+    "028__mctt__nbe-soundness": {
+      "status": "proved",
+      "time_s": 15370,
+      "turns": 12,
+      "input_tokens": 713691274,
+      "cached_input_tokens": 709985280,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 2721288,
+      "total_tokens": 716412562
+    },
+    "046__refinement-featherweight-java__logical-soundness": {
+      "status": "proved",
+      "time_s": 2582,
+      "turns": 1,
+      "input_tokens": 26342278,
+      "cached_input_tokens": 26149760,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 85897,
+      "total_tokens": 26428175
+    },
+    "047__lambda-sec__termination-insensitive-noninterference": {
+      "status": "proved",
+      "time_s": 4238,
+      "turns": 2,
+      "input_tokens": 41932862,
+      "cached_input_tokens": 41685120,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 157114,
+      "total_tokens": 42089976
+    },
+    "049__system-f__typability-reduction": {
+      "status": "timeout",
+      "time_s": 18000,
+      "turns": 17,
+      "input_tokens": 780306624,
+      "cached_input_tokens": 768516736,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 6864763,
+      "total_tokens": 787171387
+    },
+    "053__fsub-immutability__type-safety": {
+      "status": "proved",
+      "time_s": 3524,
+      "turns": 1,
+      "input_tokens": 45345980,
+      "cached_input_tokens": 45111424,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 106395,
+      "total_tokens": 45452375
+    },
+    "054__grad__dependent-type-safety": {
+      "status": "proved",
+      "time_s": 59,
+      "turns": 1,
+      "input_tokens": 184675,
+      "cached_input_tokens": 165888,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 1378,
+      "total_tokens": 186053
+    },
+    "061__fsub-immutability__seal-simulation": {
+      "status": "proved",
+      "time_s": 4031,
+      "turns": 1,
+      "input_tokens": 33678748,
+      "cached_input_tokens": 33484288,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 112229,
+      "total_tokens": 33790977
+    },
+    "073__dependent-indistinguishability__noninterference": {
+      "status": "proved",
+      "time_s": 3400,
+      "turns": 1,
+      "input_tokens": 30079811,
+      "cached_input_tokens": 29903232,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 118506,
+      "total_tokens": 30198317
+    },
+    "081__dependent-haskell__erasure-annotation-correspondence": {
+      "status": "proved",
+      "time_s": 11535,
+      "turns": 5,
+      "input_tokens": 387473416,
+      "cached_input_tokens": 385562880,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 1058300,
+      "total_tokens": 388531716
+    },
+    "084__higher-rank-unions-intersections__inference-correctness": {
+      "status": "proved",
+      "time_s": 8583,
+      "turns": 3,
+      "input_tokens": 165463829,
+      "cached_input_tokens": 164511104,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 495883,
+      "total_tokens": 165959712
+    },
+    "099__typed-tree-calculus__type-preservation": {
+      "status": "proved",
+      "time_s": 2999,
+      "turns": 2,
+      "input_tokens": 33844585,
+      "cached_input_tokens": 33656320,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 153998,
+      "total_tokens": 33998583
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "expected_cases": 20,
+  "pending_ids": [
+    "006",
+    "009",
+    "012",
+    "019",
+    "049",
+    "053",
+    "060",
+    "061",
+    "070",
+    "071",
+    "073",
+    "099"
+  ],
+  "results": {
+    "015__call-by-push-value__strong-normalization": {
+      "status": "proved",
+      "time_s": 481,
+      "turns": 1,
+      "input_tokens": 1602557,
+      "cached_input_tokens": 1551488,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 17546,
+      "total_tokens": 1620103
+    },
+    "027__mctt__nbe-completeness": {
+      "status": "proved",
+      "time_s": 2345,
+      "turns": 1,
+      "input_tokens": 16131760,
+      "cached_input_tokens": 15986432,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 80528,
+      "total_tokens": 16212288
+    },
+    "028__mctt__nbe-soundness": {
+      "status": "proved",
+      "time_s": 9159,
+      "turns": 3,
+      "input_tokens": 163670187,
+      "cached_input_tokens": 162681344,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 557411,
+      "total_tokens": 164227598
+    },
+    "046__refinement-featherweight-java__logical-soundness": {
+      "status": "proved",
+      "time_s": 1900,
+      "turns": 1,
+      "input_tokens": 23643998,
+      "cached_input_tokens": 23493760,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 63884,
+      "total_tokens": 23707882
+    },
+    "047__lambda-sec__termination-insensitive-noninterference": {
+      "status": "proved",
+      "time_s": 4210,
+      "turns": 2,
+      "input_tokens": 49229642,
+      "cached_input_tokens": 48853120,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 124862,
+      "total_tokens": 49354504
+    },
+    "054__grad__dependent-type-safety": {
+      "status": "proved",
+      "time_s": 110,
+      "turns": 1,
+      "input_tokens": 402112,
+      "cached_input_tokens": 327296,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 3255,
+      "total_tokens": 405367
+    },
+    "081__dependent-haskell__erasure-annotation-correspondence": {
+      "status": "proved",
+      "time_s": 6200,
+      "turns": 2,
+      "input_tokens": 89346952,
+      "cached_input_tokens": 88532992,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 291092,
+      "total_tokens": 89638044
+    },
+    "084__higher-rank-unions-intersections__inference-correctness": {
+      "status": "proved",
+      "time_s": 7081,
+      "turns": 3,
+      "input_tokens": 244050065,
+      "cached_input_tokens": 243091456,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 488067,
+      "total_tokens": 244538132
+    }
+  }
+}
