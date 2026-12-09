@@ -1,0 +1,22 @@
+{
+  "006__quicksub__subtyping-correspondence": {
+    "status": "timeout",
+    "time_s": 690,
+    "turns": 20,
+    "input_tokens": 6338324414,
+    "cached_input_tokens": 6295403904,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 5776871,
+    "total_tokens": 6344101285
+  },
+  "009__recursive-kernel-fsub__preservation": {
+    "status": "timeout",
+    "time_s": 1472,
+    "turns": 55,
+    "input_tokens": 20794804719,
+    "cached_input_tokens": 20689226624,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 11212574,
+    "total_tokens": 20806017293
+  }
+}

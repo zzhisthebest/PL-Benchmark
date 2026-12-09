@@ -1,0 +1,82 @@
+{
+  "022__omni-reference-calculus__coinductive-type-safety": {
+    "status": "timeout",
+    "time_s": 1474,
+    "turns": 148,
+    "input_tokens": 29935399524,
+    "cached_input_tokens": 29736726784,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 16157081,
+    "total_tokens": 29951556605
+  },
+  "024__multiparty-gv__deadlock-freedom": {
+    "status": "timeout",
+    "time_s": 439,
+    "turns": 25,
+    "input_tokens": 4090678671,
+    "cached_input_tokens": 4054365952,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 2855712,
+    "total_tokens": 4093534383
+  },
+  "052__rodot-pure-methods__immutability-guarantee": {
+    "status": "timeout",
+    "time_s": 16725,
+    "turns": 53,
+    "input_tokens": 6511333861,
+    "cached_input_tokens": 6481313664,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 15378789,
+    "total_tokens": 6526712650
+  },
+  "067__rodot-pure-methods__type-safety": {
+    "status": "timeout",
+    "time_s": 18000,
+    "turns": 1206,
+    "input_tokens": 21311600587,
+    "cached_input_tokens": 21245569024,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 25654111,
+    "total_tokens": 21337254698
+  },
+  "080__dependent-haskell__annotated-type-safety": {
+    "status": "timeout",
+    "time_s": 18000,
+    "turns": 1276,
+    "input_tokens": 33775400662,
+    "cached_input_tokens": 33641739776,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 58790972,
+    "total_tokens": 33834191634
+  },
+  "081__dependent-haskell__erasure-annotation-correspondence": {
+    "status": "timeout",
+    "time_s": 18000,
+    "turns": 1016,
+    "input_tokens": 288984907,
+    "cached_input_tokens": 286568064,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 1017651,
+    "total_tokens": 290002558
+  },
+  "082__system-dr__role-indexed-type-safety": {
+    "status": "timeout",
+    "time_s": 18000,
+    "turns": 986,
+    "input_tokens": 7927873117,
+    "cached_input_tokens": 7864271232,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 23387906,
+    "total_tokens": 7951261023
+  },
+  "089__dependent-haskell__type-checking-decidability": {
+    "status": "timeout",
+    "time_s": 18000,
+    "turns": 762,
+    "input_tokens": 360954833,
+    "cached_input_tokens": 358826112,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 1012325,
+    "total_tokens": 361967158
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "028__mctt__nbe-soundness": {
+    "status": "proved",
+    "time_s": 14106,
+    "turns": 8,
+    "input_tokens": 741002657,
+    "cached_input_tokens": 731681408,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 2713791,
+    "total_tokens": 743716448
+  },
+  "049__system-f__typability-reduction": {
+    "status": "timeout",
+    "time_s": 18000,
+    "turns": 25,
+    "input_tokens": 1343878181,
+    "cached_input_tokens": 1335433216,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 9564813,
+    "total_tokens": 1353442994
+  },
+  "060__unified-typing-subtyping__bidirectional-correspondence": {
+    "status": "proved",
+    "time_s": 3463,
+    "turns": 2,
+    "input_tokens": 45931688,
+    "cached_input_tokens": 45653760,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 167216,
+    "total_tokens": 46098904
+  },
+  "070__oblivious-adts__trace-obliviousness": {
+    "status": "proved",
+    "time_s": 6406,
+    "turns": 3,
+    "input_tokens": 156870335,
+    "cached_input_tokens": 155989632,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 406138,
+    "total_tokens": 157276473
+  },
+  "071__oblivious-adts__type-safety": {
+    "status": "proved",
+    "time_s": 3606,
+    "turns": 1,
+    "input_tokens": 45634359,
+    "cached_input_tokens": 45422464,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 118082,
+    "total_tokens": 45752441
+  },
+  "081__dependent-haskell__erasure-annotation-correspondence": {
+    "status": "proved",
+    "time_s": 8433,
+    "turns": 3,
+    "input_tokens": 171660691,
+    "cached_input_tokens": 170151808,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 530684,
+    "total_tokens": 172191375
+  },
+  "084__higher-rank-unions-intersections__inference-correctness": {
+    "status": "proved",
+    "time_s": 7011,
+    "turns": 2,
+    "input_tokens": 169427691,
+    "cached_input_tokens": 168193536,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 376391,
+    "total_tokens": 169804082
+  },
+  "099__typed-tree-calculus__type-preservation": {
+    "status": "proved",
+    "time_s": 3125,
+    "turns": 2,
+    "input_tokens": 23098262,
+    "cached_input_tokens": 22814720,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 169766,
+    "total_tokens": 23268028
+  }
+}

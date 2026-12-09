@@ -1,0 +1,52 @@
+{
+  "067__rodot-pure-methods__type-safety": {
+    "status": "timeout",
+    "time_s": 6540,
+    "turns": 228,
+    "input_tokens": 32748914360,
+    "cached_input_tokens": 32629286272,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 27136893,
+    "total_tokens": 32776051253
+  },
+  "080__dependent-haskell__annotated-type-safety": {
+    "status": "timeout",
+    "time_s": 6540,
+    "turns": 666,
+    "input_tokens": 120006932677,
+    "cached_input_tokens": 119179613568,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 132072798,
+    "total_tokens": 120139005475
+  },
+  "081__dependent-haskell__erasure-annotation-correspondence": {
+    "status": "timeout",
+    "time_s": 8040,
+    "turns": 508,
+    "input_tokens": 47113851675,
+    "cached_input_tokens": 46685285632,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 120268809,
+    "total_tokens": 47234120484
+  },
+  "082__system-dr__role-indexed-type-safety": {
+    "status": "timeout",
+    "time_s": 6540,
+    "turns": 462,
+    "input_tokens": 66046315227,
+    "cached_input_tokens": 65584232832,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 117853727,
+    "total_tokens": 66164168954
+  },
+  "089__dependent-haskell__type-checking-decidability": {
+    "status": "timeout",
+    "time_s": 8666,
+    "turns": 581,
+    "input_tokens": 89696238143,
+    "cached_input_tokens": 89135014784,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 193219446,
+    "total_tokens": 89889457589
+  }
+}
