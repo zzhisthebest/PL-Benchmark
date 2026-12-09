@@ -1,0 +1,142 @@
+Case:    068__rodot-pure-methods__side-effect-freedom
+Results: benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/068__rodot-pure-methods__side-effect-freedom/proofs_gpt62sol_codex_high_18000s/
+Traces:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/068__rodot-pure-methods__side-effect-freedom/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/068__rodot-pure-methods__side-effect-freedom.rhicxxyb
+WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 2, 17993s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 3, 17989s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 4, 17983s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 5, 17979s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 6, 17973s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 7, 17969s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 8, 17966s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 9, 17961s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 10, 17957s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 11, 17953s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 12, 17950s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 13, 17946s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 14, 17942s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 15, 17938s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 16, 17935s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 17, 17931s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 18, 17927s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 19, 17924s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 20, 17919s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 21, 17916s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 22, 17913s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 23, 17909s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 24, 17906s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 25, 17902s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 26, 17898s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 27, 17894s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 28, 17890s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 29, 17886s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 30, 17882s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 31, 17878s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 32, 17870s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 33, 17866s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 34, 17862s remaining; preserving proof and session
+Case:    068__rodot-pure-methods__side-effect-freedom
+Results: benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/068__rodot-pure-methods__side-effect-freedom/proofs_gpt62sol_codex_high_18000s/
+Traces:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/068__rodot-pure-methods__side-effect-freedom/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/068__rodot-pure-methods__side-effect-freedom.h4ai06_0
+WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)
+
+[RUN] plbench-1796468814-isabelle-068
+Failed to start transient service unit: Invalid environment block.
+
+[RUN] plbench-1796468840-isabelle-068
+Running as unit: plbench-1796468840-isabelle-068.service
+Case:    068__rodot-pure-methods__side-effect-freedom
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/068__rodot-pure-methods__side-effect-freedom/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/068__rodot-pure-methods__side-effect-freedom/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/068__rodot-pure-methods__side-effect-freedom.ccshvifu
+WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 2, 16932s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 3, 16002s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 4, 15065s remaining; preserving proof and session
+Finished with result: success
+Main processes terminated with: code=killed/status=TERM
+Service runtime: 1h 9min 30.116s
+CPU time consumed: 3h 10min 27.863s
+Case:    068__rodot-pure-methods__side-effect-freedom
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/068__rodot-pure-methods__side-effect-freedom/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/068__rodot-pure-methods__side-effect-freedom/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/068__rodot-pure-methods__side-effect-freedom.nqvm_06a
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 2, 16850s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 3, 16023s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 4, 15541s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 5, 15215s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 6, 14603s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 7, 13970s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 8, 13595s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 9, 13148s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 10, 12758s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 11, 11713s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 12, 10846s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 13, 9875s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 14, 8780s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 15, 7690s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 16, 6511s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 17, 4545s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 068__rodot-pure-methods__side-effect-freedom: turn 18, 1805s remaining; preserving proof and session
+[VERIFY] 068__rodot-pure-methods__side-effect-freedom: checking the saved proof after timeout
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[DONE] 068__rodot-pure-methods__side-effect-freedom: timeout (18000s)

@@ -1,0 +1,21 @@
+Case:    049__system-f__typability-reduction
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/049__system-f__typability-reduction/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/049__system-f__typability-reduction/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/049__system-f__typability-reduction.1zvawr0r
+[RESUME CHECKPOINT] 01a249e2-8fc3-7203-b64d-4f715f6dacb8
+[CONTINUE] 049__system-f__typability-reduction: turn 2, 1016s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 3, 934s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 4, 861s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 5, 693s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 6, 628s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 7, 499s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 8, 429s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 9, 339s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 10, 262s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 11, 178s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 12, 103s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 13, 37s remaining; preserving proof and session
+[VERIFY] 049__system-f__typability-reduction: checking the saved proof after timeout
+[DONE] 049__system-f__typability-reduction: timeout (1113s)
+[SESSION CHECKPOINT] /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/.session-checkpoints/049__system-f__typability-reduction.1zvawr0r.29al61fp

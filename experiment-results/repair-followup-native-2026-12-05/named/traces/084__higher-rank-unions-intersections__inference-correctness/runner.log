@@ -1,0 +1,11 @@
+
+[RUN] plbench-1796468814-named-084
+Failed to start transient service unit: Invalid environment block.
+[SANDBOX PROFILE] binding-encodings/named/084 isolated-network-loopback run
+Case:    084__higher-rank-unions-intersections__inference-correctness
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/named/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/named/084__higher-rank-unions-intersections__inference-correctness/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/named/084__higher-rank-unions-intersections__inference-correctness/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/084__higher-rank-unions-intersections__inference-correctness.f50qq_2l
+[CONTINUE] 084__higher-rank-unions-intersections__inference-correctness: turn 2, 14352s remaining; preserving proof and session
+[DONE] 084__higher-rank-unions-intersections__inference-correctness: proved (7011s)

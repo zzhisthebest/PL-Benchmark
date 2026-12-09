@@ -1,0 +1,13 @@
+
+[RUN] plbench-1796468814-nominal-070
+Failed to start transient service unit: Invalid environment block.
+[SANDBOX PROFILE] binding-encodings/nominal/070 isolated-network-loopback run
+Case:    070__oblivious-adts__trace-obliviousness
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/nominal/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/nominal/070__oblivious-adts__trace-obliviousness/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/nominal/070__oblivious-adts__trace-obliviousness/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/070__oblivious-adts__trace-obliviousness.878v_f4k
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 2, 16904s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 3, 14786s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 4, 11907s remaining; preserving proof and session
+[DONE] 070__oblivious-adts__trace-obliviousness: proved (7876s)

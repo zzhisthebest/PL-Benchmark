@@ -1,0 +1,342 @@
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+2026-12-06T07:16:47.257959Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to read file to update /workspace/Task.thy: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (4800) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+2026-12-06T07:18:31.134897Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+2026-12-06T07:19:18.086693Z ERROR codex_core::session: Failed to create session: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (467) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Error: thread/resume: thread/resume failed: error resuming thread: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (467) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace (code -32603)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T07:19:24.874392Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-06T07:19:25.279497Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-06T07:19:30.538181Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-06T07:19:36.548257Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-06T07:19:41.558092Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-06T07:19:46.817467Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-06T07:19:52.829693Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-06T07:33:02.899139Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-06T07:37:37.903556Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T07:42:10.957544Z ERROR codex_core::session: Failed to create session: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (470) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Error: thread/resume: thread/resume failed: error resuming thread: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (470) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace (code -32603)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T07:51:21.487995Z ERROR codex_core::session: Failed to create session: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (468) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Error: thread/resume: thread/resume failed: error resuming thread: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (468) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace (code -32603)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T07:55:46.406519Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to read file to update /workspace/Task.thy: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (2616) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+2026-12-06T08:03:04.394941Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to read file to update /workspace/Task.thy: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (6894) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T08:04:14.200806Z ERROR codex_skills_extension::loader::host: failed to walk skills root file:///workspace/.codex/skills: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (479) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+2026-12-06T08:04:14.201456Z ERROR codex_core::session: Failed to create session: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 1: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+Error: thread/resume: thread/resume failed: error resuming thread: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 1: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (code -32603)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T08:06:12.100756Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to read file to update /workspace/Task.thy: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (1081) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+2026-12-06T08:10:49.496241Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to read file to update /workspace/Task.thy: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (2045) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T08:30:41.869554Z ERROR codex_core::tools::router: error=write_stdin failed: Unknown process id 45249
+2026-12-06T08:33:00.709292Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to read file to update /workspace/Task.thy: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (3315) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+2026-12-06T08:44:17.269887Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /workspace/Task.thy:
+  by (simp_all only: observes_unfold observation_constructors; cases k; simp add: observation_constructors)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T08:55:40.616402Z ERROR codex_skills_extension::loader::host: failed to walk skills root file:///workspace/.codex/skills: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (479) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+2026-12-06T08:55:40.617154Z ERROR codex_core::session: Failed to create session: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (468) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Error: thread/resume: thread/resume failed: error resuming thread: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (468) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace (code -32603)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T09:09:22.247400Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-06T09:20:52.014204Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T11:06:28.867079Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T11:37:36.127634Z ERROR codex_skills_extension::loader::host: failed to walk skills root file:///workspace/.codex/skills: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (479) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+2026-12-06T11:37:36.128466Z ERROR codex_core::session: Failed to create session: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (471) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Error: thread/resume: thread/resume failed: error resuming thread: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (471) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace (code -32603)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T11:40:56.207190Z ERROR codex_skills_extension::loader::host: failed to walk skills root file:///workspace/.codex/skills: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (480) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+2026-12-06T11:40:56.207938Z ERROR codex_core::session: Failed to create session: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (470) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Error: thread/resume: thread/resume failed: error resuming thread: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (470) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace (code -32603)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T11:43:30.452754Z ERROR codex_skills_extension::loader::host: failed to walk skills root file:///workspace/.codex/skills: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (487) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T11:44:20.910419Z ERROR codex_skills_extension::loader::host: failed to walk skills root file:///workspace/.codex/skills: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (479) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+2026-12-06T11:44:20.911020Z ERROR codex_core::session: Failed to create session: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (468) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Error: thread/resume: thread/resume failed: error resuming thread: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (468) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace (code -32603)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T11:45:05.803675Z ERROR codex_core::session: Failed to create session: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 1: bwrap: Can't get type of source /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: No such file or directory
+Error: thread/resume: thread/resume failed: error resuming thread: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 1: bwrap: Can't get type of source /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: No such file or directory (code -32603)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T11:45:23.746014Z ERROR codex_core::session: Failed to create session: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (485) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Error: thread/resume: thread/resume failed: error resuming thread: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (485) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace (code -32603)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T11:45:40.386633Z ERROR codex_skills_extension::loader::host: failed to walk skills root file:///workspace/.codex/skills: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (486) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T11:45:54.187257Z ERROR codex_core::session: Failed to create session: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (469) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Error: thread/resume: thread/resume failed: error resuming thread: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (469) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace (code -32603)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T11:45:56.594605Z ERROR codex_core::session: Failed to create session: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 1: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+Error: thread/resume: thread/resume failed: error resuming thread: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 1: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (code -32603)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T11:45:58.720270Z ERROR codex_skills_extension::loader::host: failed to walk skills root file:///workspace/.codex/skills: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (479) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+2026-12-06T11:45:58.720896Z ERROR codex_core::session: Failed to create session: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (469) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Error: thread/resume: thread/resume failed: error resuming thread: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (469) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace (code -32603)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T11:46:00.992885Z ERROR codex_core::session: Failed to create session: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 1: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+Error: thread/resume: thread/resume failed: error resuming thread: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 1: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (code -32603)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T11:46:03.099423Z ERROR codex_skills_extension::loader::host: failed to walk skills root file:///workspace/.codex/skills: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (478) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+2026-12-06T11:46:03.100204Z ERROR codex_core::session: Failed to create session: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (467) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Error: thread/resume: thread/resume failed: error resuming thread: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (467) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace (code -32603)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T11:46:30.324198Z ERROR codex_core::session: Failed to create session: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 1: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+Error: thread/resume: thread/resume failed: error resuming thread: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 1: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (code -32603)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T11:47:05.247482Z ERROR codex_skills_extension::loader::host: failed to walk skills root file:///workspace/.codex/skills: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (476) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+2026-12-06T11:47:05.247964Z ERROR codex_core::session: Failed to create session: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 1: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+Error: thread/resume: thread/resume failed: error resuming thread: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 1: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (code -32603)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T11:47:34.964785Z ERROR codex_skills_extension::loader::host: failed to walk skills root file:///workspace/.codex/skills: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (480) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+2026-12-06T11:47:34.965625Z ERROR codex_core::session: Failed to create session: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (465) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Error: thread/resume: thread/resume failed: error resuming thread: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (465) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace (code -32603)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T11:47:53.348179Z ERROR codex_skills_extension::loader::host: failed to walk skills root file:///workspace/.codex/skills: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (484) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

@@ -1,0 +1,44 @@
+
+[RUN] plbench-1796468814-hoas-070
+Failed to start transient service unit: Invalid environment block.
+[SANDBOX PROFILE] binding-encodings/hoas/070 isolated-network-loopback
+Case:    070__oblivious-adts__trace-obliviousness
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/070__oblivious-adts__trace-obliviousness/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/070__oblivious-adts__trace-obliviousness/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/070__oblivious-adts__trace-obliviousness.gmybgqj3
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 2, 16162s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 3, 12629s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 4, 11179s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 5, 10661s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 6, 10279s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 7, 9893s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 8, 9548s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 9, 9076s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 10, 8431s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 11, 7584s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 12, 7008s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 13, 5317s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 14, 4939s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 15, 4312s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 16, 3682s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 17, 3298s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 18, 3091s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 19, 2889s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 20, 2694s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 21, 2501s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 22, 2299s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 23, 2109s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 24, 1920s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 25, 1731s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 26, 1539s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 27, 1339s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 28, 1149s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 29, 961s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 30, 769s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 31, 574s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 32, 381s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 33, 191s remaining; preserving proof and session
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 34, 7s remaining; preserving proof and session
+[VERIFY] 070__oblivious-adts__trace-obliviousness: checking the saved proof after timeout
+[DONE] 070__oblivious-adts__trace-obliviousness: timeout (18000s)

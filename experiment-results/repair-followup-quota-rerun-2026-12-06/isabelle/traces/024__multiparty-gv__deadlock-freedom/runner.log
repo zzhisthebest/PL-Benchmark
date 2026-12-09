@@ -1,0 +1,10 @@
+[SANDBOX PROFILE] isabelle/cases/024 isolated-network-loopback recovery
+Case:    024__multiparty-gv__deadlock-freedom
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/isabelle/cases/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/isabelle/cases/024__multiparty-gv__deadlock-freedom/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/isabelle/cases/024__multiparty-gv__deadlock-freedom/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/024__multiparty-gv__deadlock-freedom.9zszgqmd
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 2, 17138s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 3, 16873s remaining; preserving proof and session

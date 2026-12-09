@@ -1,0 +1,17 @@
+
+[RUN] plbench-1796468814-named-028
+Failed to start transient service unit: Invalid environment block.
+[SANDBOX PROFILE] binding-encodings/named/028 isolated-network-loopback run
+Case:    028__mctt__nbe-soundness
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/named/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/named/028__mctt__nbe-soundness/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/named/028__mctt__nbe-soundness/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/028__mctt__nbe-soundness.x0p41llw
+[CONTINUE] 028__mctt__nbe-soundness: turn 2, 14406s remaining; preserving proof and session
+[CONTINUE] 028__mctt__nbe-soundness: turn 3, 11874s remaining; preserving proof and session
+[CONTINUE] 028__mctt__nbe-soundness: turn 4, 10680s remaining; preserving proof and session
+[CONTINUE] 028__mctt__nbe-soundness: turn 5, 9449s remaining; preserving proof and session
+[CONTINUE] 028__mctt__nbe-soundness: turn 6, 8251s remaining; preserving proof and session
+[CONTINUE] 028__mctt__nbe-soundness: turn 7, 7029s remaining; preserving proof and session
+[CONTINUE] 028__mctt__nbe-soundness: turn 8, 5807s remaining; preserving proof and session
+[DONE] 028__mctt__nbe-soundness: proved (14106s)

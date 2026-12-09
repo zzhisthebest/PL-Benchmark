@@ -1,0 +1,1532 @@
+[SANDBOX PROFILE] isabelle/cases/089 isolated-network-loopback recovery
+Case:    089__dependent-haskell__type-checking-decidability
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/isabelle/cases/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/isabelle/cases/089__dependent-haskell__type-checking-decidability/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/isabelle/cases/089__dependent-haskell__type-checking-decidability/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/089__dependent-haskell__type-checking-decidability.vpdgu4nr
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 2, 17642s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 3, 16438s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 4, 15052s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 5, 13478s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 6, 13477s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 7, 13475s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 8, 11063s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 9, 11062s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 10, 8688s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 11, 8687s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 12, 6548s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 13, 6537s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 14, 6534s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 15, 6523s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 16, 6511s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 17, 6509s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 18, 6498s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 19, 6484s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 20, 6482s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 21, 6480s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 22, 6467s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 23, 6458s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 24, 6456s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 25, 6445s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 26, 6435s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 27, 6424s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 28, 6414s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 29, 6402s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 30, 6400s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 31, 6388s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 32, 6371s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 33, 6369s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 34, 6366s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 35, 6356s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 36, 6344s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 37, 6330s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 38, 6319s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 39, 6308s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 40, 6305s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 41, 6293s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 42, 6291s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 43, 6289s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 44, 6286s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 45, 6274s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 46, 6272s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 47, 6260s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 48, 6249s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 49, 6237s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 50, 6224s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 51, 6222s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 52, 6210s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 53, 6198s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 54, 6186s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 55, 6184s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 56, 6174s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 57, 6162s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 58, 6159s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 59, 6147s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 60, 6145s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 61, 6134s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 62, 6123s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 63, 6111s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 64, 6100s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 65, 6088s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 66, 6077s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 67, 6065s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 68, 6062s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 69, 6051s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 70, 6040s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 71, 6037s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 72, 6035s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 73, 6033s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 74, 6031s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 75, 6020s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 76, 6009s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 77, 5999s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 78, 5997s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 79, 5994s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 80, 5992s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 81, 5980s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 82, 5967s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 83, 5965s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 84, 5953s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 85, 5941s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 86, 5939s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 87, 5926s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 88, 5916s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 89, 5903s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 90, 5890s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 91, 5888s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 92, 5886s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 93, 5884s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 94, 5873s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 95, 5861s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 96, 5859s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 97, 5847s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 98, 5844s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 99, 5833s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 100, 5823s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 101, 5811s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 102, 5809s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 103, 5800s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 104, 5792s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 105, 5782s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 106, 5771s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 107, 5760s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 108, 5758s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 109, 5756s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 110, 5743s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 111, 5741s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 112, 5729s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 113, 5717s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 114, 5704s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 115, 5702s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 116, 5690s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 117, 5687s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 118, 5675s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 119, 5664s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 120, 5652s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 121, 5643s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 122, 5633s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 123, 5631s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 124, 5628s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 125, 5618s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 126, 5606s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 127, 5604s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 128, 5602s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 129, 5590s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 130, 5578s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 131, 5576s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 132, 5564s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 133, 5554s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 134, 5540s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 135, 5529s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 136, 5516s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 137, 5504s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 138, 5490s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 139, 5488s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 140, 5485s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 141, 5483s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 142, 5481s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 143, 5479s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 144, 5467s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 145, 5456s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 146, 5454s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 147, 5452s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 148, 5450s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 149, 5441s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 150, 5429s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 151, 5416s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 152, 5404s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 153, 5393s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 154, 5383s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 155, 5379s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 156, 5374s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 157, 5363s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 158, 5350s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 159, 5339s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 160, 5326s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 161, 5312s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 162, 5300s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 163, 5288s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 164, 5285s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 165, 5274s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 166, 5257s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 167, 5245s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 168, 5243s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 169, 5235s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 170, 5220s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 171, 5209s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 172, 5201s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 173, 5198s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 174, 5187s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 175, 5175s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 176, 5159s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 177, 5156s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 178, 5145s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 179, 5143s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 180, 5134s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 181, 5122s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 182, 5106s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 183, 5095s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 184, 5083s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 185, 5072s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 186, 5059s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 187, 5049s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 188, 5047s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 189, 5035s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 190, 5024s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 191, 5022s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 192, 5009s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 193, 4998s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 194, 4987s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 195, 4985s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 196, 4973s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 197, 4971s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 198, 4961s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 199, 4949s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 200, 4947s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 201, 4938s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 202, 4928s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 203, 4918s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 204, 4905s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 205, 4903s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 206, 4900s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 207, 4888s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 208, 4876s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 209, 4874s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 210, 4861s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 211, 4849s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 212, 4839s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 213, 4837s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 214, 4826s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 215, 4814s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 216, 4802s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 217, 4800s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 218, 4797s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 219, 4785s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 220, 4772s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 221, 4758s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 222, 4756s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 223, 4753s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 224, 4742s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 225, 4732s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 226, 4720s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 227, 4707s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 228, 4705s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 229, 4703s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 230, 4701s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 231, 4689s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 232, 4678s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 233, 4676s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 234, 4674s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 235, 4662s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 236, 4653s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 237, 4642s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 238, 4638s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 239, 4636s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 240, 4634s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 241, 4627s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 242, 4624s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 243, 4612s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 244, 4600s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 245, 4598s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 246, 4586s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 247, 4575s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 248, 4567s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 249, 4564s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 250, 4553s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 251, 4542s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 252, 4540s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 253, 4529s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 254, 4527s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 255, 4525s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 256, 4514s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 257, 4512s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 258, 4499s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 259, 4497s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 260, 4494s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 261, 4483s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 262, 4473s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 263, 4461s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 264, 4453s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 265, 4443s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 266, 4440s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 267, 4429s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 268, 4419s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 269, 4409s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 270, 4407s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 271, 4405s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 272, 4395s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 273, 4383s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 274, 4372s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 275, 4362s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 276, 4360s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 277, 4357s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 278, 4355s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 279, 4343s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 280, 4341s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 281, 4339s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 282, 4336s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 283, 4319s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 284, 4310s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 285, 4298s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 286, 4284s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 287, 4276s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 288, 4274s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 289, 4271s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 290, 4269s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 291, 4260s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 292, 4249s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 293, 4246s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 294, 4231s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 295, 4217s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 296, 4215s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 297, 4206s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 298, 4196s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 299, 4194s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 300, 4180s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 301, 4178s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 302, 4166s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 303, 4164s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 304, 4162s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 305, 4151s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 306, 4139s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 307, 4126s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 308, 4116s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 309, 4114s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 310, 4104s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 311, 4101s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 312, 4089s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 313, 4077s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 314, 4075s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 315, 4063s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 316, 4053s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 317, 4041s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 318, 4032s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 319, 4024s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 320, 4016s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 321, 4014s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 322, 4001s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 323, 3999s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 324, 3996s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 325, 3983s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 326, 3972s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 327, 3970s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 328, 3958s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 329, 3949s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 330, 3946s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 331, 3932s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 332, 3922s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 333, 3920s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 334, 3907s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 335, 3895s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 336, 3879s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 337, 3876s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 338, 3863s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 339, 3854s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 340, 3844s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 341, 3833s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 342, 3831s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 343, 3821s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 344, 3810s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 345, 3794s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 346, 3786s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 347, 3777s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 348, 3765s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 349, 3763s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 350, 3760s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 351, 3750s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 352, 3732s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 353, 3730s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 354, 3717s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 355, 3706s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 356, 3704s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 357, 3702s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 358, 3692s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 359, 3690s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 360, 3677s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 361, 3667s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 362, 3656s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 363, 3654s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 364, 3646s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 365, 3643s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 366, 3641s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 367, 3639s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 368, 3636s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 369, 3634s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 370, 3631s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 371, 3623s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 372, 3614s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 373, 3612s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 374, 3599s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 375, 3584s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 376, 3575s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 377, 3573s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 378, 3562s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 379, 3552s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 380, 3539s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 381, 3527s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 382, 3517s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 383, 3507s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 384, 3499s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 385, 3497s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 386, 3494s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 387, 3482s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 388, 3474s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 389, 3472s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 390, 3470s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 391, 3458s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 392, 3455s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 393, 3443s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 394, 3432s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 395, 3423s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 396, 3421s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 397, 3408s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 398, 3406s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 399, 3395s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 400, 3387s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 401, 3375s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 402, 3363s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 403, 3361s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 404, 3359s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 405, 3348s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 406, 3335s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 407, 3322s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 408, 3311s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 409, 3309s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 410, 3307s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 411, 3304s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 412, 3292s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 413, 3289s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 414, 3287s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 415, 3274s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 416, 3262s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 417, 3249s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 418, 3247s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 419, 3233s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 420, 3219s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 421, 3208s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 422, 3197s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 423, 3186s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 424, 3184s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 425, 3171s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 426, 3159s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 427, 3147s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 428, 3135s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 429, 3123s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 430, 3120s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 431, 3107s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 432, 3098s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 433, 3085s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 434, 3083s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 435, 3071s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 436, 3059s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 437, 3048s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 438, 3036s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 439, 3023s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 440, 3009s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 441, 2996s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 442, 2994s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 443, 2984s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 444, 2972s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 445, 2963s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 446, 2949s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 447, 2937s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 448, 2925s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 449, 2911s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 450, 2899s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 451, 2887s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 452, 2885s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 453, 2873s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 454, 2861s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 455, 2854s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 456, 2843s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 457, 2832s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 458, 2821s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 459, 2810s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 460, 2797s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 461, 2789s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 462, 2777s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 463, 2766s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 464, 2647s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 465, 2645s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 466, 2626s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 467, 2615s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 468, 2612s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 469, 2610s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 470, 2600s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 471, 2590s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 472, 2575s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 473, 2573s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 474, 2570s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 475, 2562s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 476, 2553s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 477, 2541s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 478, 2528s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 479, 2517s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 480, 2508s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 481, 2497s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 482, 2494s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 483, 2482s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 484, 2470s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 485, 2460s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 486, 2457s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 487, 2446s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 488, 2437s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 489, 2435s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 490, 2423s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 491, 2412s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 492, 2399s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 493, 2397s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 494, 2395s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 495, 2393s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 496, 2391s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 497, 2388s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 498, 2382s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 499, 2370s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 500, 2354s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 501, 2339s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 502, 2316s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 503, 2306s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 504, 2303s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 505, 2291s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 506, 2279s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 507, 2268s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 508, 2259s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 509, 2257s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 510, 2245s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 511, 2232s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 512, 2230s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 513, 2219s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 514, 2210s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 515, 2201s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 516, 2193s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 517, 2181s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 518, 2168s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 519, 2166s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 520, 2164s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 521, 2161s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 522, 2152s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 523, 2140s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 524, 2132s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 525, 2130s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 526, 2127s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 527, 2116s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 528, 2102s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 529, 2090s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 530, 2088s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 531, 2086s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 532, 2075s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 533, 2072s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 534, 2061s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 535, 2059s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 536, 2047s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 537, 2044s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 538, 2031s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 539, 2021s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 540, 2008s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 541, 1997s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 542, 1986s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 543, 1983s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 544, 1979s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 545, 1969s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 546, 1966s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 547, 1964s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 548, 1950s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 549, 1940s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 550, 1929s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 551, 1918s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 552, 1908s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 553, 1906s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 554, 1904s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 555, 1892s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 556, 1890s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 557, 1888s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 558, 1885s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 559, 1883s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 560, 1867s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 561, 1855s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 562, 1843s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 563, 1833s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 564, 1822s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 565, 1811s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 566, 1798s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 567, 1786s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 568, 1773s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 569, 1771s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 570, 1759s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 571, 1748s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 572, 1746s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 573, 1734s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 574, 1722s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 575, 1720s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 576, 1718s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 577, 1704s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 578, 1702s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 579, 1689s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 580, 1678s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 581, 1668s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 582, 1656s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 583, 1654s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 584, 1637s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 585, 1625s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 586, 1613s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 587, 1600s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 588, 1598s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 589, 1591s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 590, 1578s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 591, 1565s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 592, 1553s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 593, 1549s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 594, 1535s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 595, 1523s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 596, 1521s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 597, 1511s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 598, 1509s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 599, 1507s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 600, 1494s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 601, 1481s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 602, 1468s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 603, 1457s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 604, 1447s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 605, 1444s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 606, 1435s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 607, 1423s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 608, 1411s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 609, 1401s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 610, 1390s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 611, 1377s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 612, 1375s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 613, 1365s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 614, 1353s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 615, 1342s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 616, 1331s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 617, 1319s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 618, 1317s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 619, 1305s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 620, 1303s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 621, 1291s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 622, 1275s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 623, 1273s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 624, 1261s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 625, 1248s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 626, 1237s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 627, 1225s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 628, 1223s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 629, 1212s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 630, 1210s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 631, 1208s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 632, 1195s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 633, 1181s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 634, 1179s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 635, 1166s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 636, 1156s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 637, 1153s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 638, 1151s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 639, 1142s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 640, 1140s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 641, 1128s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 642, 1115s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 643, 1102s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 644, 1100s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 645, 1088s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 646, 1076s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 647, 1063s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 648, 1051s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 649, 1040s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 650, 1027s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 651, 1025s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 652, 1013s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 653, 1010s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 654, 1008s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 655, 1006s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 656, 993s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 657, 991s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 658, 979s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 659, 967s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 660, 965s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 661, 962s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 662, 960s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 663, 946s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 664, 944s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 665, 930s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 666, 918s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 667, 905s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 668, 894s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 669, 882s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 670, 871s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 671, 858s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 672, 856s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 673, 854s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 674, 841s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 675, 829s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 676, 827s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 677, 815s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 678, 813s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 679, 804s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 680, 792s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 681, 780s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 682, 767s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 683, 756s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 684, 754s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 685, 751s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 686, 749s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 687, 747s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 688, 745s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 689, 743s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 690, 734s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 691, 732s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 692, 730s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 693, 721s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 694, 710s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 695, 698s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 696, 685s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 697, 683s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 698, 681s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 699, 670s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 700, 667s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 701, 665s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 702, 662s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 703, 650s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 704, 634s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 705, 621s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 706, 609s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 707, 600s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 708, 587s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 709, 584s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 710, 582s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 711, 571s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 712, 557s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 713, 545s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 714, 533s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 715, 531s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 716, 520s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 717, 507s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 718, 494s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 719, 401s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 720, 399s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 721, 360s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 722, 352s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 723, 350s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 724, 347s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 725, 336s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 726, 325s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 727, 314s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 728, 302s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 729, 299s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 730, 297s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 731, 295s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 732, 281s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 733, 279s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 734, 267s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 735, 255s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 736, 243s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 737, 231s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 738, 229s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 739, 227s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 740, 219s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 741, 206s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 742, 192s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 743, 189s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 744, 179s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 745, 177s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 746, 164s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 747, 161s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 748, 149s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 749, 147s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 750, 145s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 751, 134s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 752, 122s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 753, 110s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 754, 98s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 755, 86s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 756, 75s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 757, 63s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 758, 50s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 759, 34s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 760, 25s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 761, 13s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 089__dependent-haskell__type-checking-decidability: turn 762, 2s remaining; preserving proof and session
+[VERIFY] 089__dependent-haskell__type-checking-decidability: checking the saved proof after timeout
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[DONE] 089__dependent-haskell__type-checking-decidability: timeout (18000s)
+[SESSION CHECKPOINT] /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/isabelle/cases/.session-checkpoints/089__dependent-haskell__type-checking-decidability.vpdgu4nr.t9if8nbn

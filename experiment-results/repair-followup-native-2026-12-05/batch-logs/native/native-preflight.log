@@ -1,0 +1,570 @@
+[START] isabelle/cases/022
+[START] isabelle/cases/024
+[START] isabelle/cases/051
+[START] isabelle/cases/052
+[START] isabelle/cases/067
+[START] isabelle/cases/068
+[START] isabelle/cases/070
+[START] isabelle/cases/080
+[START] isabelle/cases/081
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/022__omni-reference-calculus__coinductive-type-safety.i6jl2y91'
+[START] isabelle/cases/082
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/051__rodot-pure-methods__call-swapping-guarantee.omj2mloz'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/024__multiparty-gv__deadlock-freedom.7_a1lv98'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/052__rodot-pure-methods__immutability-guarantee.zn1qgz3b'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/067__rodot-pure-methods__type-safety.i4qlsacg'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/068__rodot-pure-methods__side-effect-freedom.vjypigwz'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/080__dependent-haskell__annotated-type-safety.ukclisfv'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/070__oblivious-adts__trace-obliviousness.vth987nl'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/082__system-dr__role-indexed-type-safety.u9xrmpdw'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/081__dependent-haskell__erasure-annotation-correspondence.dwhigak2'
+[START] isabelle/cases/084
+[START] isabelle/cases/088
+[START] isabelle/cases/089
+[START] isabelle/cases/093
+[START] isabelle/cases/094
+[START] binding-encodings/hoas/006
+[START] binding-encodings/hoas/009
+[START] binding-encodings/hoas/012
+[START] binding-encodings/hoas/019
+[START] binding-encodings/hoas/049
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/084__higher-rank-unions-intersections__inference-correctness.mejo0h2y'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/088__idot__type-and-initialization-safety.14r8jqjv'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/089__dependent-haskell__type-checking-decidability.hsn7rbhx'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/093__pico__concrete-state-preservation.b4h_k7sx'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/094__mctt__bidirectional-type-checking-correctness.guj7wzs5'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/006__quicksub__subtyping-correspondence.lilx2f4a'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/009__recursive-kernel-fsub__preservation.p04vh6sg'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/012__compositional-calculus__type-safety.ejgalfuq'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/019__dependent-dependency-calculus__type-safety.ofjdggl0'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/049__system-f__typability-reduction.y3iwe712'
+[START] binding-encodings/hoas/053
+[START] binding-encodings/hoas/060
+[START] binding-encodings/hoas/061
+[START] binding-encodings/hoas/070
+[START] binding-encodings/hoas/071
+[START] binding-encodings/hoas/073
+[START] binding-encodings/hoas/099
+[START] binding-encodings/nominal/060
+[START] binding-encodings/nominal/070
+[START] binding-encodings/nominal/071
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/053__fsub-immutability__type-safety.nwez4hv4'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/060__unified-typing-subtyping__bidirectional-correspondence.79b9zb7w'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/061__fsub-immutability__seal-simulation.ml962hg5'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/070__oblivious-adts__trace-obliviousness.af1vozne'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/071__oblivious-adts__type-safety.h7voo4_f'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/073__dependent-indistinguishability__noninterference.q71aes6x'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/099__typed-tree-calculus__type-preservation.femgp1fp'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/060__unified-typing-subtyping__bidirectional-correspondence.kg638hj7'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/070__oblivious-adts__trace-obliviousness.6zdfcqf3'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/071__oblivious-adts__type-safety.ba1grywz'
+[START] binding-encodings/named/028
+[START] binding-encodings/named/049
+[START] binding-encodings/named/060
+[START] binding-encodings/named/070
+[START] binding-encodings/named/071
+[START] binding-encodings/named/081
+[START] binding-encodings/named/084
+[START] binding-encodings/named/099
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    _os.mkdir(file, 0o700)
+PermissionError    : workspace = prepare_workspace(benchmark, args.benchmark)[Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/028__mctt__nbe-soundness.qz4qepy_'
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/049__system-f__typability-reduction.nvy4c02u'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/060__unified-typing-subtyping__bidirectional-correspondence.umt0eqs6'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/070__oblivious-adts__trace-obliviousness.xq4nv1e6'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/071__oblivious-adts__type-safety.riw9owyc'
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+    workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+    workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)
+PermissionError: [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/081__dependent-haskell__erasure-annotation-correspondence.vi9ett8l'
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))    
+runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 459, in main
+        workspace = prepare()workspace = prepare()
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 449, in prepare
+    workspace = prepare_workspace(benchmark, args.benchmark)
+      File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+workspace = prepare_workspace(benchmark, args.benchmark)
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 168, in prepare_workspace
+    workspace = new_workspace(problem)    
+workspace = new_workspace(problem)  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 162, in new_workspace
+        workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))workspace = Path(tempfile.mkdtemp(prefix=f"{problem}.", dir=WORKSPACE_ROOT))
+
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+  File "/usr/lib/python3.10/tempfile.py", line 523, in mkdtemp
+    _os.mkdir(file, 0o700)    
+_os.mkdir(file, 0o700)PermissionError
+: PermissionError[Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/084__higher-rank-unions-intersections__inference-correctness.twx16qp_': [Errno 13] Permission denied: '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/099__typed-tree-calculus__type-preservation.9nn_fumy'
+

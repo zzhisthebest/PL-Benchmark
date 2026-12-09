@@ -1,0 +1,12 @@
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+2026-12-05T20:47:24.172148Z ERROR codex_core::session: failed to record rollout items: thread 01a247da-657d-7e81-84a6-bfba6b9ae38f not found
+2026-12-05T20:47:24.172204Z ERROR codex_core::session: failed to record rollout items: thread 01a247da-657d-7e81-84a6-bfba6b9ae38f not found
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-05T21:23:29.170242Z ERROR codex_core::session: failed to record rollout items: thread 01a247da-657d-7e81-84a6-bfba6b9ae38f not found
+2026-12-05T21:23:29.170322Z ERROR codex_core::session: failed to record rollout items: thread 01a247da-657d-7e81-84a6-bfba6b9ae38f not found
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-05T21:37:23.437827Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-05T22:35:12.200375Z ERROR codex_core::session: failed to record rollout items: thread 01a247da-657d-7e81-84a6-bfba6b9ae38f not found
+2026-12-05T22:35:12.200452Z ERROR codex_core::session: failed to record rollout items: thread 01a247da-657d-7e81-84a6-bfba6b9ae38f not found

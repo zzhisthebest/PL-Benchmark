@@ -1,0 +1,12 @@
+failures=11/60
+: Failed RTM_NEWADDR: No child process
+bwrap: loopback: Failed RTM_NEWADDR: No child process
+bwrap: loopback: Failed RTM_NEWADDR: No child process
+bwrap: loopback: Failed RTM_NEWADDR: No child process
+bwrap: loopback: Failed RTM_NEWADDR: No child process
+bwrap: loopback: Failed RTM_NEWADDR: No child process
+bwrap: loopback: Failed RTM_NEWADDR: No child process
+bwrap: loopback: Failed RTM_NEWADDR: No child process
+bwrap: loopback: Failed RTM_NEWADDR: No child process
+bwrap: loopback: Failed RTM_NEWADDR: No child process
+bwrap: loopback: Failed RTM_NEWADDR: No child process

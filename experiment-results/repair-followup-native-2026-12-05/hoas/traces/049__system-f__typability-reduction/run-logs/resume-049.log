@@ -1,0 +1,164 @@
+Case:    049__system-f__typability-reduction
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/049__system-f__typability-reduction/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/049__system-f__typability-reduction/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/049__system-f__typability-reduction.ez1o3hje
+[RESUME CHECKPOINT] 01a249e2-8fc3-7203-b64d-4f715f6dacb8
+[CONTINUE] 049__system-f__typability-reduction: turn 2, 14884s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 3, 14648s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 4, 14341s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 5, 14118s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 6, 13891s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 7, 13584s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 8, 13462s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 9, 13209s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 10, 12987s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 11, 12801s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 12, 12720s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 13, 12624s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 14, 12530s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 15, 12317s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 16, 12197s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 17, 12055s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 18, 11954s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 19, 11854s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 20, 11719s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 21, 11587s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 22, 11508s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 23, 11397s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 24, 11301s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 25, 11211s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 26, 11100s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 27, 10994s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 28, 10892s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 29, 10515s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 30, 10425s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 31, 10343s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 32, 10034s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 33, 9894s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 34, 9789s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 35, 9638s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 36, 9488s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 37, 9380s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 38, 9286s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 39, 9191s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 40, 9104s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 41, 9041s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 42, 8965s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 43, 8893s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 44, 8824s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 45, 8727s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 46, 8647s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 47, 8430s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 48, 8345s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 49, 8255s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 50, 7838s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 51, 7768s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 52, 7698s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 53, 7593s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 54, 7531s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 55, 7478s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 56, 7407s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 57, 7298s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 58, 7188s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 59, 7131s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 60, 6923s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 61, 6848s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 62, 6777s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 63, 6736s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 64, 6683s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 65, 6625s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 66, 6588s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 67, 6558s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 68, 6396s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 69, 6341s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 70, 6288s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 71, 6257s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 72, 6215s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 73, 6185s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 74, 6145s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 75, 6100s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 76, 6063s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 77, 6000s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 78, 5928s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 79, 5849s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 80, 5739s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 81, 5667s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 82, 5612s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 83, 5538s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 84, 5485s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 85, 5430s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 86, 5376s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 87, 5299s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 88, 5244s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 89, 5197s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 90, 4669s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 91, 4576s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 92, 4507s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 93, 4444s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 94, 4395s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 95, 4361s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 96, 4302s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 97, 4266s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 98, 4219s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 99, 4166s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 100, 4105s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 101, 4077s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 102, 4016s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 103, 3966s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 104, 3919s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 105, 3890s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 106, 3854s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 107, 3814s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 108, 3784s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 109, 3747s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 110, 3710s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 111, 3680s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 112, 3648s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 113, 3570s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 114, 3488s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 115, 3459s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 116, 3227s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 117, 3157s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 118, 3113s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 119, 3056s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 120, 3027s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 121, 2975s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 122, 2924s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 123, 2860s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 124, 2818s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 125, 2760s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 126, 2720s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 127, 2685s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 128, 2649s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 129, 2612s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 130, 2581s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 131, 2536s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 132, 2433s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 133, 2317s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 134, 2199s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 135, 2016s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 136, 1874s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 137, 1757s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 138, 1647s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 139, 1562s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 140, 1463s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 141, 1384s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 142, 1296s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 143, 1197s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 144, 1113s remaining; preserving proof and session
+[SESSION CHECKPOINT] /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/.session-checkpoints/049__system-f__typability-reduction.ez1o3hje.528x7d7j
+Traceback (most recent call last):
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/namespace.OI5HAk6h/resume-checkpoint.py", line 47, in <module>
+    runner.main(parser, args, CheckpointHarness(args.checkpoint, args.old_workspace))
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 518, in main
+    try:
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 314, in run_until_done
+    if remaining <= 0:
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 282, in run_agent
+    _save_trace(trace_dir, problem, stdout)
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/namespace.OI5HAk6h/resume-checkpoint.py", line 40, in read_result
+    return CodexHarness.read_result(stdout)
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test_isabelle_codex.py", line 87, in read_result
+    raise runner.AgentConnectionError(
+test.AgentConnectionError: Codex could not reach ChatGPT. Check HTTPS_PROXY, then rerun.

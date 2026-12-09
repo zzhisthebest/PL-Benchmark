@@ -1,0 +1,321 @@
+
+[RUN] plbench-1796468814-isabelle-094
+Failed to start transient service unit: Invalid environment block.
+Case:    094__mctt__bidirectional-type-checking-correctness
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/094__mctt__bidirectional-type-checking-correctness/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/094__mctt__bidirectional-type-checking-correctness/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/094__mctt__bidirectional-type-checking-correctness.sga68dg7
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 2, 16949s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 3, 15242s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 4, 13678s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 5, 12378s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 6, 10286s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 7, 8096s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 8, 2182s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 9, 2121s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 10, 2057s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 11, 1992s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 12, 1926s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 13, 1865s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 14, 1844s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 15, 1825s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 16, 1805s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 17, 1787s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 18, 1767s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 19, 1749s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 20, 1733s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 21, 1716s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 22, 1700s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 23, 1683s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 24, 1665s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 25, 1650s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 26, 1633s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 27, 1615s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 28, 1597s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 29, 1579s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 30, 1561s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 31, 1544s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 32, 1528s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 33, 1510s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 34, 1497s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 35, 1485s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 36, 1466s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 37, 1454s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 38, 1438s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 39, 1424s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 40, 1410s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 41, 1398s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 42, 1385s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 43, 1374s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 44, 1354s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 45, 1341s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 46, 1328s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 47, 1308s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 48, 1294s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 49, 1282s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 50, 1265s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 51, 1253s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 52, 1242s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 53, 1228s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 54, 1213s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 55, 1202s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 56, 1183s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 57, 1172s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 58, 1159s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 59, 1148s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 60, 1131s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 61, 1108s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 62, 1092s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 63, 1075s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 64, 1059s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 65, 1044s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 66, 1009s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 67, 951s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 68, 940s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 69, 929s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 70, 919s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 71, 909s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 72, 899s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 73, 889s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 74, 879s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 75, 869s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 76, 859s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 77, 850s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 78, 840s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 79, 830s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 80, 821s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 81, 811s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 82, 802s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 83, 792s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 84, 782s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 85, 773s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 86, 763s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 87, 753s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 88, 743s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 89, 727s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 90, 717s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 91, 708s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 92, 698s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 93, 689s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 94, 679s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 95, 669s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 96, 660s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 97, 650s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 98, 640s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 99, 630s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 100, 620s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 101, 611s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 102, 601s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 103, 570s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 104, 560s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 105, 550s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 106, 540s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 107, 528s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 108, 515s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 109, 505s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 110, 495s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 111, 485s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 112, 474s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 113, 464s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 114, 454s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 115, 444s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 116, 433s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 117, 423s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 118, 413s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 119, 402s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 120, 391s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 121, 381s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 122, 370s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 123, 360s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 124, 350s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 125, 339s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 126, 327s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 127, 317s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 128, 306s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 129, 295s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 130, 285s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 131, 274s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 132, 264s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 133, 253s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 134, 242s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 135, 231s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 136, 221s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 137, 210s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 138, 197s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 139, 184s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 140, 174s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 141, 162s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 142, 152s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 143, 141s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 144, 131s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 145, 121s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 146, 110s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 147, 99s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 148, 89s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 149, 79s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 150, 69s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 151, 59s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 152, 48s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 153, 38s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 154, 27s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 155, 16s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 094__mctt__bidirectional-type-checking-correctness: turn 156, 6s remaining; preserving proof and session
+[VERIFY] 094__mctt__bidirectional-type-checking-correctness: checking the saved proof after timeout
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[DONE] 094__mctt__bidirectional-type-checking-correctness: timeout (18000s)

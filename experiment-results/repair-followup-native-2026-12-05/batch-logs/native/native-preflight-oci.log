@@ -1,0 +1,679 @@
+[START] isabelle/cases/022
+[START] isabelle/cases/024
+[START] isabelle/cases/051
+[START] isabelle/cases/052
+[START] isabelle/cases/067
+[START] isabelle/cases/068
+[START] isabelle/cases/070
+[START] isabelle/cases/080
+[START] isabelle/cases/081
+[START] isabelle/cases/082
+bwrap: loopback: Failed RTM_NEWADDR: No child processes
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 461, in main
+    check_sandbox(workspace, min(300, args.timeout))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 411, in check_sandbox
+    if subprocess.check_output(isabelle, text=True, timeout=30, env={}).strip() != "Isabelle2025":
+  File "/usr/lib/python3.10/subprocess.py", line 421, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+  File "/usr/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/usr/bin/bwrap', '--die-with-parent', '--new-session', '--unshare-pid', '--unshare-ipc', '--unshare-uts', '--unshare-cgroup', '--ro-bind', '/usr', '/usr', '--ro-bind', '/etc', '/etc', '--ro-bind', '/bin', '/bin', '--ro-bind', '/lib', '/lib', '--ro-bind', '/lib64', '/lib64', '--ro-bind', '/sbin', '/sbin', '--setenv', 'PATH', '/tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91/bin:/usr/bin:/bin', '--unshare-net', '--setenv', 'PATH', '/tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91/bin:/usr/bin:/bin', '--setenv', 'HOME', '/home/fangyi', '--tmpfs', '/tmp', '--tmpfs', '/mnt', '--bind', '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/068__rodot-pure-methods__side-effect-freedom.yudlt1z0', '/workspace', '--proc', '/proc', '--dev', '/dev', '--chdir', '/workspace', '--ro-bind', '/tmp/pl-benchmark-followup.lmoIL5qm/Isabelle2025', '/opt/isabelle', '--dir', '/tmp/isabelle-home', '--setenv', 'USER_HOME', '/tmp/isabelle-home', '--setenv', 'PATH', '/opt/isabelle/bin:/usr/bin:/bin', '--ro-bind', '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/068__rodot-pure-methods__side-effect-freedom.yudlt1z0/Rodot_Config.thy', '/workspace/Rodot_Config.thy', '--ro-bind', '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/068__rodot-pure-methods__side-effect-freedom.yudlt1z0/Rodot_Free.thy', '/workspace/Rodot_Free.thy', '--ro-bind', '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/068__rodot-pure-methods__side-effect-freedom.yudlt1z0/Rodot_Machine.thy', '/workspace/Rodot_Machine.thy', '--ro-bind', '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/068__rodot-pure-methods__side-effect-freedom.yudlt1z0/Rodot_Syntax.thy', '/workspace/Rodot_Syntax.thy', '--ro-bind', '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/068__rodot-pure-methods__side-effect-freedom.yudlt1z0/Rodot_Typing.thy', '/workspace/Rodot_Typing.thy', '--ro-bind', '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/068__rodot-pure-methods__side-effect-freedom.yudlt1z0/ROOT', '/workspace/ROOT', '--ro-bind', '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/068__rodot-pure-methods__side-effect-freedom.yudlt1z0/card.md', '/workspace/card.md', '--ro-bind', '/home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/068__rodot-pure-methods__side-effect-freedom.yudlt1z0/Task.thy.orig', '/workspace/Task.thy.orig', 'isabelle', 'version']' returned non-zero exit status 1.
+[START] isabelle/cases/084
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 461, in main
+    check_sandbox(workspace, min(300, args.timeout))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 413, in check_sandbox
+    project.verify(project.original, timeout,
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/isabelle_project.py", line 107, in verify
+    with TemporaryDirectory(prefix="isabelle-grade-") as tmp:
+  File "/usr/lib/python3.10/tempfile.py", line 974, in __init__
+    self.name = mkdtemp(suffix, prefix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 512, in mkdtemp
+    prefix, suffix, dir, output_type = _sanitize_params(prefix, suffix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 265, in _sanitize_params
+    dir = gettempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 454, in gettempdir
+    return _os.fsdecode(_gettempdir())
+  File "/usr/lib/python3.10/tempfile.py", line 447, in _gettempdir
+    tempdir = _get_default_tempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 362, in _get_default_tempdir
+    raise FileNotFoundError(_errno.ENOENT,
+FileNotFoundError: [Errno 2] No usable temporary directory found in ['/tmp', '/var/tmp', '/usr/tmp', '/home/fangyi/Project/PL-Benchmark/PL-Benchmark']
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 461, in main
+    check_sandbox(workspace, min(300, args.timeout))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 413, in check_sandbox
+    project.verify(project.original, timeout,
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/isabelle_project.py", line 107, in verify
+    with TemporaryDirectory(prefix="isabelle-grade-") as tmp:
+  File "/usr/lib/python3.10/tempfile.py", line 974, in __init__
+    self.name = mkdtemp(suffix, prefix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 512, in mkdtemp
+    prefix, suffix, dir, output_type = _sanitize_params(prefix, suffix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 265, in _sanitize_params
+    dir = gettempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 454, in gettempdir
+    return _os.fsdecode(_gettempdir())
+  File "/usr/lib/python3.10/tempfile.py", line 447, in _gettempdir
+    tempdir = _get_default_tempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 362, in _get_default_tempdir
+    raise FileNotFoundError(_errno.ENOENT,
+FileNotFoundError: [Errno 2] No usable temporary directory found in ['/tmp', '/var/tmp', '/usr/tmp', '/home/fangyi/Project/PL-Benchmark/PL-Benchmark']
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 461, in main
+    check_sandbox(workspace, min(300, args.timeout))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 413, in check_sandbox
+    project.verify(project.original, timeout,
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/isabelle_project.py", line 107, in verify
+    with TemporaryDirectory(prefix="isabelle-grade-") as tmp:
+  File "/usr/lib/python3.10/tempfile.py", line 974, in __init__
+    self.name = mkdtemp(suffix, prefix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 512, in mkdtemp
+    prefix, suffix, dir, output_type = _sanitize_params(prefix, suffix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 265, in _sanitize_params
+    dir = gettempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 454, in gettempdir
+    return _os.fsdecode(_gettempdir())
+  File "/usr/lib/python3.10/tempfile.py", line 447, in _gettempdir
+    tempdir = _get_default_tempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 362, in _get_default_tempdir
+    raise FileNotFoundError(_errno.ENOENT,
+FileNotFoundError: [Errno 2] No usable temporary directory found in ['/tmp', '/var/tmp', '/usr/tmp', '/home/fangyi/Project/PL-Benchmark/PL-Benchmark']
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 461, in main
+    check_sandbox(workspace, min(300, args.timeout))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 413, in check_sandbox
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    project.verify(project.original, timeout,
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/isabelle_project.py", line 107, in verify
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 461, in main
+    with TemporaryDirectory(prefix="isabelle-grade-") as tmp:
+  File "/usr/lib/python3.10/tempfile.py", line 974, in __init__
+    check_sandbox(workspace, min(300, args.timeout))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 413, in check_sandbox
+    self.name = mkdtemp(suffix, prefix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 512, in mkdtemp
+    project.verify(project.original, timeout,
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/isabelle_project.py", line 107, in verify
+    prefix, suffix, dir, output_type = _sanitize_params(prefix, suffix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 265, in _sanitize_params
+    with TemporaryDirectory(prefix="isabelle-grade-") as tmp:
+  File "/usr/lib/python3.10/tempfile.py", line 974, in __init__
+    dir = gettempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 454, in gettempdir
+    self.name = mkdtemp(suffix, prefix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 512, in mkdtemp
+    return _os.fsdecode(_gettempdir())
+  File "/usr/lib/python3.10/tempfile.py", line 447, in _gettempdir
+    prefix, suffix, dir, output_type = _sanitize_params(prefix, suffix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 265, in _sanitize_params
+    tempdir = _get_default_tempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 362, in _get_default_tempdir
+    dir = gettempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 454, in gettempdir
+    raise FileNotFoundError(_errno.ENOENT,
+FileNotFoundError: [Errno 2] No usable temporary directory found in ['/tmp', '/var/tmp', '/usr/tmp', '/home/fangyi/Project/PL-Benchmark/PL-Benchmark']
+    return _os.fsdecode(_gettempdir())
+  File "/usr/lib/python3.10/tempfile.py", line 447, in _gettempdir
+    tempdir = _get_default_tempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 362, in _get_default_tempdir
+    raise FileNotFoundError(_errno.ENOENT,
+FileNotFoundError: [Errno 2] No usable temporary directory found in ['/tmp', '/var/tmp', '/usr/tmp', '/home/fangyi/Project/PL-Benchmark/PL-Benchmark']
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 461, in main
+    check_sandbox(workspace, min(300, args.timeout))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 413, in check_sandbox
+    project.verify(project.original, timeout,
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/isabelle_project.py", line 107, in verify
+    with TemporaryDirectory(prefix="isabelle-grade-") as tmp:
+  File "/usr/lib/python3.10/tempfile.py", line 974, in __init__
+    self.name = mkdtemp(suffix, prefix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 512, in mkdtemp
+    prefix, suffix, dir, output_type = _sanitize_params(prefix, suffix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 265, in _sanitize_params
+    dir = gettempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 454, in gettempdir
+    return _os.fsdecode(_gettempdir())
+  File "/usr/lib/python3.10/tempfile.py", line 447, in _gettempdir
+    tempdir = _get_default_tempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 362, in _get_default_tempdir
+    raise FileNotFoundError(_errno.ENOENT,
+FileNotFoundError: [Errno 2] No usable temporary directory found in ['/tmp', '/var/tmp', '/usr/tmp', '/home/fangyi/Project/PL-Benchmark/PL-Benchmark']
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 461, in main
+    check_sandbox(workspace, min(300, args.timeout))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 413, in check_sandbox
+    project.verify(project.original, timeout,
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/isabelle_project.py", line 107, in verify
+    with TemporaryDirectory(prefix="isabelle-grade-") as tmp:
+  File "/usr/lib/python3.10/tempfile.py", line 974, in __init__
+    self.name = mkdtemp(suffix, prefix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 512, in mkdtemp
+    prefix, suffix, dir, output_type = _sanitize_params(prefix, suffix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 265, in _sanitize_params
+    dir = gettempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 454, in gettempdir
+    return _os.fsdecode(_gettempdir())
+  File "/usr/lib/python3.10/tempfile.py", line 447, in _gettempdir
+    tempdir = _get_default_tempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 362, in _get_default_tempdir
+    raise FileNotFoundError(_errno.ENOENT,
+FileNotFoundError: [Errno 2] No usable temporary directory found in ['/tmp', '/var/tmp', '/usr/tmp', '/home/fangyi/Project/PL-Benchmark/PL-Benchmark']
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 461, in main
+    check_sandbox(workspace, min(300, args.timeout))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 413, in check_sandbox
+    project.verify(project.original, timeout,
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/isabelle_project.py", line 107, in verify
+    with TemporaryDirectory(prefix="isabelle-grade-") as tmp:
+  File "/usr/lib/python3.10/tempfile.py", line 974, in __init__
+    self.name = mkdtemp(suffix, prefix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 512, in mkdtemp
+    prefix, suffix, dir, output_type = _sanitize_params(prefix, suffix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 265, in _sanitize_params
+    dir = gettempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 454, in gettempdir
+    return _os.fsdecode(_gettempdir())
+  File "/usr/lib/python3.10/tempfile.py", line 447, in _gettempdir
+    tempdir = _get_default_tempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 362, in _get_default_tempdir
+    raise FileNotFoundError(_errno.ENOENT,
+FileNotFoundError: [Errno 2] No usable temporary directory found in ['/tmp', '/var/tmp', '/usr/tmp', '/home/fangyi/Project/PL-Benchmark/PL-Benchmark']
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 461, in main
+    check_sandbox(workspace, min(300, args.timeout))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 413, in check_sandbox
+    project.verify(project.original, timeout,
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/isabelle_project.py", line 107, in verify
+    with TemporaryDirectory(prefix="isabelle-grade-") as tmp:
+  File "/usr/lib/python3.10/tempfile.py", line 974, in __init__
+    self.name = mkdtemp(suffix, prefix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 512, in mkdtemp
+    prefix, suffix, dir, output_type = _sanitize_params(prefix, suffix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 265, in _sanitize_params
+    dir = gettempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 454, in gettempdir
+    return _os.fsdecode(_gettempdir())
+  File "/usr/lib/python3.10/tempfile.py", line 447, in _gettempdir
+    tempdir = _get_default_tempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 362, in _get_default_tempdir
+    raise FileNotFoundError(_errno.ENOENT,
+FileNotFoundError: [Errno 2] No usable temporary directory found in ['/tmp', '/var/tmp', '/usr/tmp', '/home/fangyi/Project/PL-Benchmark/PL-Benchmark']
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 461, in main
+    check_sandbox(workspace, min(300, args.timeout))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 413, in check_sandbox
+    project.verify(project.original, timeout,
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/isabelle_project.py", line 107, in verify
+    with TemporaryDirectory(prefix="isabelle-grade-") as tmp:
+  File "/usr/lib/python3.10/tempfile.py", line 974, in __init__
+    self.name = mkdtemp(suffix, prefix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 512, in mkdtemp
+    prefix, suffix, dir, output_type = _sanitize_params(prefix, suffix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 265, in _sanitize_params
+    dir = gettempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 454, in gettempdir
+    return _os.fsdecode(_gettempdir())
+  File "/usr/lib/python3.10/tempfile.py", line 447, in _gettempdir
+    tempdir = _get_default_tempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 362, in _get_default_tempdir
+    raise FileNotFoundError(_errno.ENOENT,
+FileNotFoundError: [Errno 2] No usable temporary directory found in ['/tmp', '/var/tmp', '/usr/tmp', '/home/fangyi/Project/PL-Benchmark/PL-Benchmark']
+[START] isabelle/cases/088
+[START] isabelle/cases/089
+[START] isabelle/cases/093
+[START] isabelle/cases/094
+[START] binding-encodings/hoas/006
+[START] binding-encodings/hoas/009
+[START] binding-encodings/hoas/012
+[START] binding-encodings/hoas/019
+[START] binding-encodings/hoas/049
+[START] binding-encodings/hoas/053
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 461, in main
+    check_sandbox(workspace, min(300, args.timeout))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 413, in check_sandbox
+    project.verify(project.original, timeout,
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/isabelle_project.py", line 107, in verify
+    with TemporaryDirectory(prefix="isabelle-grade-") as tmp:
+  File "/usr/lib/python3.10/tempfile.py", line 974, in __init__
+Traceback (most recent call last):
+      File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+self.name = mkdtemp(suffix, prefix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 512, in mkdtemp
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))    prefix, suffix, dir, output_type = _sanitize_params(prefix, suffix, dir)
+
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 461, in main
+  File "/usr/lib/python3.10/tempfile.py", line 265, in _sanitize_params
+    dir = gettempdir()    
+  File "/usr/lib/python3.10/tempfile.py", line 454, in gettempdir
+check_sandbox(workspace, min(300, args.timeout))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 413, in check_sandbox
+    return _os.fsdecode(_gettempdir())
+    project.verify(project.original, timeout,  File "/usr/lib/python3.10/tempfile.py", line 447, in _gettempdir
+
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/isabelle_project.py", line 107, in verify
+    with TemporaryDirectory(prefix="isabelle-grade-") as tmp:
+  File "/usr/lib/python3.10/tempfile.py", line 974, in __init__
+    tempdir = _get_default_tempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 362, in _get_default_tempdir
+    raise FileNotFoundError(_errno.ENOENT,
+FileNotFoundError: [Errno 2] No usable temporary directory found in ['/tmp', '/var/tmp', '/usr/tmp', '/home/fangyi/Project/PL-Benchmark/PL-Benchmark']
+    self.name = mkdtemp(suffix, prefix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 512, in mkdtemp
+    prefix, suffix, dir, output_type = _sanitize_params(prefix, suffix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 265, in _sanitize_params
+    dir = gettempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 454, in gettempdir
+    return _os.fsdecode(_gettempdir())
+  File "/usr/lib/python3.10/tempfile.py", line 447, in _gettempdir
+    tempdir = _get_default_tempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 362, in _get_default_tempdir
+    raise FileNotFoundError(_errno.ENOENT,
+FileNotFoundError: [Errno 2] No usable temporary directory found in ['/tmp', '/var/tmp', '/usr/tmp', '/home/fangyi/Project/PL-Benchmark/PL-Benchmark']
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 461, in main
+    check_sandbox(workspace, min(300, args.timeout))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 413, in check_sandbox
+    project.verify(project.original, timeout,
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/isabelle_project.py", line 107, in verify
+    with TemporaryDirectory(prefix="isabelle-grade-") as tmp:
+  File "/usr/lib/python3.10/tempfile.py", line 974, in __init__
+    self.name = mkdtemp(suffix, prefix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 512, in mkdtemp
+    prefix, suffix, dir, output_type = _sanitize_params(prefix, suffix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 265, in _sanitize_params
+    dir = gettempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 454, in gettempdir
+    return _os.fsdecode(_gettempdir())
+  File "/usr/lib/python3.10/tempfile.py", line 447, in _gettempdir
+    tempdir = _get_default_tempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 362, in _get_default_tempdir
+    raise FileNotFoundError(_errno.ENOENT,
+FileNotFoundError: [Errno 2] No usable temporary directory found in ['/tmp', '/var/tmp', '/usr/tmp', '/home/fangyi/Project/PL-Benchmark/PL-Benchmark']
+Traceback (most recent call last):
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 461, in main
+    check_sandbox(workspace, min(300, args.timeout))
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/test.py", line 413, in check_sandbox
+    project.verify(project.original, timeout,
+  File "/home/fangyi/Project/PL-Benchmark/PL-Benchmark/runner/isabelle_project.py", line 107, in verify
+    with TemporaryDirectory(prefix="isabelle-grade-") as tmp:
+  File "/usr/lib/python3.10/tempfile.py", line 974, in __init__
+    self.name = mkdtemp(suffix, prefix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 512, in mkdtemp
+    prefix, suffix, dir, output_type = _sanitize_params(prefix, suffix, dir)
+  File "/usr/lib/python3.10/tempfile.py", line 265, in _sanitize_params
+    dir = gettempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 454, in gettempdir
+    return _os.fsdecode(_gettempdir())
+  File "/usr/lib/python3.10/tempfile.py", line 447, in _gettempdir
+    tempdir = _get_default_tempdir()
+  File "/usr/lib/python3.10/tempfile.py", line 362, in _get_default_tempdir
+    raise FileNotFoundError(_errno.ENOENT,
+FileNotFoundError: [Errno 2] No usable temporary directory found in ['/tmp', '/var/tmp', '/usr/tmp', '/home/fangyi/Project/PL-Benchmark/PL-Benchmark']
+[START] binding-encodings/hoas/060
+[START] binding-encodings/hoas/061
+Sandbox preflight: Rocq build failed
+ROCQ DEP VFILES
+ROCQ compile Binding.v
+Warning: . and .rocq-deps/Metalib overlap (used in -R or -Q)
+
+Warning: No common logical root.
+Warning: In this case the -docroot option should be given.
+Warning: Otherwise the install-doc target is going to install files
+Warning: in orphan__Metalib
+File "./Binding.v", line 1, characters 0-34:
+Error:
+Compiled library Metalib.Metatheory (in file /workspace/.rocq-deps/Metalib/Metatheory.vo) makes inconsistent assumptions over library Corelib.Init.Prelude
+
+make[2]: *** [Makefile.coq:814: Binding.vo] Error 1
+make[2]: *** [Binding.vo] Deleting file 'Binding.glob'
+make[1]: *** [Makefile.coq:412: all] Error 2
+make: *** [Makefile:7: all] Error 2
+
+Sandbox preflight: Rocq build failed
+ROCQ DEP VFILES
+ROCQ compile Binding.v
+Warning: . and .rocq-deps/Metalib overlap (used in -R or -Q)
+
+Warning: No common logical root.
+Warning: In this case the -docroot option should be given.
+Warning: Otherwise the install-doc target is going to install files
+Warning: in orphan__Metalib
+File "./Binding.v", line 1, characters 0-34:
+Error:
+Compiled library Metalib.Metatheory (in file /workspace/.rocq-deps/Metalib/Metatheory.vo) makes inconsistent assumptions over library Corelib.Init.Prelude
+
+make[2]: *** [Makefile.coq:814: Binding.vo] Error 1
+make[2]: *** [Binding.vo] Deleting file 'Binding.glob'
+make[1]: *** [Makefile.coq:412: all] Error 2
+make: *** [Makefile:7: all] Error 2
+
+[START] binding-encodings/hoas/070
+[START] binding-encodings/hoas/071
+[START] binding-encodings/hoas/073
+[START] binding-encodings/hoas/099
+Sandbox preflight: Rocq build failed
+ROCQ DEP VFILES
+ROCQ compile grade_sig.v
+Warning: . and .rocq-deps/Metalib overlap (used in -R or -Q)
+
+Warning: No common logical root.
+Warning: In this case the -docroot option should be given.
+Warning: Otherwise the install-doc target is going to install files
+Warning: in orphan_Qual_Metalib
+File "./grade_sig.v", line 1, characters 0-34:
+Error:
+Compiled library Metalib.Metatheory (in file /workspace/.rocq-deps/Metalib/Metatheory.vo) makes inconsistent assumptions over library Corelib.Init.Prelude
+
+make[2]: *** [Makefile.coq:814: grade_sig.vo] Error 1
+make[2]: *** [grade_sig.vo] Deleting file 'grade_sig.glob'
+make[1]: *** [Makefile.coq:412: all] Error 2
+make: *** [Makefile:7: all] Error 2
+
+Sandbox preflight: Rocq build failed
+ROCQ DEP VFILES
+ROCQ compile TermBinding.v
+Warning: . and .rocq-deps/Fsub overlap (used in -R or -Q)
+
+File "./TermBinding.v", line 4, characters 0-38:
+Error:
+Compiled library Fsub.FmMeta.Metatheory (in file /workspace/.rocq-deps/Fsub/FmMeta/Metatheory.vo) makes inconsistent assumptions over library Corelib.Init.Prelude
+
+make[2]: *** [Makefile.coq:814: TermBinding.vo] Error 1
+make[2]: *** [TermBinding.vo] Deleting file 'TermBinding.glob'
+make[1]: *** [Makefile.coq:412: all] Error 2
+make: *** [Makefile:7: all] Error 2
+
+[START] binding-encodings/nominal/060
+[START] binding-encodings/nominal/070
+Sandbox preflight: Rocq build failed
+ROCQ DEP VFILES
+ROCQ compile Binder.v
+ROCQ compile Rules.v
+Warning: . and .rocq-deps/Metalib overlap (used in -R or -Q)
+
+Warning: No common logical root.
+Warning: In this case the -docroot option should be given.
+Warning: Otherwise the install-doc target is going to install files
+Warning: in orphan__Metalib
+File "./Rules.v", line 1, characters 0-34:
+Error:
+Compiled library Metalib.Metatheory (in file /workspace/.rocq-deps/Metalib/Metatheory.vo) makes inconsistent assumptions over library Corelib.Init.Prelude
+
+make[2]: *** [Makefile.coq:814: Rules.vo] Error 1
+make[2]: *** [Rules.vo] Deleting file 'Rules.glob'
+make[1]: *** [Makefile.coq:412: all] Error 2
+make: *** [Makefile:7: all] Error 2
+
+Sandbox preflight: Rocq build failed
+ROCQ DEP VFILES
+ROCQ compile TermBinding.v
+Warning: . and .rocq-deps/Fsub overlap (used in -R or -Q)
+
+File "./TermBinding.v", line 4, characters 0-38:
+Error:
+Compiled library Fsub.FmMeta.Metatheory (in file /workspace/.rocq-deps/Fsub/FmMeta/Metatheory.vo) makes inconsistent assumptions over library Corelib.Init.Prelude
+
+make[2]: *** [Makefile.coq:814: TermBinding.vo] Error 1
+make[2]: *** [TermBinding.vo] Deleting file 'TermBinding.glob'
+make[1]: *** [Makefile.coq:412: all] Error 2
+make: *** [Makefile:7: all] Error 2
+
+[START] binding-encodings/nominal/071
+[START] binding-encodings/named/028
+Sandbox preflight: Rocq build failed
+ROCQ DEP VFILES
+ROCQ compile grade_sig.v
+Warning: . and .rocq-deps/Metalib overlap (used in -R or -Q)
+
+Warning: . and .rocq-deps/mathcomp overlap (used in -R or -Q)
+
+Warning: No common logical root.
+Warning: In this case the -docroot option should be given.
+Warning: Otherwise the install-doc target is going to install files
+Warning: in orphan_Qual_Metalib_mathcomp
+File "./grade_sig.v", line 1, characters 0-70:
+Error:
+Compiled library mathcomp.ssreflect.ssreflect (in file /workspace/.rocq-deps/mathcomp/ssreflect/ssreflect.vo) makes inconsistent assumptions over library Corelib.Init.Prelude
+
+make[2]: *** [Makefile.coq:814: grade_sig.vo] Error 1
+make[2]: *** [grade_sig.vo] Deleting file 'grade_sig.glob'
+make[1]: *** [Makefile.coq:412: all] Error 2
+make: *** [Makefile:7: all] Error 2
+
+Sandbox preflight: Rocq build failed
+ROCQ DEP VFILES
+ROCQ compile theories/base.v
+Warning: . and theories overlap (used in -R or -Q)
+
+Warning: . and .rocq-deps/stdpp overlap (used in -R or -Q)
+
+Warning: No common logical root.
+Warning: In this case the -docroot option should be given.
+Warning: Otherwise the install-doc target is going to install files
+Warning: in orphan_Top_oadt_stdpp
+Warning: /workspace/theories/lang_oadt was previously bound to
+Top.theories.lang_oadt; it is remapped to oadt.lang_oadt
+[overriding-logical-loadpath,filesystem,default]
+Warning: /workspace/theories was previously bound to Top.theories; it is
+remapped to oadt [overriding-logical-loadpath,filesystem,default]
+File "./theories/base.v", line 1, characters 0-55:
+Error:
+Compiled library stdpp.prelude (in file /workspace/.rocq-deps/stdpp/prelude.vo) makes inconsistent assumptions over library Corelib.Init.Prelude
+
+make[2]: *** [Makefile.coq:814: theories/base.vo] Error 1
+make[2]: *** [theories/base.vo] Deleting file 'theories/base.glob'
+make[1]: *** [Makefile.coq:412: all] Error 2
+make: *** [Makefile:7: all] Error 2
+
+Sandbox preflight: Rocq build failed
+ROCQ DEP VFILES
+ROCQ compile theories/base.v
+Warning: . and theories overlap (used in -R or -Q)
+
+Warning: . and .rocq-deps/stdpp overlap (used in -R or -Q)
+
+Warning: No common logical root.
+Warning: In this case the -docroot option should be given.
+Warning: Otherwise the install-doc target is going to install files
+Warning: in orphan_Top_oadt_stdpp
+Warning: /workspace/theories/lang_oadt was previously bound to
+Top.theories.lang_oadt; it is remapped to oadt.lang_oadt
+[overriding-logical-loadpath,filesystem,default]
+Warning: /workspace/theories was previously bound to Top.theories; it is
+remapped to oadt [overriding-logical-loadpath,filesystem,default]
+File "./theories/base.v", line 1, characters 0-55:
+Error:
+Compiled library stdpp.prelude (in file /workspace/.rocq-deps/stdpp/prelude.vo) makes inconsistent assumptions over library Corelib.Init.Prelude
+
+make[2]: *** [Makefile.coq:814: theories/base.vo] Error 1
+make[2]: *** [theories/base.vo] Deleting file 'theories/base.glob'
+make[1]: *** [Makefile.coq:412: all] Error 2
+make: *** [Makefile:7: all] Error 2
+
+[START] binding-encodings/named/049
+[START] binding-encodings/named/060
+[START] binding-encodings/named/070
+Sandbox preflight: Rocq build failed
+ROCQ DEP VFILES
+ROCQ compile theories/base.v
+Warning: . and theories overlap (used in -R or -Q)
+
+Warning: . and .rocq-deps/stdpp overlap (used in -R or -Q)
+
+Warning: No common logical root.
+Warning: In this case the -docroot option should be given.
+Warning: Otherwise the install-doc target is going to install files
+Warning: in orphan_Top_oadt_stdpp
+Warning: /workspace/theories/lang_oadt was previously bound to
+Top.theories.lang_oadt; it is remapped to oadt.lang_oadt
+[overriding-logical-loadpath,filesystem,default]
+Warning: /workspace/theories was previously bound to Top.theories; it is
+remapped to oadt [overriding-logical-loadpath,filesystem,default]
+File "./theories/base.v", line 1, characters 0-55:
+Error:
+Compiled library stdpp.prelude (in file /workspace/.rocq-deps/stdpp/prelude.vo) makes inconsistent assumptions over library Corelib.Init.Prelude
+
+make[2]: *** [Makefile.coq:814: theories/base.vo] Error 1
+make[2]: *** [theories/base.vo] Deleting file 'theories/base.glob'
+make[1]: *** [Makefile.coq:412: all] Error 2
+make: *** [Makefile:7: all] Error 2
+
+[START] binding-encodings/named/071
+[OK] 049__system-f__typability-reduction: sandbox preflight passed
+Sandbox preflight: Rocq build failed
+ROCQ DEP VFILES
+ROCQ compile theories/base.v
+Warning: . and theories overlap (used in -R or -Q)
+
+Warning: . and .rocq-deps/stdpp overlap (used in -R or -Q)
+
+Warning: No common logical root.
+Warning: In this case the -docroot option should be given.
+Warning: Otherwise the install-doc target is going to install files
+Warning: in orphan_Top_oadt_stdpp
+Warning: /workspace/theories/lang_oadt was previously bound to
+Top.theories.lang_oadt; it is remapped to oadt.lang_oadt
+[overriding-logical-loadpath,filesystem,default]
+Warning: /workspace/theories was previously bound to Top.theories; it is
+remapped to oadt [overriding-logical-loadpath,filesystem,default]
+File "./theories/base.v", line 1, characters 0-55:
+Error:
+Compiled library stdpp.prelude (in file /workspace/.rocq-deps/stdpp/prelude.vo) makes inconsistent assumptions over library Corelib.Init.Prelude
+
+make[2]: *** [Makefile.coq:814: theories/base.vo] Error 1
+make[2]: *** [theories/base.vo] Deleting file 'theories/base.glob'
+make[1]: *** [Makefile.coq:412: all] Error 2
+make: *** [Makefile:7: all] Error 2
+
+[OK] 060__unified-typing-subtyping__bidirectional-correspondence: sandbox preflight passed
+[START] binding-encodings/named/081
+[START] binding-encodings/named/084
+[START] binding-encodings/named/099
+Sandbox preflight: Rocq build failed
+ROCQ DEP VFILES
+ROCQ compile theories/base.v
+Warning: . and theories overlap (used in -R or -Q)
+
+Warning: . and .rocq-deps/stdpp overlap (used in -R or -Q)
+
+Warning: No common logical root.
+Warning: In this case the -docroot option should be given.
+Warning: Otherwise the install-doc target is going to install files
+Warning: in orphan_Top_oadt_stdpp
+Warning: /workspace/theories/lang_oadt was previously bound to
+Top.theories.lang_oadt; it is remapped to oadt.lang_oadt
+[overriding-logical-loadpath,filesystem,default]
+Warning: /workspace/theories was previously bound to Top.theories; it is
+remapped to oadt [overriding-logical-loadpath,filesystem,default]
+File "./theories/base.v", line 1, characters 0-55:
+Error:
+Compiled library stdpp.prelude (in file /workspace/.rocq-deps/stdpp/prelude.vo) makes inconsistent assumptions over library Corelib.Init.Prelude
+
+make[2]: *** [Makefile.coq:814: theories/base.vo] Error 1
+make[2]: *** [theories/base.vo] Deleting file 'theories/base.glob'
+make[1]: *** [Makefile.coq:412: all] Error 2
+make: *** [Makefile:7: all] Error 2
+
+[OK] 060__unified-typing-subtyping__bidirectional-correspondence: sandbox preflight passed
+Sandbox preflight: Rocq build failed
+ROCQ DEP VFILES
+ROCQ compile theories/base.v
+Warning: . and theories overlap (used in -R or -Q)
+
+Warning: . and .rocq-deps/stdpp overlap (used in -R or -Q)
+
+Warning: No common logical root.
+Warning: In this case the -docroot option should be given.
+Warning: Otherwise the install-doc target is going to install files
+Warning: in orphan_Top_oadt_stdpp
+Warning: /workspace/theories/lang_oadt was previously bound to
+Top.theories.lang_oadt; it is remapped to oadt.lang_oadt
+[overriding-logical-loadpath,filesystem,default]
+Warning: /workspace/theories was previously bound to Top.theories; it is
+remapped to oadt [overriding-logical-loadpath,filesystem,default]
+File "./theories/base.v", line 1, characters 0-55:
+Error:
+Compiled library stdpp.prelude (in file /workspace/.rocq-deps/stdpp/prelude.vo) makes inconsistent assumptions over library Corelib.Init.Prelude
+
+make[2]: *** [Makefile.coq:814: theories/base.vo] Error 1
+make[2]: *** [theories/base.vo] Deleting file 'theories/base.glob'
+make[1]: *** [Makefile.coq:412: all] Error 2
+make: *** [Makefile:7: all] Error 2
+
+[OK] 049__system-f__typability-reduction: sandbox preflight passed
+Sandbox preflight: Rocq build failed
+ROCQ DEP VFILES
+ROCQ compile Binding.v
+Warning: . and .rocq-deps/Metalib overlap (used in -R or -Q)
+
+Warning: No common logical root.
+Warning: In this case the -docroot option should be given.
+Warning: Otherwise the install-doc target is going to install files
+Warning: in orphan__Metalib
+File "./Binding.v", line 1, characters 0-34:
+Error:
+Compiled library Metalib.Metatheory (in file /workspace/.rocq-deps/Metalib/Metatheory.vo) makes inconsistent assumptions over library Corelib.Init.Prelude
+
+make[2]: *** [Makefile.coq:814: Binding.vo] Error 1
+make[2]: *** [Binding.vo] Deleting file 'Binding.glob'
+make[1]: *** [Makefile.coq:412: all] Error 2
+make: *** [Makefile:7: all] Error 2
+
+[OK] 060__unified-typing-subtyping__bidirectional-correspondence: sandbox preflight passed
+Sandbox preflight: Rocq build failed
+ROCQ DEP VFILES
+ROCQ compile uni/def_ott.v
+Warning: . and .rocq-deps/Metalib overlap (used in -R or -Q)
+
+Warning: No common logical root.
+Warning: In this case the -docroot option should be given.
+Warning: Otherwise the install-doc target is going to install files
+Warning: in orphan_worklist_Metalib
+File "./uni/def_ott.v", line 1, characters 15-19:
+Warning: Loading Stdlib without prefix is deprecated.
+Use "From Stdlib Require Bool" or the deprecated "From Coq Require Bool"
+for compatibility with older Coq versions.
+[deprecated-missing-stdlib,deprecated-since-9.0,deprecated,default]
+File "./uni/def_ott.v", line 3, characters 0-34:
+Error:
+Compiled library Metalib.Metatheory (in file /workspace/.rocq-deps/Metalib/Metatheory.vo) makes inconsistent assumptions over library Corelib.Init.Prelude
+
+make[2]: *** [Makefile.coq:814: uni/def_ott.vo] Error 1
+make[2]: *** [uni/def_ott.vo] Deleting file 'uni/def_ott.glob'
+make[1]: *** [Makefile.coq:412: all] Error 2
+make: *** [Makefile:7: all] Error 2
+
+[OK] 099__typed-tree-calculus__type-preservation: sandbox preflight passed
+[OK] 028__mctt__nbe-soundness: sandbox preflight passed
+[OK] 099__typed-tree-calculus__type-preservation: sandbox preflight passed

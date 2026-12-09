@@ -1,0 +1,10 @@
+
+[RUN] plbench-1796468814-named-071
+Failed to start transient service unit: Invalid environment block.
+[SANDBOX PROFILE] binding-encodings/named/071 isolated-network-loopback run
+Case:    071__oblivious-adts__type-safety
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/named/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/named/071__oblivious-adts__type-safety/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/named/071__oblivious-adts__type-safety/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/071__oblivious-adts__type-safety._6luw5tr
+[DONE] 071__oblivious-adts__type-safety: proved (3606s)

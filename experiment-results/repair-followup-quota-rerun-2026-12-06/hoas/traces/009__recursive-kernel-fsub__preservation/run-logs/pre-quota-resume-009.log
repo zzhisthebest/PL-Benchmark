@@ -1,0 +1,63 @@
+Case:    009__recursive-kernel-fsub__preservation
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/binding-encodings/hoas/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/binding-encodings/hoas/009__recursive-kernel-fsub__preservation/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/binding-encodings/hoas/009__recursive-kernel-fsub__preservation/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/009__recursive-kernel-fsub__preservation.e2eo2wb1
+[RESUME CHECKPOINT] 01a249fa-1e90-7741-83b8-7774f6ddbc3d
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 2, 1432s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 3, 1412s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 4, 1382s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 5, 1267s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 6, 1246s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 7, 1225s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 8, 1205s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 9, 1184s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 10, 1163s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 11, 1140s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 12, 1108s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 13, 1083s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 14, 1059s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 15, 1028s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 16, 1007s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 17, 986s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 18, 964s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 19, 939s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 20, 917s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 21, 895s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 22, 874s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 23, 845s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 24, 772s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 25, 749s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 26, 728s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 27, 703s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 28, 681s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 29, 660s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 30, 633s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 31, 608s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 32, 580s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 33, 556s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 34, 534s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 35, 514s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 36, 490s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 37, 465s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 38, 442s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 39, 415s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 40, 391s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 41, 361s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 42, 335s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 43, 314s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 44, 291s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 45, 265s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 46, 231s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 47, 209s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 48, 189s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 49, 161s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 50, 139s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 51, 114s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 52, 90s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 53, 65s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 54, 43s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 55, 17s remaining; preserving proof and session
+[VERIFY] 009__recursive-kernel-fsub__preservation: checking the saved proof after timeout
+[DONE] 009__recursive-kernel-fsub__preservation: timeout (1472s)
+[SESSION CHECKPOINT] /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/binding-encodings/hoas/.session-checkpoints/009__recursive-kernel-fsub__preservation.e2eo2wb1.m4j9me3y

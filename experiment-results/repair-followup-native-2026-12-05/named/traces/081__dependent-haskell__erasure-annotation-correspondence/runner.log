@@ -1,0 +1,12 @@
+
+[RUN] plbench-1796468814-named-081
+Failed to start transient service unit: Invalid environment block.
+[SANDBOX PROFILE] binding-encodings/named/081 isolated-network-loopback run
+Case:    081__dependent-haskell__erasure-annotation-correspondence
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/named/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/named/081__dependent-haskell__erasure-annotation-correspondence/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/named/081__dependent-haskell__erasure-annotation-correspondence/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/081__dependent-haskell__erasure-annotation-correspondence.2wfc7bk_
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 2, 16177s remaining; preserving proof and session
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 3, 14000s remaining; preserving proof and session
+[DONE] 081__dependent-haskell__erasure-annotation-correspondence: proved (8433s)

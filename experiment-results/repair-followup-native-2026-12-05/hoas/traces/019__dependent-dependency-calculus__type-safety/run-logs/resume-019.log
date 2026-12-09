@@ -1,0 +1,61 @@
+Case:    019__dependent-dependency-calculus__type-safety
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/019__dependent-dependency-calculus__type-safety/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/019__dependent-dependency-calculus__type-safety/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/019__dependent-dependency-calculus__type-safety.531cd937
+[RESUME CHECKPOINT] 01a249e2-9ca5-7e31-89ca-70e32b89c064
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 2, 15153s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 3, 15122s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 4, 15095s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 5, 15065s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 6, 15036s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 7, 15009s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 8, 14980s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 9, 14954s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 10, 14927s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 11, 14898s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 12, 14871s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 13, 14841s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 14, 14814s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 15, 14786s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 16, 14757s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 17, 14728s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 18, 14698s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 19, 14671s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 20, 14636s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 21, 14598s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 22, 14414s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 23, 14385s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 24, 14357s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 25, 14328s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 26, 14300s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 27, 14271s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 28, 14243s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 29, 14215s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 30, 14186s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 31, 14157s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 32, 14125s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 33, 14097s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 34, 14068s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 35, 14038s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 36, 14009s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 37, 13979s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 38, 13950s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 39, 13922s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 40, 13893s remaining; preserving proof and session
+[CONTINUE] 019__dependent-dependency-calculus__type-safety: turn 41, 13863s remaining; preserving proof and session
+[SESSION CHECKPOINT] /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/.session-checkpoints/019__dependent-dependency-calculus__type-safety.531cd937.wkc7akgf
+Traceback (most recent call last):
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/namespace.OI5HAk6h/resume-checkpoint.py", line 47, in <module>
+    runner.main(parser, args, CheckpointHarness(args.checkpoint, args.old_workspace))
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 518, in main
+    raw = run_until_done(
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 314, in run_until_done
+    raw = run_agent(
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 282, in run_agent
+    metrics, next_session = harness.read_result(stdout)
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/namespace.OI5HAk6h/resume-checkpoint.py", line 40, in read_result
+    return CodexHarness.read_result(stdout)
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test_isabelle_codex.py", line 87, in read_result
+    raise runner.AgentConnectionError(
+test.AgentConnectionError: Codex could not reach ChatGPT. Check HTTPS_PROXY, then rerun.

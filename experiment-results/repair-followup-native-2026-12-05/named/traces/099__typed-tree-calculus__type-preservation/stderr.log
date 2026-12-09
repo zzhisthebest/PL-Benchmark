@@ -1,0 +1,4 @@
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+2026-12-05T21:37:13.771338Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-05T22:02:11.184562Z ERROR codex_core::tools::router: error=apply_patch verification failed: invalid hunk at line 2, '@@' is not a valid hunk header. Valid hunk headers: '*** Add File: {path}', '*** Delete File: {path}', '*** Update File: {path}'

@@ -1,0 +1,10 @@
+[SANDBOX PROFILE] isabelle/cases/052 isolated-network-loopback recovery
+Case:    052__rodot-pure-methods__immutability-guarantee
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/isabelle/cases/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/isabelle/cases/052__rodot-pure-methods__immutability-guarantee/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/isabelle/cases/052__rodot-pure-methods__immutability-guarantee/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/052__rodot-pure-methods__immutability-guarantee.zc3v_sye
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 2, 16902s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 3, 16900s remaining; preserving proof and session

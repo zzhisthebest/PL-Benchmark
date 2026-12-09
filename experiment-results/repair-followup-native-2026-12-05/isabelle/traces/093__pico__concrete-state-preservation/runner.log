@@ -1,0 +1,9 @@
+
+[RUN] plbench-1796468814-isabelle-093
+Failed to start transient service unit: Invalid environment block.
+Case:    093__pico__concrete-state-preservation
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/093__pico__concrete-state-preservation/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/093__pico__concrete-state-preservation/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/093__pico__concrete-state-preservation.g4o5f117
+[DONE] 093__pico__concrete-state-preservation: proved (1249s)

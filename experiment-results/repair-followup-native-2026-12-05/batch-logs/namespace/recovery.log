@@ -1,0 +1,35 @@
+Waiting for the original queue to finish before starting recovery.
+Terminated
+Active primary cases excluded from initial recovery: 4
+Cases to recover: 15
+[RECOVERY START] isabelle/cases/022
+[RECOVERY START] isabelle/cases/024
+[RECOVERY EXIT] isabelle/cases/022 0[RECOVERY START] isabelle/cases/052
+
+[RECOVERY EXIT] isabelle/cases/052 0[RECOVERY START] isabelle/cases/067
+
+[RECOVERY EXIT] isabelle/cases/067 0[RECOVERY START] isabelle/cases/080
+
+[RECOVERY START] isabelle/cases/081[RECOVERY EXIT] isabelle/cases/080 0
+
+[RECOVERY EXIT] isabelle/cases/081 0[RECOVERY START] isabelle/cases/082
+
+[RECOVERY START] isabelle/cases/089[RECOVERY EXIT] isabelle/cases/082 0
+
+[RECOVERY EXIT] isabelle/cases/089 0[RECOVERY START] binding-encodings/hoas/006
+
+[RECOVERY START] binding-encodings/hoas/009[RECOVERY EXIT] binding-encodings/hoas/006 0
+
+[RECOVERY EXIT] binding-encodings/hoas/009 0
+[RECOVERY START] binding-encodings/hoas/012
+[RECOVERY EXIT] binding-encodings/hoas/012 0[RECOVERY START] binding-encodings/hoas/019
+
+[RECOVERY EXIT] binding-encodings/hoas/019 0
+[RECOVERY START] binding-encodings/hoas/049
+[RECOVERY EXIT] binding-encodings/hoas/049 0
+[RECOVERY START] binding-encodings/hoas/053
+[RECOVERY EXIT] binding-encodings/hoas/053 0
+[RECOVERY START] binding-encodings/hoas/060
+[RECOVERY EXIT] binding-encodings/hoas/060 0
+[RECOVERY EXIT] isabelle/cases/024 0
+Cases to recover: 0

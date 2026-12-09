@@ -1,0 +1,172 @@
+Case:    070__oblivious-adts__trace-obliviousness
+Results: benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/070__oblivious-adts__trace-obliviousness/proofs_gpt62sol_codex_high_18000s/
+Traces:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/070__oblivious-adts__trace-obliviousness/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/070__oblivious-adts__trace-obliviousness.2aodjize
+WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 2, 17994s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 3, 17989s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 4, 17985s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 5, 17982s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 6, 17975s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 7, 17971s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 8, 17966s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 9, 17960s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 10, 17956s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 11, 17953s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 12, 17949s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 13, 17946s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 14, 17942s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 15, 17938s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 16, 17933s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 17, 17930s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 18, 17926s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 19, 17923s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 20, 17920s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 21, 17917s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 22, 17913s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 23, 17910s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 24, 17906s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 25, 17902s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 26, 17898s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 27, 17894s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 28, 17886s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 29, 17882s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 30, 17878s remaining; preserving proof and session
+Case:    070__oblivious-adts__trace-obliviousness
+Results: benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/070__oblivious-adts__trace-obliviousness/proofs_gpt62sol_codex_high_18000s/
+Traces:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/070__oblivious-adts__trace-obliviousness/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/070__oblivious-adts__trace-obliviousness.cp5xnr5g
+WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)
+
+[RUN] plbench-1796468814-isabelle-070
+Failed to start transient service unit: Invalid environment block.
+
+[RUN] plbench-1796468840-isabelle-070
+Running as unit: plbench-1796468840-isabelle-070.service
+Case:    070__oblivious-adts__trace-obliviousness
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/070__oblivious-adts__trace-obliviousness/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/070__oblivious-adts__trace-obliviousness/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/070__oblivious-adts__trace-obliviousness.ce_qkh33
+WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)
+Finished with result: success
+Main processes terminated with: code=killed/status=TERM
+Service runtime: 5min 23.894s
+CPU time consumed: 4min 2.555s
+Case:    070__oblivious-adts__trace-obliviousness
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/070__oblivious-adts__trace-obliviousness/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/070__oblivious-adts__trace-obliviousness/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/070__oblivious-adts__trace-obliviousness.pkil2qbm
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 2, 17025s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 3, 15560s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 4, 13286s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 5, 10900s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 6, 8472s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 7, 6051s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 8, 802s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 9, 515s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 10, 474s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 11, 438s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 12, 408s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 13, 375s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 14, 358s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 15, 342s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 16, 328s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 17, 299s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 18, 288s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 19, 274s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 20, 263s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 21, 251s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 22, 240s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 23, 229s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 24, 217s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 25, 203s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 26, 191s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 27, 167s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 28, 155s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 29, 143s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 30, 132s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 31, 119s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 32, 106s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 33, 93s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 34, 81s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 35, 65s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 36, 52s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 37, 41s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 38, 28s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 39, 13s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 070__oblivious-adts__trace-obliviousness: turn 40, 0s remaining; preserving proof and session
+[VERIFY] 070__oblivious-adts__trace-obliviousness: checking the saved proof after timeout
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[DONE] 070__oblivious-adts__trace-obliviousness: timeout (18000s)
