@@ -1,0 +1,45 @@
+你是 PL-Benchmark 的论文写作 agent。根据以下意见修改初稿。
+
+一、研究动机与术语
+
+论文关心的问题是：agent 可以在多大程度上辅助 PL 研究？选取 PL 研究中一项关键、基础而且通常很繁琐的工作来研究这个问题，即为 PL metatheory 构造 mechanized proofs。
+
+修改标题和正文中的术语。用 metatheory 指称研究对象，用 formalization 表示把这部分内容严格地写出来，用 mechanized proof 或 machine-checkable proof 表示通过证明助手检验的证明。
+
+引言要讨论现有 benchmark 为什么不足。解释 POPLmark 早期探索了哪些问题，以及为什么到了 agent 时代，我们仍然需要研究 agent 在 mechanized proof 上究竟能做到什么程度。引用已有工作时，要讨论它与本文问题的关系。结合当前篇幅，考虑精简单列的 contribution 段，把篇幅用来解释数据意味着什么：AI for type soundness 已经解决了吗？为什么还没有？我们希望读者从中得到什么启示？
+
+二、任务选取与来源
+
+说明任务选自哪些论文，覆盖哪些类型的系统，以及如何负责任地选取任务。交代来源 artifact 的许可证、社区贡献任务的方式，以及原作者如何 opt out。
+
+三、研究问题与实验设计
+
+在 Evaluation 中明确提出研究问题，集中说明主实验和两组额外实验的动机与设计，使读者在看到结果前就知道每组实验要回答什么。两组额外实验分别考察 proof assistant 和 binding encoding 的选择。这两类问题也是 POPLmark 关心的问题，可以用来考察 agent 对 formalization setting 的敏感性。说明基本定义如何迁移，以及如何保证迁移的正确性。
+
+讨论 proof assistant 时，突出 Rocq 与 Isabelle/HOL 背后的 kernel 差异。
+
+讨论 binding encoding 时，说明 POPLmark 列出过哪些编码，以及本研究从中选取了哪些有代表性的编码。用一张表展示同一个 term 在各编码中的表示形式，解释每种表示的具体含义和优缺点。
+
+四、结果呈现
+
+首次定义重要概念时，用 \emph{} 突出术语。清楚解释 one-turn 和 continuation。组织 model and harness 的结果时，给任务重叠、困难案例、模型差异、continuation 和一小时截断各自足够的讨论空间。
+
+以完成证明的 agent 为主语，写清它使用了哪个 proof assistant。讨论具体任务时，给出读者可以查阅的 citation，并解释任务内容。例如，提到 System F reduction 时，要说明这里的 reduction 指什么。
+
+说明 Table 1 的 median 是在哪些任务之间计算的、timeout 是否计入，以及为什么用 median 而非 mean，使读者在没有重复运行的情况下也能准确理解这个统计量。
+
+五、Proof search 与 perturbation
+
+按以下顺序组织 §2.3。先说明 proof generation 可以理解为在图上搜索，再讨论 PL metatheory 的证明搜索有什么特点。可以围绕这些问题展开：证明是否涉及长程决策？不同任务之间是否存在相似之处？早期选择是否会影响很久之后的证明复杂度？回溯的时间成本有多大？由此讨论证明搜索为什么可能有较大的随机性。
+
+接着说明本实验如何处理这些随机性，以及处理方式如何考虑成本。重写目前讨论如何在实验中排除 perturbation 的末段。把仍然开放的 proof-search sensitivity 问题放入 Limitations。
+
+六、Discussion、Limitations 与下一步
+
+增加 Discussion，明确表达作者对结果的判断：agent 在这些证明任务上已经很强，其表现仍然对 encoding 和 proof assistant 敏感，因此选择合适的 formalization setting 很重要，仍需要人类专家作出判断。讨论 PL 和 FM 研究如何反哺形式化基础设施，进一步提高 agent 的证明能力。
+
+倡议论文作者尽量随论文提供 metatheory 的 formalization，并让 agent 参与构造证明。将这一倡议扩展到 SE、systems、形式化和逻辑领域。展望 agent 如何更深入地参与 PL 科研：未来研究者可以提出科研想法和思路，让 agent 参与构建整个系统，从 artifact 生成进一步走向参与计算机研究探索。
+
+在 Limitations 中集中讨论目前遇到的开放问题。突出从现有 artifact 生成任务的局限：任务无法充分反映原始科研过程的难点。使用贺哥此前提到的例子，具体说明一个 task 的 goal 如何已经编码了非平凡的科研想法。以此解释为什么当前结果还不足以说明 AI 已经解决 type soundness 研究，或 agent 可以替代人类科研，以及这些能力如何帮助研究者节省时间。
+
+给出可以向大家分享的下一步：当定义本身有错误时，agent 能否自行找到反例，或提出合适的补丁？邀请原论文作者检查自己的任务，邀请社区提交更多任务，也邀请 AI 厂商、小模型团队、爱好者和 harness 设计者参与评测。
