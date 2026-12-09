@@ -1,0 +1,32 @@
+{
+  "060__unified-typing-subtyping__bidirectional-correspondence": {
+    "status": "proved",
+    "time_s": 3785,
+    "turns": 2,
+    "input_tokens": 30722321,
+    "cached_input_tokens": 30234624,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 170579,
+    "total_tokens": 30892900
+  },
+  "070__oblivious-adts__trace-obliviousness": {
+    "status": "proved",
+    "time_s": 7876,
+    "turns": 4,
+    "input_tokens": 264445282,
+    "cached_input_tokens": 263264512,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 681906,
+    "total_tokens": 265127188
+  },
+  "071__oblivious-adts__type-safety": {
+    "status": "proved",
+    "time_s": 4197,
+    "turns": 1,
+    "input_tokens": 81786738,
+    "cached_input_tokens": 81485696,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 127875,
+    "total_tokens": 81914613
+  }
+}

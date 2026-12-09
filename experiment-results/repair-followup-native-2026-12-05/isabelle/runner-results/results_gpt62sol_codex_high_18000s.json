@@ -1,0 +1,152 @@
+{
+  "022__omni-reference-calculus__coinductive-type-safety": {
+    "status": "timeout",
+    "time_s": 18000,
+    "turns": 1881,
+    "input_tokens": 18696163207,
+    "cached_input_tokens": 18626066560,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 13457221,
+    "total_tokens": 18709620428
+  },
+  "024__multiparty-gv__deadlock-freedom": {
+    "status": "timeout",
+    "time_s": 18000,
+    "turns": 2042,
+    "input_tokens": 36991826221,
+    "cached_input_tokens": 36821377408,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 28542177,
+    "total_tokens": 37020368398
+  },
+  "051__rodot-pure-methods__call-swapping-guarantee": {
+    "status": "timeout",
+    "time_s": 18000,
+    "turns": 21,
+    "input_tokens": 2676134822,
+    "cached_input_tokens": 2665878272,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 6930938,
+    "total_tokens": 2683065760
+  },
+  "052__rodot-pure-methods__immutability-guarantee": {
+    "status": "timeout",
+    "time_s": 18000,
+    "turns": 1506,
+    "input_tokens": 112590190,
+    "cached_input_tokens": 111548800,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 745749,
+    "total_tokens": 113335939
+  },
+  "067__rodot-pure-methods__type-safety": {
+    "status": "timeout",
+    "time_s": 18000,
+    "turns": 1203,
+    "input_tokens": 210819603,
+    "cached_input_tokens": 210018688,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 590036,
+    "total_tokens": 211409639
+  },
+  "068__rodot-pure-methods__side-effect-freedom": {
+    "status": "timeout",
+    "time_s": 18000,
+    "turns": 18,
+    "input_tokens": 1284134143,
+    "cached_input_tokens": 1276619776,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 4516593,
+    "total_tokens": 1288650736
+  },
+  "070__oblivious-adts__trace-obliviousness": {
+    "status": "timeout",
+    "time_s": 18000,
+    "turns": 40,
+    "input_tokens": 8062241843,
+    "cached_input_tokens": 8016212096,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 21990026,
+    "total_tokens": 8084231869
+  },
+  "080__dependent-haskell__annotated-type-safety": {
+    "status": "timeout",
+    "time_s": 18000,
+    "turns": 1625,
+    "input_tokens": 3283183407,
+    "cached_input_tokens": 3269675264,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 7544207,
+    "total_tokens": 3290727614
+  },
+  "081__dependent-haskell__erasure-annotation-correspondence": {
+    "status": "timeout",
+    "time_s": 18000,
+    "turns": 1209,
+    "input_tokens": 67376839,
+    "cached_input_tokens": 66605056,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 296048,
+    "total_tokens": 67672887
+  },
+  "082__system-dr__role-indexed-type-safety": {
+    "status": "timeout",
+    "time_s": 18000,
+    "turns": 1621,
+    "input_tokens": 7540755127,
+    "cached_input_tokens": 7495982720,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 22942743,
+    "total_tokens": 7563697870
+  },
+  "084__higher-rank-unions-intersections__inference-correctness": {
+    "status": "proved",
+    "time_s": 5383,
+    "turns": 2,
+    "input_tokens": 103448617,
+    "cached_input_tokens": 102698112,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 376023,
+    "total_tokens": 103824640
+  },
+  "088__idot__type-and-initialization-safety": {
+    "status": "proved",
+    "time_s": 5332,
+    "turns": 2,
+    "input_tokens": 96481418,
+    "cached_input_tokens": 96012928,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 313412,
+    "total_tokens": 96794830
+  },
+  "089__dependent-haskell__type-checking-decidability": {
+    "status": "timeout",
+    "time_s": 18000,
+    "turns": 1612,
+    "input_tokens": 202743368,
+    "cached_input_tokens": 201803136,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 626097,
+    "total_tokens": 203369465
+  },
+  "093__pico__concrete-state-preservation": {
+    "status": "proved",
+    "time_s": 1249,
+    "turns": 1,
+    "input_tokens": 8772945,
+    "cached_input_tokens": 8637440,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 46479,
+    "total_tokens": 8819424
+  },
+  "094__mctt__bidirectional-type-checking-correctness": {
+    "status": "timeout",
+    "time_s": 18000,
+    "turns": 156,
+    "input_tokens": 34885556794,
+    "cached_input_tokens": 34707559680,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 99721373,
+    "total_tokens": 34985278167
+  }
+}
