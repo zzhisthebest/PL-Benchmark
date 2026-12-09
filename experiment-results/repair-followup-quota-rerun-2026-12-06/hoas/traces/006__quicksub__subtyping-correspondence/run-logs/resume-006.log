@@ -1,0 +1,57 @@
+Case:    006__quicksub__subtyping-correspondence
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/binding-encodings/hoas/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/binding-encodings/hoas/006__quicksub__subtyping-correspondence/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/binding-encodings/hoas/006__quicksub__subtyping-correspondence/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/006__quicksub__subtyping-correspondence.45h7qxh2
+[RESUME CHECKPOINT] 01a249fa-18f3-75c2-a13b-340bdfaba6d6
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 2, 16598s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 3, 16559s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 4, 16501s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 5, 16470s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 6, 16431s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 7, 16397s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 8, 16365s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 9, 16331s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 10, 16303s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 11, 16265s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 12, 16235s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 13, 16205s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 14, 16173s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 15, 16130s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 16, 15953s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 17, 15923s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 18, 15897s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 19, 15871s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 20, 15845s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 21, 15819s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 22, 15791s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 23, 15762s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 24, 15733s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 25, 15701s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 26, 15673s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 27, 15647s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 28, 15619s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 29, 15593s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 30, 15566s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 31, 15537s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 32, 15512s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 33, 15485s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 34, 15459s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 35, 15432s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 36, 15403s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 37, 15364s remaining; preserving proof and session
+[SESSION CHECKPOINT] /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/binding-encodings/hoas/.session-checkpoints/006__quicksub__subtyping-correspondence.45h7qxh2.jis_ys66
+Traceback (most recent call last):
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/namespace.OI5HAk6h/resume-checkpoint.py", line 47, in <module>
+    runner.main(parser, args, CheckpointHarness(args.checkpoint, args.old_workspace))
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 518, in main
+    raw = run_until_done(
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 314, in run_until_done
+    raw = run_agent(
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 282, in run_agent
+    metrics, next_session = harness.read_result(stdout)
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/namespace.OI5HAk6h/resume-checkpoint.py", line 40, in read_result
+    return CodexHarness.read_result(stdout)
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test_isabelle_codex.py", line 87, in read_result
+    raise runner.AgentConnectionError(
+test.AgentConnectionError: Codex could not reach ChatGPT. Check HTTPS_PROXY, then rerun.

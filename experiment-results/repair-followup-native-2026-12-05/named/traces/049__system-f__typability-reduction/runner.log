@@ -1,0 +1,35 @@
+
+[RUN] plbench-1796468814-named-049
+Failed to start transient service unit: Invalid environment block.
+[SANDBOX PROFILE] binding-encodings/named/049 isolated-network-loopback run
+Case:    049__system-f__typability-reduction
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/named/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/named/049__system-f__typability-reduction/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/named/049__system-f__typability-reduction/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/049__system-f__typability-reduction.atpmkzge
+[CONTINUE] 049__system-f__typability-reduction: turn 2, 16359s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 3, 15618s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 4, 14935s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 5, 14036s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 6, 13500s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 7, 12951s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 8, 12495s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 9, 11888s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 10, 11328s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 11, 11116s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 12, 10835s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 13, 9440s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 14, 8688s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 15, 8151s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 16, 7698s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 17, 7014s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 18, 6517s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 19, 6012s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 20, 5546s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 21, 4751s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 22, 3918s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 23, 3085s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 24, 1130s remaining; preserving proof and session
+[CONTINUE] 049__system-f__typability-reduction: turn 25, 306s remaining; preserving proof and session
+[VERIFY] 049__system-f__typability-reduction: checking the saved proof after timeout
+[DONE] 049__system-f__typability-reduction: timeout (18000s)

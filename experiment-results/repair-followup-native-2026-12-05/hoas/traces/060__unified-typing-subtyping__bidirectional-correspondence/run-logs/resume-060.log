@@ -1,0 +1,49 @@
+Case:    060__unified-typing-subtyping__bidirectional-correspondence
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/060__unified-typing-subtyping__bidirectional-correspondence/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/060__unified-typing-subtyping__bidirectional-correspondence/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/060__unified-typing-subtyping__bidirectional-correspondence.a41u8xtj
+[RESUME CHECKPOINT] 01a249e2-9092-71c3-beb2-713b727f8f6f
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 2, 15155s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 3, 15134s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 4, 15106s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 5, 15087s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 6, 15067s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 7, 15049s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 8, 15030s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 9, 15010s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 10, 14990s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 11, 14972s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 12, 14953s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 13, 14935s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 14, 14915s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 15, 14896s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 16, 14877s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 17, 14858s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 18, 14837s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 19, 14816s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 20, 14795s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 21, 14774s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 22, 14753s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 23, 14732s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 24, 14712s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 25, 14692s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 26, 14672s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 27, 14649s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 28, 14629s remaining; preserving proof and session
+[CONTINUE] 060__unified-typing-subtyping__bidirectional-correspondence: turn 29, 14600s remaining; preserving proof and session
+[SESSION CHECKPOINT] /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/.session-checkpoints/060__unified-typing-subtyping__bidirectional-correspondence.a41u8xtj.um5p6iym
+Traceback (most recent call last):
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/namespace.OI5HAk6h/resume-checkpoint.py", line 47, in <module>
+    runner.main(parser, args, CheckpointHarness(args.checkpoint, args.old_workspace))
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 518, in main
+    raw = run_until_done(
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 314, in run_until_done
+    raw = run_agent(
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 282, in run_agent
+    metrics, next_session = harness.read_result(stdout)
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/namespace.OI5HAk6h/resume-checkpoint.py", line 40, in read_result
+    return CodexHarness.read_result(stdout)
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test_isabelle_codex.py", line 87, in read_result
+    raise runner.AgentConnectionError(
+test.AgentConnectionError: Codex could not reach ChatGPT. Check HTTPS_PROXY, then rerun.

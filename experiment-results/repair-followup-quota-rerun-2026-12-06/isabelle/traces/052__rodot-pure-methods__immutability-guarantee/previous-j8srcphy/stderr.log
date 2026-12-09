@@ -1,0 +1,17 @@
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+2026-12-06T06:24:09.393717Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to read file to update /workspace/Task.thy: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (2895) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+2026-12-06T06:29:39.475797Z ERROR codex_core::session: Failed to create session: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (465) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Error: thread/resume: thread/resume failed: error resuming thread: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (465) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace (code -32603)

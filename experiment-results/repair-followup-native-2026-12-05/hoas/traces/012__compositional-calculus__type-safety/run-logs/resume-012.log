@@ -1,0 +1,64 @@
+Case:    012__compositional-calculus__type-safety
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/012__compositional-calculus__type-safety/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/012__compositional-calculus__type-safety/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/012__compositional-calculus__type-safety.l59nvk4l
+[RESUME CHECKPOINT] 01a249e2-9978-7f61-856b-494b1effdad7
+[CONTINUE] 012__compositional-calculus__type-safety: turn 2, 15095s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 3, 15044s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 4, 15013s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 5, 14956s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 6, 14923s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 7, 14894s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 8, 14866s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 9, 14841s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 10, 14816s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 11, 14790s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 12, 14767s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 13, 14743s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 14, 14718s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 15, 14694s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 16, 14671s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 17, 14646s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 18, 14622s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 19, 14587s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 20, 14406s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 21, 14381s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 22, 14358s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 23, 14334s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 24, 14311s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 25, 14288s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 26, 14265s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 27, 14243s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 28, 14221s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 29, 14196s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 30, 14172s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 31, 14140s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 32, 14114s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 33, 14093s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 34, 14071s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 35, 14050s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 36, 14027s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 37, 14005s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 38, 13983s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 39, 13961s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 40, 13939s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 41, 13915s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 42, 13891s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 43, 13867s remaining; preserving proof and session
+[CONTINUE] 012__compositional-calculus__type-safety: turn 44, 13835s remaining; preserving proof and session
+[SESSION CHECKPOINT] /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/.session-checkpoints/012__compositional-calculus__type-safety.l59nvk4l.cbv97h_z
+Traceback (most recent call last):
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/namespace.OI5HAk6h/resume-checkpoint.py", line 47, in <module>
+    runner.main(parser, args, CheckpointHarness(args.checkpoint, args.old_workspace))
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 518, in main
+    raw = run_until_done(
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 314, in run_until_done
+    raw = run_agent(
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 282, in run_agent
+    metrics, next_session = harness.read_result(stdout)
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/namespace.OI5HAk6h/resume-checkpoint.py", line 40, in read_result
+    return CodexHarness.read_result(stdout)
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test_isabelle_codex.py", line 87, in read_result
+    raise runner.AgentConnectionError(
+test.AgentConnectionError: Codex could not reach ChatGPT. Check HTTPS_PROXY, then rerun.

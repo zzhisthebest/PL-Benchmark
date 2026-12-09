@@ -1,0 +1,97 @@
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+2026-12-06T07:09:28.603056Z ERROR codex_core::session: Failed to create session: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (465) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Error: thread/resume: thread/resume failed: error resuming thread: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (465) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace (code -32603)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T07:09:30.675546Z ERROR codex_skills_extension::loader::host: failed to walk skills root file:///workspace/.codex/skills: fs sandbox helper failed with status exit status: 1: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+2026-12-06T07:09:39.474374Z ERROR codex_core::tools::router: error=write_stdin failed: Unknown process id 88035
+2026-12-06T07:12:42.073119Z ERROR codex_core::session: failed to record rollout items: thread 01a249fa-7f5c-75f3-b9f6-151593e21980 not found
+2026-12-06T07:12:42.073178Z ERROR codex_core::session: failed to record rollout items: thread 01a249fa-7f5c-75f3-b9f6-151593e21980 not found
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T07:15:26.776259Z ERROR codex_core::session: failed to record rollout items: thread 01a249fa-7f5c-75f3-b9f6-151593e21980 not found
+2026-12-06T07:15:26.776360Z ERROR codex_core::session: failed to record rollout items: thread 01a249fa-7f5c-75f3-b9f6-151593e21980 not found
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T07:19:13.832447Z ERROR codex_core::session: failed to record rollout items: thread 01a249fa-7f5c-75f3-b9f6-151593e21980 not found
+2026-12-06T07:19:13.832507Z ERROR codex_core::session: failed to record rollout items: thread 01a249fa-7f5c-75f3-b9f6-151593e21980 not found
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T07:19:29.163932Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-06T07:19:29.521150Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-06T07:19:34.779059Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-06T07:19:40.788580Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-06T07:19:45.797734Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-06T07:19:51.056503Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-06T07:19:57.068460Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T07:28:21.808095Z ERROR codex_core::session: failed to record rollout items: thread 01a249fa-7f5c-75f3-b9f6-151593e21980 not found
+2026-12-06T07:28:21.808174Z ERROR codex_core::session: failed to record rollout items: thread 01a249fa-7f5c-75f3-b9f6-151593e21980 not found
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T07:29:35.241401Z ERROR codex_skills_extension::loader::host: failed to walk skills root file:///workspace/.codex/skills: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (485) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T07:31:07.389005Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-06T07:31:08.212506Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-06T07:31:12.648117Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-06T07:31:18.657082Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-06T07:31:23.649749Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-06T07:31:23.666376Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-06T07:31:28.881536Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-06T07:31:28.926241Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-06T07:31:34.317172Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-06T07:31:34.938088Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-06T07:31:40.205523Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-06T07:31:46.733757Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-06T07:31:55.194485Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T07:35:21.607042Z ERROR codex_core::session: Failed to create session: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (470) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Error: thread/resume: thread/resume failed: error resuming thread: failed to load AGENTS.md instructions for environment `local`: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (470) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace (code -32603)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T07:36:39.296201Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-06T07:36:39.675264Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-06T07:36:44.935413Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-06T07:36:50.944988Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-06T07:36:55.955926Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-06T07:37:01.218015Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-06T07:37:07.229271Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))

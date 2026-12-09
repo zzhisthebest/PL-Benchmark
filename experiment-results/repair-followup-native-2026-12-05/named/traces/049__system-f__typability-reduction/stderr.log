@@ -1,0 +1,67 @@
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-05T19:09:18.349264Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /workspace/Task.v:
+Theorem reduction : LU2SemiU ⪯ SysF_TYP.
+Theorem reduction : LU2SemiU ⪯ SysF_TYP.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-05T19:42:44.930447Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /workspace/Task.v:
+Theorem reduction : LU2SemiU ⪯ SysF_TYP.
+Theorem reduction : LU2SemiU ⪯ SysF_TYP.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-05T21:25:27.700282Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /workspace/Task.v:
+Theorem reduction : LU2SemiU ⪯ SysF_TYP.
+Theorem reduction : LU2SemiU ⪯ SysF_TYP.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-05T21:36:22.156475Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-05T21:36:41.780328Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /workspace/Task.v:
+Theorem reduction : LU2SemiU ⪯ SysF_TYP.
+Theorem reduction : LU2SemiU ⪯ SysF_TYP.
+2026-12-05T21:40:42.623533Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /workspace/Task.v:
+Theorem reduction : LU2SemiU ⪯ SysF_TYP.
+Theorem reduction : LU2SemiU ⪯ SysF_TYP.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-05T21:43:43.350707Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /workspace/Task.v:
+  destruct (external_instance_nonclosed_front _ _ _ _ Her HrOpen)
+2026-12-05T21:55:47.989948Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /workspace/Task.v:
+Theorem reduction : LU2SemiU ⪯ SysF_TYP.
+Theorem reduction : LU2SemiU ⪯ SysF_TYP.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.

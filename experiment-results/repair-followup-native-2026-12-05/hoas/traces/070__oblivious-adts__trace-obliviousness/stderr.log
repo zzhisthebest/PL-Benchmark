@@ -1,0 +1,83 @@
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+2026-12-05T16:29:16.740116Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-05T16:29:16.762359Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-05T16:29:21.968134Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-05T16:29:22.027253Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-05T16:29:27.286040Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-05T16:29:33.295016Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-05T16:29:38.303804Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-05T16:29:43.561932Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-05T16:29:49.568881Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-05T18:20:25.020675Z ERROR codex_core::session: failed to record rollout items: thread 01a24709-c2cf-7092-a85d-b0fc2f7d2afa not found
+2026-12-05T18:20:25.020749Z ERROR codex_core::session: failed to record rollout items: thread 01a24709-c2cf-7092-a85d-b0fc2f7d2afa not found
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-05T19:20:16.428427Z ERROR codex_core::session: failed to record rollout items: thread 01a24709-c2cf-7092-a85d-b0fc2f7d2afa not found
+2026-12-05T19:20:16.428481Z ERROR codex_core::session: failed to record rollout items: thread 01a24709-c2cf-7092-a85d-b0fc2f7d2afa not found
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-05T19:29:44.255348Z ERROR codex_core::session: failed to record rollout items: thread 01a24709-c2cf-7092-a85d-b0fc2f7d2afa not found
+2026-12-05T19:29:44.255409Z ERROR codex_core::session: failed to record rollout items: thread 01a24709-c2cf-7092-a85d-b0fc2f7d2afa not found
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-05T19:57:39.475394Z ERROR codex_core::session: failed to record rollout items: thread 01a24709-c2cf-7092-a85d-b0fc2f7d2afa not found
+2026-12-05T19:57:39.475466Z ERROR codex_core::session: failed to record rollout items: thread 01a24709-c2cf-7092-a85d-b0fc2f7d2afa not found
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.

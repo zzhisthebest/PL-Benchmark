@@ -1,0 +1,76 @@
+[START] isabelle/cases/022
+[START] isabelle/cases/024
+[START] isabelle/cases/051
+[START] isabelle/cases/052
+[START] isabelle/cases/067
+[START] isabelle/cases/068
+[START] isabelle/cases/070
+[START] isabelle/cases/080
+[START] isabelle/cases/081
+[START] isabelle/cases/082
+[OK] 022__omni-reference-calculus__coinductive-type-safety: sandbox preflight passed
+[START] isabelle/cases/084
+[OK] 084__higher-rank-unions-intersections__inference-correctness: sandbox preflight passed
+[START] isabelle/cases/088
+[OK] 067__rodot-pure-methods__type-safety: sandbox preflight passed
+[START] isabelle/cases/089
+[OK] 052__rodot-pure-methods__immutability-guarantee: sandbox preflight passed
+[OK] 068__rodot-pure-methods__side-effect-freedom: sandbox preflight passed
+[START] isabelle/cases/093
+[START] isabelle/cases/094
+[OK] 051__rodot-pure-methods__call-swapping-guarantee: sandbox preflight passed
+[START] binding-encodings/hoas/006
+[OK] 081__dependent-haskell__erasure-annotation-correspondence: sandbox preflight passed
+[OK] 024__multiparty-gv__deadlock-freedom: sandbox preflight passed
+[START] binding-encodings/hoas/009
+[START] binding-encodings/hoas/012
+[OK] 080__dependent-haskell__annotated-type-safety: sandbox preflight passed
+[START] binding-encodings/hoas/019
+[OK] 070__oblivious-adts__trace-obliviousness: sandbox preflight passed
+[START] binding-encodings/hoas/049
+[OK] 009__recursive-kernel-fsub__preservation: sandbox preflight passed
+[START] binding-encodings/hoas/053
+[OK] 012__compositional-calculus__type-safety: sandbox preflight passed
+[OK] 049__system-f__typability-reduction: sandbox preflight passed
+[OK] 006__quicksub__subtyping-correspondence: sandbox preflight passed
+[START] binding-encodings/hoas/060
+[START] binding-encodings/hoas/061
+[START] binding-encodings/hoas/070
+[OK] 053__fsub-immutability__type-safety: sandbox preflight passed
+[START] binding-encodings/hoas/071
+[OK] 060__unified-typing-subtyping__bidirectional-correspondence: sandbox preflight passed
+[START] binding-encodings/hoas/073
+[OK] 082__system-dr__role-indexed-type-safety: sandbox preflight passed
+[OK] 061__fsub-immutability__seal-simulation: sandbox preflight passed
+[START] binding-encodings/hoas/099
+[START] binding-encodings/nominal/060
+[OK] 019__dependent-dependency-calculus__type-safety: sandbox preflight passed
+[START] binding-encodings/nominal/070
+[OK] 060__unified-typing-subtyping__bidirectional-correspondence: sandbox preflight passed
+[START] binding-encodings/nominal/071
+[OK] 093__pico__concrete-state-preservation: sandbox preflight passed
+[START] binding-encodings/named/028
+[OK] 099__typed-tree-calculus__type-preservation: sandbox preflight passed
+[START] binding-encodings/named/049
+[OK] 073__dependent-indistinguishability__noninterference: sandbox preflight passed
+[START] binding-encodings/named/060
+[OK] 094__mctt__bidirectional-type-checking-correctness: sandbox preflight passed
+[OK] 049__system-f__typability-reduction: sandbox preflight passed
+[OK] 070__oblivious-adts__trace-obliviousness: sandbox preflight passed
+[START] binding-encodings/named/070
+[START] binding-encodings/named/071
+[START] binding-encodings/named/081
+[OK] 088__idot__type-and-initialization-safety: sandbox preflight passed
+[START] binding-encodings/named/084
+[OK] 060__unified-typing-subtyping__bidirectional-correspondence: sandbox preflight passed
+[START] binding-encodings/named/099
+[OK] 028__mctt__nbe-soundness: sandbox preflight passed
+[OK] 081__dependent-haskell__erasure-annotation-correspondence: sandbox preflight passed
+[OK] 071__oblivious-adts__type-safety: sandbox preflight passed
+[OK] 099__typed-tree-calculus__type-preservation: sandbox preflight passed
+[OK] 070__oblivious-adts__trace-obliviousness: sandbox preflight passed
+[OK] 071__oblivious-adts__type-safety: sandbox preflight passed
+[OK] 084__higher-rank-unions-intersections__inference-correctness: sandbox preflight passed
+[OK] 070__oblivious-adts__trace-obliviousness: sandbox preflight passed
+[OK] 071__oblivious-adts__type-safety: sandbox preflight passed
+[OK] 089__dependent-haskell__type-checking-decidability: sandbox preflight passed

@@ -1,0 +1,684 @@
+Case:    082__system-dr__role-indexed-type-safety
+Results: benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/082__system-dr__role-indexed-type-safety/proofs_gpt62sol_codex_high_18000s/
+Traces:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/082__system-dr__role-indexed-type-safety/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/082__system-dr__role-indexed-type-safety._lnrhu2i
+WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 2, 17994s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 3, 17989s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 4, 17985s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 5, 17980s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 6, 17976s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 7, 17969s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 8, 17963s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 9, 17959s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 10, 17956s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 11, 17952s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 12, 17948s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 13, 17945s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 14, 17940s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 15, 17937s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 16, 17933s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 17, 17930s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 18, 17927s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 19, 17923s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 20, 17919s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 21, 17915s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 22, 17911s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 23, 17907s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 24, 17903s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 25, 17899s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 26, 17891s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 27, 17887s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 28, 17883s remaining; preserving proof and session
+Case:    082__system-dr__role-indexed-type-safety
+Results: benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/082__system-dr__role-indexed-type-safety/proofs_gpt62sol_codex_high_18000s/
+Traces:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/082__system-dr__role-indexed-type-safety/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/082__system-dr__role-indexed-type-safety._9fycmqn
+WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 2, 17548s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 3, 17370s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 4, 17071s remaining; preserving proof and session
+
+[RUN] plbench-1796468814-isabelle-082
+Failed to start transient service unit: Invalid environment block.
+Case:    082__system-dr__role-indexed-type-safety
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/082__system-dr__role-indexed-type-safety/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/082__system-dr__role-indexed-type-safety/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/082__system-dr__role-indexed-type-safety._7ppvk5m
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 2, 17674s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 3, 17419s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 4, 17247s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 5, 16707s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 6, 16121s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 7, 15568s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 8, 14810s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 9, 14304s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 10, 13734s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 11, 13215s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 12, 10210s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 13, 7215s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 14, 7124s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 15, 7098s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 16, 7071s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 17, 7059s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 18, 7048s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 19, 7037s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 20, 7026s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 21, 7014s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 22, 6992s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 23, 6979s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 24, 6969s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 25, 6956s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 26, 6944s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 27, 6932s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 28, 6921s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 29, 6909s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 30, 6896s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 31, 6885s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 32, 6874s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 33, 6863s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 34, 6852s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 35, 6841s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 36, 6829s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 37, 6817s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 38, 6806s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 39, 6793s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 40, 6780s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 41, 6766s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 42, 6753s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 43, 6742s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 44, 6720s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 45, 6708s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 46, 6697s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 47, 6686s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 48, 6674s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 49, 6663s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 50, 6651s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 51, 6639s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 52, 6626s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 53, 6614s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 54, 6601s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 55, 6589s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 56, 6577s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 57, 6565s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 58, 6554s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 59, 6542s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 60, 6529s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 61, 6518s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 62, 6505s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 63, 6493s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 64, 6482s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 65, 6470s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 66, 6456s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 67, 6444s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 68, 6431s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 69, 6420s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 70, 6407s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 71, 6396s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 72, 6385s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 73, 6374s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 74, 6362s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 75, 6350s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 76, 6338s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 77, 6326s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 78, 6314s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 79, 6303s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 80, 6228s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 81, 6217s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 82, 6203s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 83, 6183s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 84, 6171s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 85, 6158s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 86, 6147s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 87, 6136s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 88, 6124s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 89, 6112s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 90, 6101s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 91, 6089s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 92, 6077s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 93, 6064s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 94, 6053s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 95, 6042s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 96, 6030s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 97, 6016s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 98, 6004s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 99, 5992s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 100, 5978s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 101, 5966s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 102, 5953s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 103, 5941s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 104, 5929s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 105, 5917s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 106, 5905s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 107, 5894s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 108, 5882s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 109, 5863s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 110, 5852s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 111, 5838s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 112, 5826s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 113, 5813s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 114, 5801s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 115, 5790s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 116, 5777s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 117, 5765s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 118, 5754s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 119, 5741s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 120, 5730s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 121, 5718s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 122, 5705s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 123, 5694s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 124, 5682s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 125, 5669s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 126, 5657s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 127, 5644s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 128, 5632s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 129, 5620s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 130, 5608s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 131, 5596s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 132, 5584s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 133, 5567s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 134, 5554s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 135, 5543s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 136, 5529s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 137, 5517s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 138, 5500s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 139, 5488s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 140, 5477s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 141, 5465s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 142, 5454s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 143, 5440s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 144, 5428s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 145, 5416s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 146, 5405s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 147, 5392s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 148, 5380s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 149, 5367s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 150, 5347s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 151, 5336s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 152, 5324s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 153, 5312s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 154, 5298s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 155, 5284s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 156, 5272s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 157, 5260s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 158, 5245s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 159, 5225s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 160, 5210s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 161, 5198s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 162, 5187s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 163, 5173s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 164, 5162s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 165, 5149s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 166, 5137s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 167, 5126s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 168, 5114s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 169, 5102s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 170, 5089s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 171, 5077s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 172, 5065s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 173, 5053s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 174, 5040s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 175, 5022s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 176, 5009s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 177, 4998s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 178, 4984s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 179, 4973s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 180, 4960s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 181, 4945s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 182, 4934s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 183, 4923s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 184, 4910s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 185, 4896s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 186, 4885s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 187, 4872s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 188, 4860s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 189, 4848s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 190, 4834s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 191, 4822s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 192, 4742s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 193, 4728s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 194, 4715s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 195, 4703s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 196, 4691s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 197, 4679s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 198, 4666s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 199, 4653s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 200, 4636s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 201, 4623s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 202, 4609s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 203, 4597s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 204, 4584s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 205, 4572s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 206, 4559s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 207, 4546s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 208, 4533s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 209, 4522s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 210, 4511s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 211, 4499s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 212, 4486s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 213, 4472s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 214, 4458s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 215, 4446s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 216, 4434s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 217, 4421s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 218, 4410s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 219, 4398s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 220, 4384s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 221, 4372s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 222, 4361s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 223, 4349s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 224, 4337s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 225, 4325s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 226, 4314s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 227, 4300s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 228, 4287s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 229, 4273s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 230, 4260s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 231, 4247s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 232, 4231s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 233, 4219s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 234, 4207s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 235, 4194s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 236, 4181s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 237, 4168s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 238, 4154s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 239, 4141s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 240, 4127s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 241, 4114s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 242, 4101s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 243, 4089s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 244, 4077s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 245, 4065s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 246, 4051s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 247, 4037s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 248, 4024s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 249, 4010s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 250, 3998s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 251, 3983s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 252, 3971s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 253, 3960s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 254, 3946s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 255, 3933s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 256, 3919s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 257, 3904s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 258, 3891s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 259, 3878s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 260, 3866s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 261, 3851s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 262, 3838s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 263, 3825s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 264, 3813s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 265, 3799s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 266, 3788s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 267, 3774s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 268, 3761s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 269, 3747s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 270, 3732s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 271, 3719s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 272, 3706s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 273, 3694s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 274, 3662s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 275, 3651s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 276, 3640s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 277, 3630s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 278, 3619s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 279, 3608s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 280, 3597s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 281, 3587s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 282, 3576s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 283, 3566s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 284, 3555s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 285, 3545s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 286, 3534s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 287, 3523s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 288, 3512s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 289, 3502s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 290, 3491s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 291, 3480s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 292, 3470s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 293, 3458s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 294, 3448s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 295, 3437s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 296, 3427s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 082__system-dr__role-indexed-type-safety: turn 297, 3412s remaining; preserving proof and session
+Traceback (most recent call last):
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test_isabelle_codex.py", line 90, in <module>
+    session_id = event["thread_id"]
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 502, in main
+    raw = run_until_done(
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 298, in run_until_done
+    raw = run_agent(
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 272, in run_agent
+    metrics, next_session = harness.read_result(stdout)
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test_isabelle_codex.py", line 72, in read_result
+    'allow_upstream_proxy=false,enable_socks5=false,domains={},'
+test.AgentConnectionError: Codex could not reach ChatGPT. Check HTTPS_PROXY, then rerun.

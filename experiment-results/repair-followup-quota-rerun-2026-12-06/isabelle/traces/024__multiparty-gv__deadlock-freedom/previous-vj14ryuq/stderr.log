@@ -1,0 +1,12 @@
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+2026-12-06T06:21:07.253573Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to read file to update /workspace/Task.thy: fs sandbox helper failed with status exit status: 101: bwrap: Can't mkdir parents for /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory
+
+thread 'main' (6445) panicked at linux-sandbox/src/linux_run_main.rs:1041:21:
+failed to inspect synthetic bubblewrap mount target /tmp/pl-benchmark-followup.lmoIL5qm/opam/pl-benchmark-rocq91: Not a directory (os error 20)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+2026-12-06T06:25:41.750097Z ERROR codex_core::session: failed to record rollout items: thread 01a249fa-7f5c-75f3-b9f6-151593e21980 not found
+2026-12-06T06:25:41.750163Z ERROR codex_core::session: failed to record rollout items: thread 01a249fa-7f5c-75f3-b9f6-151593e21980 not found
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-06T06:30:06.993521Z ERROR codex_core::session: failed to record rollout items: thread 01a249fa-7f5c-75f3-b9f6-151593e21980 not found
+2026-12-06T06:30:06.993595Z ERROR codex_core::session: failed to record rollout items: thread 01a249fa-7f5c-75f3-b9f6-151593e21980 not found

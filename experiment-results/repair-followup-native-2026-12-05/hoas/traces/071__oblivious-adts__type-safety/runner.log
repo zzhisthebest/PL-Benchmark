@@ -1,0 +1,116 @@
+
+[RUN] plbench-1796468814-hoas-071
+Failed to start transient service unit: Invalid environment block.
+[SANDBOX PROFILE] binding-encodings/hoas/071 isolated-network-loopback
+Case:    071__oblivious-adts__type-safety
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/071__oblivious-adts__type-safety/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/071__oblivious-adts__type-safety/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/071__oblivious-adts__type-safety.o048ky9q
+[CONTINUE] 071__oblivious-adts__type-safety: turn 2, 16440s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 3, 14951s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 4, 13151s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 5, 12524s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 6, 12288s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 7, 12089s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 8, 11938s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 9, 11782s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 10, 11627s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 11, 11489s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 12, 11352s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 13, 11135s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 14, 10899s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 15, 10756s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 16, 10608s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 17, 10388s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 18, 10251s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 19, 10117s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 20, 9979s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 21, 9824s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 22, 9688s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 23, 9554s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 24, 9416s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 25, 9277s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 26, 9147s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 27, 9015s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 28, 8869s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 29, 8738s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 30, 8609s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 31, 8478s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 32, 8345s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 33, 8208s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 34, 8076s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 35, 7950s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 36, 7821s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 37, 7688s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 38, 7556s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 39, 7427s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 40, 7297s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 41, 7167s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 42, 7039s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 43, 6904s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 44, 6776s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 45, 6647s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 46, 6512s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 47, 6380s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 48, 6248s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 49, 6125s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 50, 5997s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 51, 5866s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 52, 5741s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 53, 5607s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 54, 5479s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 55, 5340s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 56, 5207s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 57, 5078s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 58, 4952s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 59, 4823s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 60, 4685s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 61, 4553s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 62, 4422s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 63, 4291s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 64, 4163s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 65, 4034s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 66, 3910s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 67, 3782s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 68, 3651s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 69, 3526s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 70, 3401s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 71, 3273s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 72, 3143s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 73, 3020s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 74, 2894s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 75, 2771s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 76, 2646s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 77, 2512s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 78, 2380s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 79, 2245s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 80, 2118s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 81, 1994s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 82, 1866s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 83, 1735s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 84, 1660s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 85, 1582s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 86, 1506s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 87, 1435s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 88, 1362s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 89, 1287s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 90, 1216s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 91, 1146s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 92, 1076s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 93, 1001s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 94, 927s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 95, 857s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 96, 783s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 97, 708s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 98, 637s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 99, 560s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 100, 486s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 101, 414s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 102, 343s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 103, 273s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 104, 202s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 105, 130s remaining; preserving proof and session
+[CONTINUE] 071__oblivious-adts__type-safety: turn 106, 61s remaining; preserving proof and session
+[VERIFY] 071__oblivious-adts__type-safety: checking the saved proof after timeout
+[DONE] 071__oblivious-adts__type-safety: timeout (18000s)

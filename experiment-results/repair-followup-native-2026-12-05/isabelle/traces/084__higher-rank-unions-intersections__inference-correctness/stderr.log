@@ -1,0 +1,20 @@
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+2026-12-05T13:47:07.886699Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-05T13:47:07.911717Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-05T13:47:13.175128Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-05T13:47:13.265624Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-05T13:47:18.526847Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-05T14:46:51.091987Z ERROR codex_core::session: failed to record rollout items: thread 01a24675-4f7c-7753-a0ee-01ecc2edcc84 not found
+2026-12-05T14:46:51.092080Z ERROR codex_core::session: failed to record rollout items: thread 01a24675-4f7c-7753-a0ee-01ecc2edcc84 not found
+2026-12-05T14:46:51.092097Z ERROR codex_core::session: failed to record rollout items: thread 01a24675-4f7c-7753-a0ee-01ecc2edcc84 not found
+2026-12-05T14:46:51.092114Z ERROR codex_core::session: failed to record rollout items: thread 01a24675-4f7c-7753-a0ee-01ecc2edcc84 not found
+2026-12-05T14:46:51.092136Z ERROR codex_core::session: failed to record rollout items: thread 01a24675-4f7c-7753-a0ee-01ecc2edcc84 not found
+2026-12-05T14:46:51.092186Z ERROR codex_core::session: failed to record rollout items: thread 01a24675-4f7c-7753-a0ee-01ecc2edcc84 not found
+2026-12-05T14:46:51.092204Z ERROR codex_core::session: failed to record rollout items: thread 01a24675-4f7c-7753-a0ee-01ecc2edcc84 not found
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.
+2026-12-05T15:16:08.425801Z ERROR codex_core::session: failed to record rollout items: thread 01a24675-4f7c-7753-a0ee-01ecc2edcc84 not found
+2026-12-05T15:16:08.425875Z ERROR codex_core::session: failed to record rollout items: thread 01a24675-4f7c-7753-a0ee-01ecc2edcc84 not found
+2026-12-05T15:16:08.425889Z ERROR codex_core::session: failed to record rollout items: thread 01a24675-4f7c-7753-a0ee-01ecc2edcc84 not found
+2026-12-05T15:16:08.425903Z ERROR codex_core::session: failed to record rollout items: thread 01a24675-4f7c-7753-a0ee-01ecc2edcc84 not found
+2026-12-05T15:16:08.425915Z ERROR codex_core::session: failed to record rollout items: thread 01a24675-4f7c-7753-a0ee-01ecc2edcc84 not found

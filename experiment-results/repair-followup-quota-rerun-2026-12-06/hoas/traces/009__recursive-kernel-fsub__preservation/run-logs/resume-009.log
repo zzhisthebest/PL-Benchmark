@@ -1,0 +1,48 @@
+Case:    009__recursive-kernel-fsub__preservation
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/binding-encodings/hoas/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/binding-encodings/hoas/009__recursive-kernel-fsub__preservation/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/binding-encodings/hoas/009__recursive-kernel-fsub__preservation/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/009__recursive-kernel-fsub__preservation.jtnxurcr
+[RESUME CHECKPOINT] 01a249fa-1e90-7741-83b8-7774f6ddbc3d
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 2, 16693s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 3, 16673s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 4, 16653s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 5, 16633s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 6, 16614s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 7, 16594s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 8, 16574s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 9, 16554s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 10, 16533s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 11, 16514s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 12, 16494s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 13, 16472s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 14, 16452s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 15, 16431s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 16, 16409s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 17, 16389s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 18, 16369s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 19, 16350s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 20, 16329s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 21, 16308s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 22, 16287s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 23, 16267s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 24, 16247s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 25, 16226s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 26, 16205s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 27, 16180s remaining; preserving proof and session
+[CONTINUE] 009__recursive-kernel-fsub__preservation: turn 28, 16160s remaining; preserving proof and session
+[SESSION CHECKPOINT] /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/binding-encodings/hoas/.session-checkpoints/009__recursive-kernel-fsub__preservation.jtnxurcr._dhy8uht
+Traceback (most recent call last):
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/namespace.OI5HAk6h/resume-checkpoint.py", line 47, in <module>
+    runner.main(parser, args, CheckpointHarness(args.checkpoint, args.old_workspace))
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 518, in main
+    raw = run_until_done(
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 314, in run_until_done
+    raw = run_agent(
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 282, in run_agent
+    metrics, next_session = harness.read_result(stdout)
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/namespace.OI5HAk6h/resume-checkpoint.py", line 40, in read_result
+    return CodexHarness.read_result(stdout)
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test_isabelle_codex.py", line 87, in read_result
+    raise runner.AgentConnectionError(
+test.AgentConnectionError: Codex could not reach ChatGPT. Check HTTPS_PROXY, then rerun.

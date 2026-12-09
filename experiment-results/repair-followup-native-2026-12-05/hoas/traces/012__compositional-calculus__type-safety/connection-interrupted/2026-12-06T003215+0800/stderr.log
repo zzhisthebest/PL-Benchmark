@@ -1,0 +1,10 @@
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+2026-12-05T16:26:22.078048Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-05T16:26:22.105687Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-05T16:26:27.310788Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-05T16:26:27.368426Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-05T16:26:32.628297Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-05T16:26:38.638745Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-05T16:26:43.647705Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-05T16:26:48.907974Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-05T16:26:54.919033Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))

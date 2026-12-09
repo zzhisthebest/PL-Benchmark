@@ -1,0 +1,6 @@
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+2026-12-05T21:37:04.022746Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-05T21:47:31.121277Z ERROR codex_core::tools::router: error=write_stdin failed: Unknown process id 7888
+2026-12-05T21:51:02.981941Z ERROR codex_core::tools::router: error=write_stdin failed: Unknown process id 67851
+2026-12-05T21:51:57.177039Z ERROR codex_core::tools::router: error=write_stdin failed: Unknown process id 30328

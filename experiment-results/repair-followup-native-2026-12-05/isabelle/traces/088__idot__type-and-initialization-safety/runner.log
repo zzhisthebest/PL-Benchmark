@@ -1,0 +1,11 @@
+
+[RUN] plbench-1796468814-isabelle-088
+Failed to start transient service unit: Invalid environment block.
+Case:    088__idot__type-and-initialization-safety
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/088__idot__type-and-initialization-safety/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/088__idot__type-and-initialization-safety/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/088__idot__type-and-initialization-safety.669_i_e9
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 088__idot__type-and-initialization-safety: turn 2, 15293s remaining; preserving proof and session
+[DONE] 088__idot__type-and-initialization-safety: proved (5332s)

@@ -1,0 +1,15 @@
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+2026-12-05T16:29:30.575785Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-05T16:29:30.600646Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-05T16:29:35.826554Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-05T16:29:35.868552Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-05T16:29:41.127647Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-05T16:29:47.136534Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-05T16:29:52.144924Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-05T16:29:57.405027Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-05T16:30:03.415329Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+2026-12-05T17:32:20.594146Z ERROR codex_core::session: failed to record rollout items: thread 01a24709-f8dd-73f1-9a82-6b44043592c0 not found
+2026-12-05T17:32:20.594229Z ERROR codex_core::session: failed to record rollout items: thread 01a24709-f8dd-73f1-9a82-6b44043592c0 not found
+2026-12-05T17:32:20.594637Z ERROR codex_core::session: failed to record rollout items: thread 01a24709-f8dd-73f1-9a82-6b44043592c0 not found
+2026-12-05T17:32:20.594648Z ERROR codex_core::session: failed to record rollout items: thread 01a24709-f8dd-73f1-9a82-6b44043592c0 not found

@@ -1,0 +1,11 @@
+[SANDBOX PROFILE] binding-encodings/hoas/006 isolated-network-loopback recovery
+Case:    006__quicksub__subtyping-correspondence
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/binding-encodings/hoas/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/binding-encodings/hoas/006__quicksub__subtyping-correspondence/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/binding-encodings/hoas/006__quicksub__subtyping-correspondence/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/006__quicksub__subtyping-correspondence.2y5u2td_
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 2, 17318s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 3, 17242s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 4, 17106s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 5, 16962s remaining; preserving proof and session
+[CONTINUE] 006__quicksub__subtyping-correspondence: turn 6, 16920s remaining; preserving proof and session

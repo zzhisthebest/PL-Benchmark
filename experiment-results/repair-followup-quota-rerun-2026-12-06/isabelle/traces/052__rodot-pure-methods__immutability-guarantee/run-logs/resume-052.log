@@ -1,0 +1,114 @@
+Case:    052__rodot-pure-methods__immutability-guarantee
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/isabelle/cases/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/isabelle/cases/052__rodot-pure-methods__immutability-guarantee/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/isabelle/cases/052__rodot-pure-methods__immutability-guarantee/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/052__rodot-pure-methods__immutability-guarantee.oteo62qv
+[RESUME CHECKPOINT] 01a249fa-7913-7362-b54f-5d323f9b95bf
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 2, 16129s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 3, 16128s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 4, 14756s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 5, 14755s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 6, 14206s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 7, 14205s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 8, 13433s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 9, 13432s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 10, 12307s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 11, 10347s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 12, 10346s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 13, 8763s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 14, 6114s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 15, 3589s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 16, 901s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 17, 815s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 18, 722s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 19, 631s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 20, 630s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 21, 531s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 22, 431s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 23, 430s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 24, 342s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 25, 320s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 26, 297s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 27, 277s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 28, 257s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 29, 242s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 30, 227s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 31, 225s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 32, 204s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 33, 182s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 34, 180s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 35, 164s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 36, 162s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 37, 147s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 38, 133s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 39, 132s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 40, 130s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 41, 127s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 42, 125s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 43, 123s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 44, 109s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 45, 97s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 46, 96s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 47, 77s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 48, 62s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 49, 61s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 50, 44s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 51, 32s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 52, 31s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 052__rodot-pure-methods__immutability-guarantee: turn 53, 14s remaining; preserving proof and session
+[VERIFY] 052__rodot-pure-methods__immutability-guarantee: checking the saved proof after timeout
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[DONE] 052__rodot-pure-methods__immutability-guarantee: timeout (16725s)
+[SESSION CHECKPOINT] /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/isabelle/cases/.session-checkpoints/052__rodot-pure-methods__immutability-guarantee.oteo62qv.ebwd85tj

@@ -1,0 +1,155 @@
+Case:    051__rodot-pure-methods__call-swapping-guarantee
+Results: benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/051__rodot-pure-methods__call-swapping-guarantee/proofs_gpt62sol_codex_high_18000s/
+Traces:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/051__rodot-pure-methods__call-swapping-guarantee/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/051__rodot-pure-methods__call-swapping-guarantee.6tlfei8w
+WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 2, 17994s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 3, 17989s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 4, 17986s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 5, 17982s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 6, 17979s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 7, 17972s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 8, 17964s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 9, 17960s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 10, 17953s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 11, 17948s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 12, 17944s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 13, 17941s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 14, 17937s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 15, 17934s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 16, 17930s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 17, 17926s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 18, 17922s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 19, 17919s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 20, 17915s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 21, 17911s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 22, 17907s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 23, 17903s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 24, 17899s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 25, 17895s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 26, 17891s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 27, 17887s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 28, 17883s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 29, 17879s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 30, 17874s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 31, 17870s remaining; preserving proof and session
+Case:    051__rodot-pure-methods__call-swapping-guarantee
+Results: benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/051__rodot-pure-methods__call-swapping-guarantee/proofs_gpt62sol_codex_high_18000s/
+Traces:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/051__rodot-pure-methods__call-swapping-guarantee/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/051__rodot-pure-methods__call-swapping-guarantee.yin2rouv
+WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 2, 17016s remaining; preserving proof and session
+
+[RUN] plbench-1796468814-isabelle-051
+Failed to start transient service unit: Invalid environment block.
+
+[RUN] plbench-1796468840-isabelle-051
+Running as unit: plbench-1796468840-isabelle-051.service
+Case:    051__rodot-pure-methods__call-swapping-guarantee
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/051__rodot-pure-methods__call-swapping-guarantee/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/051__rodot-pure-methods__call-swapping-guarantee/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/051__rodot-pure-methods__call-swapping-guarantee.jqsbonsr
+WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 2, 16642s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 3, 15849s remaining; preserving proof and session
+Finished with result: signal
+Main processes terminated with: code=killed/status=KILL
+Service runtime: 1h 5min 59.140s
+CPU time consumed: 4h 18min 523ms
+
+[RUN] plbench-retry-1796472843-isabelle-051
+Running as unit: plbench-retry-1796472843-isabelle-051.service
+Case:    051__rodot-pure-methods__call-swapping-guarantee
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/051__rodot-pure-methods__call-swapping-guarantee/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/051__rodot-pure-methods__call-swapping-guarantee/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/051__rodot-pure-methods__call-swapping-guarantee.dodq7w96
+WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)
+Finished with result: success
+Main processes terminated with: code=killed/status=TERM
+Service runtime: 2min 45.808s
+CPU time consumed: 1min 30.833s
+Case:    051__rodot-pure-methods__call-swapping-guarantee
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/051__rodot-pure-methods__call-swapping-guarantee/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/051__rodot-pure-methods__call-swapping-guarantee/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/051__rodot-pure-methods__call-swapping-guarantee.x5ke9wj3
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 2, 17123s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 3, 16456s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 4, 15807s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 5, 14936s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 6, 14187s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 7, 13353s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 8, 12309s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 9, 11489s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 10, 10579s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 11, 9585s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 12, 8618s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 13, 7580s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 14, 6400s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 15, 5296s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 16, 4958s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 17, 4418s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 18, 3494s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 19, 2572s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 20, 1954s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 051__rodot-pure-methods__call-swapping-guarantee: turn 21, 878s remaining; preserving proof and session
+[VERIFY] 051__rodot-pure-methods__call-swapping-guarantee: checking the saved proof after timeout
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[DONE] 051__rodot-pure-methods__call-swapping-guarantee: timeout (18000s)

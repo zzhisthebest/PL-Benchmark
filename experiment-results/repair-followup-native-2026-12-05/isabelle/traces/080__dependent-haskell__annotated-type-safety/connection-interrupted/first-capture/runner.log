@@ -1,0 +1,543 @@
+Case:    080__dependent-haskell__annotated-type-safety
+Results: benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/080__dependent-haskell__annotated-type-safety/proofs_gpt62sol_codex_high_18000s/
+Traces:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/080__dependent-haskell__annotated-type-safety/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/080__dependent-haskell__annotated-type-safety.2w90qrhi
+WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 2, 17995s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 3, 17990s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 4, 17986s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 5, 17982s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 6, 17975s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 7, 17971s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 8, 17967s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 9, 17963s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 10, 17957s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 11, 17951s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 12, 17947s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 13, 17944s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 14, 17940s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 15, 17936s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 16, 17933s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 17, 17928s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 18, 17924s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 19, 17921s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 20, 17917s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 21, 17913s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 22, 17909s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 23, 17905s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 24, 17902s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 25, 17898s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 26, 17893s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 27, 17890s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 28, 17886s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 29, 17881s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 30, 17877s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 31, 17873s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 32, 17870s remaining; preserving proof and session
+Case:    080__dependent-haskell__annotated-type-safety
+Results: benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/080__dependent-haskell__annotated-type-safety/proofs_gpt62sol_codex_high_18000s/
+Traces:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/080__dependent-haskell__annotated-type-safety/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/080__dependent-haskell__annotated-type-safety.ybfn16db
+WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)
+
+[RUN] plbench-1796468814-isabelle-080
+Failed to start transient service unit: Invalid environment block.
+
+[RUN] plbench-1796468840-isabelle-080
+Running as unit: plbench-1796468840-isabelle-080.service
+Case:    080__dependent-haskell__annotated-type-safety
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/080__dependent-haskell__annotated-type-safety/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/080__dependent-haskell__annotated-type-safety/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/080__dependent-haskell__annotated-type-safety.3nvipy42
+WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)
+Finished with result: success
+Main processes terminated with: code=killed/status=TERM
+Service runtime: 3min 30.755s
+CPU time consumed: 3min 52.995s
+Case:    080__dependent-haskell__annotated-type-safety
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/080__dependent-haskell__annotated-type-safety/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/080__dependent-haskell__annotated-type-safety/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/080__dependent-haskell__annotated-type-safety.luhgq2ec
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 2, 17644s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 3, 17358s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 4, 17270s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 5, 17034s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 6, 16718s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 7, 16688s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 8, 16641s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 9, 15969s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 10, 15935s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 11, 15888s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 12, 15856s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 13, 15838s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 14, 15823s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 15, 15805s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 16, 15790s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 17, 15773s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 18, 15761s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 19, 15747s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 20, 15728s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 21, 15712s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 22, 15697s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 23, 15684s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 24, 15657s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 25, 15643s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 26, 15631s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 27, 15615s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 28, 15599s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 29, 15585s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 30, 15572s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 31, 15557s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 32, 15542s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 33, 15526s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 34, 15514s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 35, 15502s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 36, 15487s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 37, 15474s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 38, 15462s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 39, 15450s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 40, 15438s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 41, 15420s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 42, 15409s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 43, 15394s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 44, 15383s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 45, 15370s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 46, 15357s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 47, 15334s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 48, 15303s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 49, 15276s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 50, 15255s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 51, 15237s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 52, 15219s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 53, 15202s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 54, 15186s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 55, 15173s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 56, 15162s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 57, 15151s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 58, 15138s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 59, 15125s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 60, 15111s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 61, 15100s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 62, 15089s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 63, 15076s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 64, 15058s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 65, 15046s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 66, 15034s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 67, 15022s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 68, 15010s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 69, 14998s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 70, 14986s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 71, 14972s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 72, 14959s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 73, 14947s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 74, 14935s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 75, 14925s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 76, 14914s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 77, 14901s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 78, 14889s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 79, 14872s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 80, 14859s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 81, 14846s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 82, 14828s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 83, 14818s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 84, 14807s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 85, 14796s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 86, 14779s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 87, 14766s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 88, 14752s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 89, 14739s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 90, 14726s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 91, 14704s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 92, 14690s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 93, 14677s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 94, 14665s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 95, 14653s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 96, 14640s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 97, 14626s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 98, 14612s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 99, 14599s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 100, 14586s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 101, 14573s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 102, 14560s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 103, 14546s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 104, 14534s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 105, 14523s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 106, 14510s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 107, 14498s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 108, 14487s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 109, 14475s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 110, 14462s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 111, 14449s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 112, 14436s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 113, 14425s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 114, 14411s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 115, 14396s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 116, 14380s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 117, 14368s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 118, 14355s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 119, 14340s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 120, 14328s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 121, 14314s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 122, 14304s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 123, 14289s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 124, 14275s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 125, 14261s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 126, 14248s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 127, 14234s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 128, 14221s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 129, 14209s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 130, 14189s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 131, 14174s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 132, 14159s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 133, 14146s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 134, 14132s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 135, 14119s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 136, 14104s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 137, 14091s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 138, 14077s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 139, 14064s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 140, 14048s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 141, 14032s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 142, 14019s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 143, 14007s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 144, 13993s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 145, 13980s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 146, 13966s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 147, 13954s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 148, 13942s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 149, 13927s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 150, 13916s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 151, 13902s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 152, 13889s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 153, 13871s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 154, 13855s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 155, 13842s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 156, 13829s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 157, 13816s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 158, 13802s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 159, 13789s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 160, 13775s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 161, 13762s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 162, 13747s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 163, 13734s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 164, 13719s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 165, 13708s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 166, 13683s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 167, 13670s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 168, 13656s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 169, 13642s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 170, 13622s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 171, 13607s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 172, 13594s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 173, 13579s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 174, 13565s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 175, 13552s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 176, 13541s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 177, 13527s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 178, 13514s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 179, 13493s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 180, 13478s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 181, 13465s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 182, 13442s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 183, 13427s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 184, 13416s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 185, 13406s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 186, 13395s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 187, 13382s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 188, 13368s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 189, 13357s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 190, 13345s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 191, 13329s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 192, 13317s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 193, 13305s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 194, 13290s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 195, 13279s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 196, 13266s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 197, 13253s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 198, 13240s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 199, 13227s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 200, 13214s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 201, 13200s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 202, 13186s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 203, 13172s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 204, 13158s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 205, 13139s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 206, 13125s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 207, 13114s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 208, 13104s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 209, 13091s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 210, 13077s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 211, 13064s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 212, 13054s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 213, 13040s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 214, 13027s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 215, 13013s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 216, 13000s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 217, 12986s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 218, 12975s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 080__dependent-haskell__annotated-type-safety: turn 219, 12955s remaining; preserving proof and session
+Traceback (most recent call last):
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test_isabelle_codex.py", line 90, in <module>
+    runner.main(parser, args, CodexHarness(args.model, args.reasoning_effort))
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 502, in main
+    raw = run_until_done(
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 298, in run_until_done
+    raw = run_agent(
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 272, in run_agent
+    metrics, next_session = harness.read_result(stdout)
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test_isabelle_codex.py", line 72, in read_result
+    raise runner.AgentConnectionError(
+test.AgentConnectionError: Codex could not reach ChatGPT. Check HTTPS_PROXY, then rerun.

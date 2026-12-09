@@ -1,0 +1,16 @@
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+2026-12-05T19:43:23.626716Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /workspace/Task.v:
+Lemma scope_close Γ a T t :
+  a ∉ dom Γ ->
+  scoped (in_context (<[a:=T]> Γ)) (open_syntax (Var (named a)) t) ->
+  scoped (under_scope (in_context Γ)) t.
+Proof.
+  intros Ha H.
+  eapply scoped_inst_inv; [|exact H].
+  intros [n|z]; [destruct n|]; simpl; try tauto.
+  destruct (decide (z = a)) as [->|Hz].
+  - intros _. apply not_elem_of_dom in Ha. rewrite Ha in *.
+    (* The body is opened with a name absent from its free variables.
+       This case is eliminated by the separate freshness condition. *)
+Abort.
+Theorem soundness e Σ τ e' :

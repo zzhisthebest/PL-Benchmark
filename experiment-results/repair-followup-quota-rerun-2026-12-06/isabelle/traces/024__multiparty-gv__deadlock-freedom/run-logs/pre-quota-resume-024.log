@@ -1,0 +1,58 @@
+Case:    024__multiparty-gv__deadlock-freedom
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/isabelle/cases/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/isabelle/cases/024__multiparty-gv__deadlock-freedom/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/isabelle/cases/024__multiparty-gv__deadlock-freedom/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/024__multiparty-gv__deadlock-freedom.wyn0xz7a
+[RESUME CHECKPOINT] 01a249fa-7f5c-75f3-b9f6-151593e21980
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 2, 380s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 3, 270s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 4, 256s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 5, 255s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 6, 253s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 7, 234s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 8, 219s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 9, 218s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 10, 216s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 11, 189s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 12, 188s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 13, 173s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 14, 172s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 15, 152s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 16, 138s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 17, 104s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 18, 84s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 19, 82s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 20, 80s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 21, 65s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 22, 64s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 23, 62s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 24, 60s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 024__multiparty-gv__deadlock-freedom: turn 25, 39s remaining; preserving proof and session
+[VERIFY] 024__multiparty-gv__deadlock-freedom: checking the saved proof after timeout
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[DONE] 024__multiparty-gv__deadlock-freedom: timeout (439s)
+[SESSION CHECKPOINT] /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/isabelle/cases/.session-checkpoints/024__multiparty-gv__deadlock-freedom.wyn0xz7a.chysozty

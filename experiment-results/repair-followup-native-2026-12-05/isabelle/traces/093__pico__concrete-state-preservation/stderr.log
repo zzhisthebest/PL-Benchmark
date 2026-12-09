@@ -1,0 +1,7 @@
+WARNING: proceeding, even though we could not create PATH aliases: File exists (os error 17)
+2026-12-05T15:36:52.193542Z ERROR codex_core::session: failed to record rollout items: thread 01a246c7-144c-77e1-8302-232b4610a444 not found
+2026-12-05T15:36:52.193601Z ERROR codex_core::session: failed to record rollout items: thread 01a246c7-144c-77e1-8302-232b4610a444 not found
+2026-12-05T15:36:52.193621Z ERROR codex_core::session: failed to record rollout items: thread 01a246c7-144c-77e1-8302-232b4610a444 not found
+2026-12-05T15:36:52.193641Z ERROR codex_core::session: failed to record rollout items: thread 01a246c7-144c-77e1-8302-232b4610a444 not found
+2026-12-05T15:36:52.193671Z ERROR codex_core::session: failed to record rollout items: thread 01a246c7-144c-77e1-8302-232b4610a444 not found
+2026-12-05T15:36:52.193777Z ERROR codex_core::session: failed to record rollout items: thread 01a246c7-144c-77e1-8302-232b4610a444 not found

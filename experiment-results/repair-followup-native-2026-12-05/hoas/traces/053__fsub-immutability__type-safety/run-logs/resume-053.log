@@ -1,0 +1,33 @@
+Case:    053__fsub-immutability__type-safety
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/053__fsub-immutability__type-safety/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/053__fsub-immutability__type-safety/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/053__fsub-immutability__type-safety.3fpg9vvs
+[RESUME CHECKPOINT] 01a249e2-9326-7b20-a1dc-11c149a11c27
+[CONTINUE] 053__fsub-immutability__type-safety: turn 2, 14961s remaining; preserving proof and session
+[CONTINUE] 053__fsub-immutability__type-safety: turn 3, 14911s remaining; preserving proof and session
+[CONTINUE] 053__fsub-immutability__type-safety: turn 4, 14885s remaining; preserving proof and session
+[CONTINUE] 053__fsub-immutability__type-safety: turn 5, 14803s remaining; preserving proof and session
+[CONTINUE] 053__fsub-immutability__type-safety: turn 6, 14775s remaining; preserving proof and session
+[CONTINUE] 053__fsub-immutability__type-safety: turn 7, 14749s remaining; preserving proof and session
+[CONTINUE] 053__fsub-immutability__type-safety: turn 8, 14721s remaining; preserving proof and session
+[CONTINUE] 053__fsub-immutability__type-safety: turn 9, 14701s remaining; preserving proof and session
+[CONTINUE] 053__fsub-immutability__type-safety: turn 10, 14681s remaining; preserving proof and session
+[CONTINUE] 053__fsub-immutability__type-safety: turn 11, 14662s remaining; preserving proof and session
+[CONTINUE] 053__fsub-immutability__type-safety: turn 12, 14634s remaining; preserving proof and session
+[CONTINUE] 053__fsub-immutability__type-safety: turn 13, 14604s remaining; preserving proof and session
+[SESSION CHECKPOINT] /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_binding_encodings/gpt62sol_codex_high_18000s/hoas/.session-checkpoints/053__fsub-immutability__type-safety.3fpg9vvs.dmshwegc
+Traceback (most recent call last):
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/namespace.OI5HAk6h/resume-checkpoint.py", line 47, in <module>
+    runner.main(parser, args, CheckpointHarness(args.checkpoint, args.old_workspace))
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 518, in main
+    raw = run_until_done(
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 314, in run_until_done
+    raw = run_agent(
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 282, in run_agent
+    metrics, next_session = harness.read_result(stdout)
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/namespace.OI5HAk6h/resume-checkpoint.py", line 40, in read_result
+    return CodexHarness.read_result(stdout)
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test_isabelle_codex.py", line 87, in read_result
+    raise runner.AgentConnectionError(
+test.AgentConnectionError: Codex could not reach ChatGPT. Check HTTPS_PROXY, then rerun.

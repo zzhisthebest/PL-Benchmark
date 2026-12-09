@@ -1,0 +1,656 @@
+Case:    067__rodot-pure-methods__type-safety
+Results: benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/067__rodot-pure-methods__type-safety/proofs_gpt62sol_codex_high_18000s/
+Traces:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/067__rodot-pure-methods__type-safety/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/067__rodot-pure-methods__type-safety.bg1cx6_f
+WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 2, 17994s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 3, 17990s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 4, 17987s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 5, 17983s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 6, 17979s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 7, 17976s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 8, 17972s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 9, 17968s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 10, 17964s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 11, 17960s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 12, 17956s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 13, 17948s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 14, 17944s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 15, 17940s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 16, 17937s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 17, 17933s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 18, 17930s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 19, 17926s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 20, 17923s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 21, 17920s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 22, 17915s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 23, 17911s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 24, 17908s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 25, 17904s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 26, 17900s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 27, 17896s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 28, 17892s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 29, 17888s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 30, 17884s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 31, 17880s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 32, 17877s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 33, 17873s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 34, 17868s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 35, 17864s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 36, 17859s remaining; preserving proof and session
+Case:    067__rodot-pure-methods__type-safety
+Results: benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/067__rodot-pure-methods__type-safety/proofs_gpt62sol_codex_high_18000s/
+Traces:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/067__rodot-pure-methods__type-safety/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/067__rodot-pure-methods__type-safety.0iij6_vn
+WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)
+
+[RUN] plbench-1796468814-isabelle-067
+Failed to start transient service unit: Invalid environment block.
+
+[RUN] plbench-1796468840-isabelle-067
+Running as unit: plbench-1796468840-isabelle-067.service
+Case:    067__rodot-pure-methods__type-safety
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/067__rodot-pure-methods__type-safety/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/067__rodot-pure-methods__type-safety/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/067__rodot-pure-methods__type-safety.18v_lxqt
+WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)
+Finished with result: signal
+Main processes terminated with: code=killed/status=KILL
+Service runtime: 1h 4min 5.676s
+CPU time consumed: 4h 15min 42.955s
+
+[RUN] plbench-retry-1796472752-isabelle-067
+Running as unit: plbench-retry-1796472752-isabelle-067.service
+Case:    067__rodot-pure-methods__type-safety
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/067__rodot-pure-methods__type-safety/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/067__rodot-pure-methods__type-safety/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/067__rodot-pure-methods__type-safety.enagzb3d
+WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)
+Finished with result: success
+Main processes terminated with: code=killed/status=TERM
+Service runtime: 4min 17.094s
+CPU time consumed: 1min 50.613s
+Case:    067__rodot-pure-methods__type-safety
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/067__rodot-pure-methods__type-safety/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/067__rodot-pure-methods__type-safety/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/067__rodot-pure-methods__type-safety.tiqr9wl0
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 2, 13105s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 3, 13032s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 4, 12975s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 5, 12905s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 6, 12681s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 7, 12614s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 8, 12546s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 9, 12486s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 10, 12434s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 11, 12374s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 12, 12319s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 13, 12275s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 14, 12221s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 15, 12183s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 16, 12099s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 17, 12044s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 18, 11995s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 19, 11934s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 20, 11873s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 21, 11817s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 22, 11761s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 23, 11702s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 24, 11648s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 25, 11588s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 26, 11529s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 27, 11475s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 28, 11421s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 29, 11364s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 30, 11305s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 31, 11245s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 32, 11186s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 33, 11127s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 34, 11065s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 35, 11004s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 36, 10946s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 37, 10888s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 38, 10855s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 39, 10828s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 40, 10800s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 41, 10767s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 42, 10733s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 43, 10705s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 44, 10675s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 45, 10647s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 46, 10586s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 47, 10558s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 48, 10532s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 49, 10504s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 50, 10477s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 51, 10450s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 52, 10421s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 53, 10357s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 54, 10326s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 55, 10298s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 56, 10269s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 57, 10242s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 58, 10213s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 59, 10185s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 60, 10158s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 61, 10126s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 62, 10098s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 63, 10072s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 64, 10042s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 65, 10014s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 66, 9988s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 67, 9961s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 68, 9935s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 69, 9881s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 70, 9854s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 71, 9828s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 72, 9797s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 73, 9770s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 74, 9744s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 75, 9692s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 76, 9666s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 77, 9640s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 78, 9614s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 79, 9587s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 80, 9557s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 81, 9531s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 82, 9505s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 83, 9477s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 84, 9451s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 85, 9426s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 86, 9399s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 87, 9373s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 88, 9348s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 89, 9322s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 90, 9298s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 91, 9247s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 92, 9218s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 93, 9191s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 94, 9167s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 95, 9139s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 96, 9111s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 97, 9085s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 98, 9061s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 99, 9035s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 100, 9007s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 101, 8982s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 102, 8956s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 103, 8928s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 104, 8896s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 105, 8871s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 106, 8838s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 107, 8811s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 108, 8786s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 109, 8760s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 110, 8733s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 111, 8707s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 112, 8678s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 113, 8648s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 114, 8623s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 115, 8593s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 116, 8563s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 117, 8532s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 118, 8505s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 119, 8479s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 120, 8430s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 121, 8400s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 122, 8374s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 123, 8347s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 124, 8315s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 125, 8287s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 126, 8260s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 127, 8231s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 128, 8205s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 129, 8173s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 130, 8146s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 131, 8119s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 132, 8091s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 133, 8063s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 134, 8015s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 135, 7987s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 136, 7959s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 137, 7932s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 138, 7904s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 139, 7872s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 140, 7846s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 141, 7818s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 142, 7786s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 143, 7756s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 144, 7723s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 145, 7694s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 146, 7666s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 147, 7637s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 148, 7609s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 149, 7579s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 150, 7554s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 151, 7527s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 152, 7502s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 153, 7475s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 154, 7446s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 155, 7417s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 156, 7389s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 157, 7354s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 158, 7324s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 159, 7297s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 160, 7267s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 161, 7240s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 162, 7210s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 163, 7183s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 164, 7155s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 165, 7128s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 166, 7100s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 167, 7070s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 168, 7039s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 169, 7012s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 170, 6984s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 171, 6954s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 172, 6904s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 173, 6878s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 174, 6849s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 175, 6815s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 176, 6785s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 177, 6759s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 178, 6730s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 179, 6703s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 180, 6675s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 181, 6648s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 182, 6618s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 183, 6590s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 184, 6538s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 185, 6501s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 186, 6471s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 187, 6422s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 188, 6377s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 189, 6332s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 190, 6285s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 191, 6240s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 192, 6190s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 193, 6145s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 194, 6098s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 195, 6052s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 196, 6011s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 197, 5968s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 198, 5924s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 199, 5877s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 200, 5833s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 201, 5789s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 202, 5748s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 203, 5700s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 204, 5657s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 205, 5611s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 206, 5570s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 207, 5531s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 208, 5483s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 209, 5435s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 210, 5392s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 211, 5348s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 212, 5300s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 213, 5252s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 214, 5208s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 215, 5160s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 216, 5113s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 217, 5070s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 218, 5027s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 219, 4986s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 220, 4943s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 221, 4898s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 222, 4856s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 223, 4809s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 224, 4766s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 225, 4722s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 226, 4674s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 227, 4629s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 228, 4577s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 229, 4532s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 230, 4488s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 231, 4445s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 232, 4396s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 233, 4345s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 234, 4299s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 235, 4254s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 236, 4205s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 237, 4179s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 238, 4153s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 239, 4118s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 240, 4093s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 241, 4067s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 242, 4035s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 243, 4010s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 244, 3979s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 245, 3955s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 246, 3921s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 247, 3895s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 248, 3870s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 249, 3844s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 250, 3817s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 251, 3790s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 252, 3760s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 253, 3735s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 254, 3710s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 255, 3688s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 256, 3659s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 257, 3631s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 258, 3605s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 259, 3577s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 260, 3553s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 261, 3528s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 262, 3496s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 263, 3441s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 264, 3406s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 067__rodot-pure-methods__type-safety: turn 265, 3378s remaining; preserving proof and session
+Traceback (most recent call last):
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test_isabelle_codex.py", line 90, in <module>
+    session_id = event["thread_id"]
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 502, in main
+    raw = run_until_done(
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 298, in run_until_done
+    raw = run_agent(
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 272, in run_agent
+    metrics, next_session = harness.read_result(stdout)
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test_isabelle_codex.py", line 72, in read_result
+    'allow_upstream_proxy=false,enable_socks5=false,domains={},'
+test.AgentConnectionError: Codex could not reach ChatGPT. Check HTTPS_PROXY, then rerun.

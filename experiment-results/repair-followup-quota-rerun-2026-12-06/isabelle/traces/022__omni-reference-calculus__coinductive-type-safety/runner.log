@@ -1,0 +1,168 @@
+[SANDBOX PROFILE] isabelle/cases/022 isolated-network-loopback recovery
+Case:    022__omni-reference-calculus__coinductive-type-safety
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/isabelle/cases/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/isabelle/cases/022__omni-reference-calculus__coinductive-type-safety/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/quota-clean-rerun/isabelle/cases/022__omni-reference-calculus__coinductive-type-safety/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/022__omni-reference-calculus__coinductive-type-safety.xl_bmo9j
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 2, 17460s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 3, 17430s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 4, 17404s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 5, 17380s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 6, 17334s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 7, 17305s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 8, 17295s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 9, 17285s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 10, 17275s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 11, 17253s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 12, 17243s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 13, 17242s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 14, 17232s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 15, 17221s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 16, 17211s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 17, 17202s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 18, 17201s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 19, 17189s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 20, 17178s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 21, 17168s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 22, 17158s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 23, 17157s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 24, 17155s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 25, 17153s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 26, 17142s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 27, 17132s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 28, 17131s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 29, 17120s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 30, 17119s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 31, 17107s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 32, 17106s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 33, 17096s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 34, 17085s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 35, 17084s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 36, 17073s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 37, 17062s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 38, 17052s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 39, 17042s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 40, 17031s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 41, 17030s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 42, 17019s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 43, 17018s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 44, 16996s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 45, 16995s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 46, 16992s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 47, 16980s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 48, 16966s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 49, 16957s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 50, 16948s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 51, 16947s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 52, 16945s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 53, 16943s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 54, 16932s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 55, 16922s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 56, 16921s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 57, 16910s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 58, 16909s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 59, 16897s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 60, 16887s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 61, 16877s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 62, 16876s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 63, 16865s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 64, 16854s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 65, 16853s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 66, 16842s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 67, 16832s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 68, 16822s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 69, 16812s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 70, 16802s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 71, 16792s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 72, 16783s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 73, 16773s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 74, 16772s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 75, 16761s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 76, 16751s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 77, 16750s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 78, 16748s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 79, 16746s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 80, 16734s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 81, 16733s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 022__omni-reference-calculus__coinductive-type-safety: turn 82, 16731s remaining; preserving proof and session

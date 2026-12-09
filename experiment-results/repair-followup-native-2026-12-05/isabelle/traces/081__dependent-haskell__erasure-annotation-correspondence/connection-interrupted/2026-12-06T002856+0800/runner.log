@@ -1,0 +1,532 @@
+Case:    081__dependent-haskell__erasure-annotation-correspondence
+Results: benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/081__dependent-haskell__erasure-annotation-correspondence/proofs_gpt62sol_codex_high_18000s/
+Traces:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/081__dependent-haskell__erasure-annotation-correspondence/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/081__dependent-haskell__erasure-annotation-correspondence.bse085ec
+WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 2, 17993s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 3, 17989s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 4, 17986s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 5, 17983s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 6, 17979s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 7, 17976s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 8, 17968s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 9, 17965s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 10, 17959s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 11, 17951s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 12, 17948s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 13, 17944s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 14, 17941s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 15, 17937s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 16, 17933s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 17, 17930s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 18, 17926s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 19, 17923s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 20, 17919s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 21, 17916s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 22, 17912s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 23, 17908s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 24, 17904s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 25, 17901s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 26, 17897s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 27, 17893s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 28, 17889s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 29, 17885s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 30, 17880s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 31, 17876s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 32, 17871s remaining; preserving proof and session
+Case:    081__dependent-haskell__erasure-annotation-correspondence
+Results: benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/081__dependent-haskell__erasure-annotation-correspondence/proofs_gpt62sol_codex_high_18000s/
+Traces:  benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/081__dependent-haskell__erasure-annotation-correspondence/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/.workspaces/081__dependent-haskell__erasure-annotation-correspondence.yz63d12v
+WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 2, 17567s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 3, 17342s remaining; preserving proof and session
+
+[RUN] plbench-1796468814-isabelle-081
+Failed to start transient service unit: Invalid environment block.
+Case:    081__dependent-haskell__erasure-annotation-correspondence
+Results: /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/results_gpt62sol_codex_high_18000s.json
+Proofs:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/081__dependent-haskell__erasure-annotation-correspondence/proofs_gpt62sol_codex_high_18000s/
+Traces:  /home/fangyi/Project/PL-Benchmark/PL-Benchmark/benchmarkResults/pl_benchmark_isabelle/gpt62sol_codex_high_18000s/081__dependent-haskell__erasure-annotation-correspondence/traces_gpt62sol_codex_high_18000s/
+Isolated workspace: /tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/benchmarkResults/.workspaces/081__dependent-haskell__erasure-annotation-correspondence.44ftow28
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 2, 17490s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 3, 16997s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 4, 16638s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 5, 15445s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 6, 14276s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 7, 13045s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 8, 8280s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 9, 7967s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 10, 7850s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 11, 7730s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 12, 7619s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 13, 7510s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 14, 7470s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 15, 7442s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 16, 7413s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 17, 7385s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 18, 7359s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 19, 7334s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 20, 7307s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 21, 7278s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 22, 7254s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 23, 7228s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 24, 7203s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 25, 7178s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 26, 7153s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 27, 7126s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 28, 7100s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 29, 7074s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 30, 7046s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 31, 7022s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 32, 6999s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 33, 6976s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 34, 6948s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 35, 6922s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 36, 6897s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 37, 6870s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 38, 6845s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 39, 6820s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 40, 6796s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 41, 6769s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 42, 6744s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 43, 6719s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 44, 6692s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 45, 6667s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 46, 6642s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 47, 6618s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 48, 6590s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 49, 6561s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 50, 6534s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 51, 6506s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 52, 6478s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 53, 6390s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 54, 6303s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 55, 6278s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 56, 6260s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 57, 6237s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 58, 6216s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 59, 6194s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 60, 6170s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 61, 6148s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 62, 6130s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 63, 6108s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 64, 6083s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 65, 6064s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 66, 6041s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 67, 6023s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 68, 6002s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 69, 5981s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 70, 5961s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 71, 5940s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 72, 5898s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 73, 5819s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 74, 5800s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 75, 5784s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 76, 5769s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 77, 5748s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 78, 5732s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 79, 5716s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 80, 5700s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 81, 5685s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 82, 5669s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 83, 5653s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 84, 5637s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 85, 5621s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 86, 5604s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 87, 5589s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 88, 5569s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 89, 5553s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 90, 5537s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 91, 5520s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 92, 5504s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 93, 5488s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 94, 5472s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 95, 5457s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 96, 5442s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 97, 5427s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 98, 5411s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 99, 5394s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 100, 5378s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 101, 5362s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 102, 5342s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 103, 5326s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 104, 5309s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 105, 5293s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 106, 5275s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 107, 5257s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 108, 5242s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 109, 5221s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 110, 5200s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 111, 5184s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 112, 5168s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 113, 5152s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 114, 5137s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 115, 5121s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 116, 5105s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 117, 5089s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 118, 5073s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 119, 5057s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 120, 5041s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 121, 5023s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 122, 5007s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 123, 4991s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 124, 4975s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 125, 4959s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 126, 4943s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 127, 4924s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 128, 4909s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 129, 4887s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 130, 4871s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 131, 4855s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 132, 4839s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 133, 4820s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 134, 4804s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 135, 4787s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 136, 4770s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 137, 4754s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 138, 4737s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 139, 4721s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 140, 4706s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 141, 4690s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 142, 4674s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 143, 4658s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 144, 4641s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 145, 4626s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 146, 4610s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 147, 4592s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 148, 4575s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 149, 4559s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 150, 4543s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 151, 4526s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 152, 4510s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 153, 4493s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 154, 4477s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 155, 4462s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 156, 4447s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 157, 4426s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 158, 4409s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 159, 4392s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 160, 4376s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 161, 4360s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 162, 4343s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 163, 4328s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 164, 4310s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 165, 4293s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 166, 4276s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 167, 4260s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 168, 4244s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 169, 4224s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 170, 4208s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 171, 4193s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 172, 4176s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 173, 4160s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 174, 4144s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 175, 4126s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 176, 4110s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 177, 4094s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 178, 4077s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 179, 4061s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 180, 4045s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 181, 4029s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 182, 4012s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 183, 3995s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 184, 3979s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 185, 3962s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 186, 3946s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 187, 3928s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 188, 3912s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 189, 3894s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 190, 3878s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 191, 3861s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 192, 3842s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 193, 3826s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 194, 3810s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 195, 3793s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 196, 3776s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 197, 3759s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 198, 3743s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 199, 3723s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 200, 3706s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 201, 3689s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 202, 3672s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 203, 3655s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 204, 3639s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 205, 3622s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 206, 3605s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 207, 3588s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 208, 3571s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 209, 3555s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 210, 3538s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 211, 3521s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 212, 3505s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 213, 3488s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 214, 3471s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 215, 3452s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 216, 3435s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 217, 3419s remaining; preserving proof and session
+[ISABELLE CHECK] Changed starter, forbidden command, or unfinished proof.
+[CONTINUE] 081__dependent-haskell__erasure-annotation-correspondence: turn 218, 3393s remaining; preserving proof and session
+Traceback (most recent call last):
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test_isabelle_codex.py", line 90, in <module>
+    session_id = event["thread_id"]
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 502, in main
+    raw = run_until_done(
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 298, in run_until_done
+    raw = run_agent(
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test.py", line 272, in run_agent
+    metrics, next_session = harness.read_result(stdout)
+  File "/tmp/pl-benchmark-followup.lmoIL5qm/sudo-checkout/runner/test_isabelle_codex.py", line 72, in read_result
+    'allow_upstream_proxy=false,enable_socks5=false,domains={},'
+test.AgentConnectionError: Codex could not reach ChatGPT. Check HTTPS_PROXY, then rerun.
