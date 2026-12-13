@@ -1,0 +1,9 @@
+Olivier Laurent, The Logic of Intersection Subtyping.
+https://github.com/olaure01/islogic/tree/f7072705c9583664c623f288d9f0aaad7d0ea996
+
+PL-Benchmark modified the source under GNU GPL version 3. See the
+accompanying license for the terms and warranty disclaimer.
+2026-11-30: extracted definitions and goals and omitted target proofs.
+2026-12-01: translated the task to Lean 4.
+2026-12-02: translated the task to Isabelle/HOL.
+Separately bundled libraries retain their own notices.

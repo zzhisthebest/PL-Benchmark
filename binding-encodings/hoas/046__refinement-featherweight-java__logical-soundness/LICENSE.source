@@ -1,0 +1,8 @@
+Formalizing, Mechanizing, and Verifying Class-Based Refinement Types
+(Artifact). Ke Sun, Di Wang, Sheng Chen, Meng Wang and Dan Hao.
+https://doi.org/10.4230/DARTS.10.2.22 (section 5)
+CC BY 4.0, including warranty disclaimer:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+PL-Benchmark extracted definitions and goals and omitted proofs. Translations
+and binding variants adapt notation and variable representations.

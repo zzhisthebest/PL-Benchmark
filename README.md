@@ -4,14 +4,32 @@
 
 [Browse the tasks, their papers and source artifacts](cases/README.md).
 
+## Licensing
+
+All original PL-Benchmark content is covered by the [MIT License](LICENSE),
+including code, README files, evaluation instructions and original text in
+task cards (`card.md`). Research artifacts, material adapted from them and
+third-party dependencies retain their applicable upstream terms. See the
+[license index](cases/README.md#许可与分发) for all language versions and
+the five binding variants.
+
 Case 018 and its translations are temporarily omitted pending confirmation
 of redistribution rights for the journal extension. Other case IDs are unchanged.
+
+For redistribution, include the [project license](LICENSE) for original
+PL-Benchmark content along with the case's license and attribution files, source
+headers and any applicable dependency notices, source and rebuild instructions.
+For example, 073 and 074 include [MathComp](cases/073__dependent-indistinguishability__noninterference/third-party/mathcomp/AUTHORS)
+under [CeCILL-B](cases/073__dependent-indistinguishability__noninterference/third-party/mathcomp/LICENSE).
+The [MathComp source](https://github.com/math-comp/math-comp/tree/mathcomp-1.19.0)
+is available from the authors. See Articles 8 and 9 for limits on warranty
+and liability.
 
 ## Try a task
 
 With Rocq 9.1.0 and GNU Make installed, open a case such as [001](cases/001__uniform-intersection__typability). Read its `card.md`, complete the proofs in `input/Task.v`, then run `make` from `input/`. The starter is intentionally incomplete. Keep the supplied definitions and statements unchanged; each card lists the permitted axioms.
 
-For an offline agent run, provide only that case's card and the contents of its `input/` directory, including any hidden `.rocq-deps/`. The source index is for readers, not part of the proof task. Upstream code and dependencies retain their respective licenses.
+For a local offline agent run, expose only that case's card and the contents of its `input/` directory, including any hidden `.rocq-deps/`. Keep the source index and distribution materials outside the agent workspace.
 
 ## Run Claude Code on Linux
 

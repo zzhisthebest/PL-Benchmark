@@ -1,0 +1,21 @@
+Source: Siyuan He, When Lifetimes Liberate: A Type System for Arenas with
+Higher-Order Reachability Tracking (Artifact), v1, 25 January 2026.
+https://doi.org/10.5281/zenodo.18370232
+Paper authors: Siyuan He, Songlin Jia, Yuyan Bao and Tiark Rompf.
+
+The source material is licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0). License and disclaimer of warranties:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Changes: extracted definitions and the type_safety statement from
+f_sub_arena_scope, omitted proofs, comments and unrelated declarations,
+adjusted whitespace and named the excerpt from type_safety.v Task.v.
+
+The authors document both the v1 archive and Docker Hub as sources for
+the image containing f_sub_arena_scope:
+https://github.com/TiarkRompf/reachability/blob/855e368f45032f94cd1356dc8fd7d70353aaca68/arena/README.md
+
+Source comparison used the linux/amd64 image from Docker Hub:
+pinkelf/reachability-arena@sha256:0bbfd2b941cb7ee654aa1100f56f65b8564357220851ff78407efa7ef72a97fa
+Source layer: sha256:38eedaec45a40d6712d456424301a8a42fcf911c1b0749e36993ccf3e5cc1413
+Directory: /root/f_sub_arena_scope/

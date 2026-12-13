@@ -1,0 +1,5 @@
+Type-Outference with Label-Listeners. Copyright 2025 Ross Tate.
+Apache License 2.0. https://doi.org/10.1145/3763797
+
+PL-Benchmark modified the development by selecting definitions and goals,
+omitting proofs and adapting imports and notation for each proof assistant.

@@ -1,0 +1,8 @@
+Multiparty GV (Coq mechanization). Archive creator: Jules Jacobs.
+Paper by Jules Jacobs, Stephanie Balzer and Robbert Krebbers.
+https://doi.org/10.5281/zenodo.6882808
+CC BY 4.0, including warranty disclaimer:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+PL-Benchmark selected definitions and goals, omitted proofs and adapted
+the module structure and notation for the target proof assistant.

@@ -108,9 +108,56 @@
 | [099 · Typed tree calculus: type preservation](099__typed-tree-calculus__type-preservation) | [Typed Program Analysis Without Encodings](https://doi.org/10.1145/3704253.3706138) · PEPM 2025 | Thm. 20 | — |
 | [100 · Typed tree calculus: principal types](100__typed-tree-calculus__principal-types) | [Typed Program Analysis Without Encodings](https://doi.org/10.1145/3704253.3706138) · PEPM 2025 | Thm. 5 · `programs_have_types`, `programs_have_principal_types` | — |
 
+## 许可与分发
+
+PL-Benchmark 的全部原创内容采用 [MIT 许可证](../LICENSE)，包括 README、评测说明和题目卡片（`card.md`）中的原创文字。分发这些内容时请随附根目录的 `LICENSE`。
+
+题目卡片中引用或改编自研究 artifact 的内容、各语言版本和变量绑定版本中的衍生代码，以及取自原题的测试材料，均保留适用的上游条款。下表按题号列出主体源码的许可。第三方依赖按各自的条款分发。
+
+| 主体源码的许可 | 题号 |
+|---|---|
+| Unlicense | 001 |
+| MIT（含 MIT X11） | 002、003、006、015、019–022、025、033、041、051–054、058、061–063、066–068、070、071、073–076、080–082、089–093、095–097、099、100 |
+| Apache 2.0 | 036、064、065、086、087 |
+| BSD 2-Clause | 037–040、042、069 |
+| BSD 3-Clause | 044、047、059、060、078 |
+| MPL 2.0 | 004、014、049 |
+| GPL v3 | 005、012、013、048、050、072、077 |
+| CC BY 4.0 | 007–011、016、017、023、024、026–032、034、035、043、045、046、079、083–085、088、094、098 |
+| BSD | 055–057 |
+
 018 及其移植版本暂未收录，保留原编号，等待确认 [Revisiting Iso-Recursive Subtyping](https://hub.hku.hk/handle/10722/322366) 期刊扩展版的再分发授权。
 
-## 补充的源码版本与许可
+### 单题分发
+
+保留对应目录下的 `LICENSE*`、`NOTICE`、`SOURCE.md`、源码中的版权和许可声明，以及 `input/` 内随附的许可文件。`LICENSE.source` 可以包含原始许可证全文，也可以包含本项目整理的署名、许可链接和修改说明。PL-Benchmark 从上游抽取定义和目标、移除目标证明，并根据版本调整导入、记号、绑定方式或证明语言。单独分发移植版本时请保留相应的修改说明。
+
+分发 `input/.rocq-deps/` 时一并提供对应的 `third-party/` 目录，包括作者、许可、来源，以及随附的源码和构建说明。编译目录 `Fsub` 对应 050 的 `FbMeta`、053 和 061 的 `FmMeta`、062、063 和 075 的 `FqMeta`。047 另附 Iris 的许可，098 的 `LibTactics.v` 另附 TLC 的许可。
+
+073、074 及 073 的五种绑定版本包含 MathComp 1.19.0 的 ssreflect 库。请保留[作者署名](073__dependent-indistinguishability__noninterference/third-party/mathcomp/AUTHORS)、[CeCILL-B 许可及第 8、9 条的担保和责任限制](073__dependent-indistinguishability__noninterference/third-party/mathcomp/LICENSE)，并在分发编译文件期间确保接收者可以获取[完整源码](https://github.com/math-comp/math-comp/tree/mathcomp-1.19.0)。
+
+### 源码版本与许可依据
+
+以下记录标明许可来源。归档或提交对应的授权范围以实际使用的源码为准。
+
+- 001：[uniform-intersection](https://github.com/tudo-seal/uniform-intersection/blob/31a02d2e29e43d0b4f3971a432354b4f571b2f66/LICENSE)，Unlicense。
+- 005、006、015 分别与 077、076、002 使用同一上游项目。对应许可见 islogic、QuickSub 和 CBPV 条目。
+- 009、010：[Recursive Subtyping for All](https://doi.org/10.5281/zenodo.7495380)，CC BY 4.0。
+- 011 与 026、029、030 同属 [Dependent Merges](https://doi.org/10.4230/DARTS.9.2.2)。016、079、083 与 032 同属 [Disjoint Switches](https://doi.org/10.4230/DARTS.8.2.17)。
+- 012、013、072：[Direct Foundations](https://doi.org/10.4230/DARTS.8.2.4) 和 [Type-Directed Operational Semantics](https://doi.org/10.4230/DARTS.6.2.9) 的 artifact 说明第 5 节指定 GPL v3。
+- 023、024：[Higher-Order Locks](https://doi.org/10.5281/zenodo.7150549) 和 [Multiparty GV](https://doi.org/10.5281/zenodo.6882808)，CC BY 4.0。
+- 027、028、094：[McTT](https://doi.org/10.5281/zenodo.15712175)，CC BY 4.0。
+- 034：[作者发布的归档](https://rosstate.org/publications/empower/)中根目录的 `LICENSE.txt` 指定 CC BY 4.0。
+- 040、042：[cbpv-effects-coeffects](https://github.com/plclub/cbpv-effects-coeffects/blob/9dd07d10ab3ef4a3d63e417d61779d0f6cc89b86/LICENSE)，BSD 2-Clause。
+- 041、054：[graded-haskell](https://github.com/sweirich/graded-haskell/tree/986ac74f0cb5d38c11307beb5b05e9eb2e0bd0ed) 的 DDC 和 GraD，MIT。
+- 043、045、046：[DCOIω](https://doi.org/10.5281/zenodo.14252132) 和 [Refinement Featherweight Java](https://doi.org/10.4230/DARTS.10.2.22)，CC BY 4.0。
+- 055 对应 [The Duality of Subtyping](055__duotyping__subtyping-correspondence/NOTICE)，056、057 对应 [The Essence of Nested Composition](056__necolus__contextual-elaboration-coherence/NOTICE)。两份 artifact 说明的第 5 节均注明 BSD。
+- 059、060：[Unifying Typing and Subtyping 的 Coq 目录](https://bitbucket.org/ypyang/oopsla17/src/7295793340748ac022a228328649575899d00556/coq/LICENSE)，BSD 3-Clause。
+- 067、068 与 051、052 同属 [Pure Methods for roDOT](https://doi.org/10.4230/DARTS.10.2.6)，MIT。069 与 037–039 同属 Typing Strictness，BSD 2-Clause。
+- 086、087：[Second-Class Values](https://doi.org/10.4230/DARTS.8.2.26)，第 5 节指定 Apache 2.0。
+- 090–092：[Blame for Null](https://doi.org/10.4230/DARTS.6.2.10)，第 5 节指定 MIT。
+
+- 035：采用 [When Lifetimes Liberate 软件归档 v1](https://zenodo.org/records/18370232) 的 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权。[作者的构建说明](https://github.com/TiarkRompf/reachability/blob/855e368f45032f94cd1356dc8fd7d70353aaca68/arena/README.md)列出 v1 归档和 Docker Hub 两种镜像获取方式。题目取自 `f_sub_arena_scope`，核对所用的镜像摘要及改动见 [035 的许可说明](035__scoped-arenas__type-safety/LICENSE.source)。
 
 - 007、008、098：Litao Zhou、Qianyong Wan、Bruno C. d. S. Oliveira 的 [Full Iso-Recursive Types 软件归档 v2](https://zenodo.org/records/13621419)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。`161.tar` 的 MD5 与归档记录一致（`3ec110db77a1bac601208e9bd5e3862d`）；`cast_main/` 中 9 份和 `cast_sub/` 中 24 份 `.v` 文件与取题提交 `2cb6623` 逐文件一致。098 使用的 TLC `LibTactics` 代码另有 [MIT X11 许可](https://github.com/charguer/tlc/blob/b35ec775e8559180bdbbfd1d9d5d82afad23678d/LICENSE)。
 - 025：[pDOT 作者的 Coq 软件归档](https://doi.org/10.5281/zenodo.3366234)（[MIT，见归档元数据](https://api.datacite.org/dois/10.5281/zenodo.3366234)）。以 `dot-calculus.zip` 的 `src/extensions/paths/` 为准，MD5 为 `931027df3e735026bb587dec95f1f2eb`。重新抽取 `PreciseTyping.v` 中的路径等价定义与记号；`safety` 陈述不变。

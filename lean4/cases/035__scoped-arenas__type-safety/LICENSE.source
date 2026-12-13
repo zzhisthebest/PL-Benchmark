@@ -1,0 +1,12 @@
+Source: Siyuan He, When Lifetimes Liberate: A Type System for Arenas with
+Higher-Order Reachability Tracking (Artifact), v1, 25 January 2026.
+https://doi.org/10.5281/zenodo.18370232
+Paper authors: Siyuan He, Songlin Jia, Yuyan Bao and Tiark Rompf.
+
+The source material is licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0). License and disclaimer of warranties:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Changes: translated the scoped-arena definitions and type_safety statement
+from the PL-Benchmark Rocq excerpt of f_sub_arena_scope into Lean 4,
+adapted notation and module structure, and omitted the target proof.

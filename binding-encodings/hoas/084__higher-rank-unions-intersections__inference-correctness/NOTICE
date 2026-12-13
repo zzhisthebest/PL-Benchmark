@@ -1,0 +1,7 @@
+Bidirectional Higher-Rank Polymorphism with Intersection and Union Types.
+Shengyi Jiang, Chen Cui and Bruno C. d. S. Oliveira.
+https://github.com/jiangsy/worklist_intersection_union/tree/6510ddbd9871795a4097ee3ac2b2f97b644aabb0/proof
+
+See LICENSE.source for CC BY 4.0 and the warranty disclaimer.
+PL-Benchmark extracted definitions and goals and omitted proofs. Translations
+and binding variants adapt notation and variable representations.
