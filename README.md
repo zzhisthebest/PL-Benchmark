@@ -1,8 +1,11 @@
 # PL-Benchmark
 
-100 research-level Rocq proof tasks drawn from programming-language type-system papers, with 145 named theorem targets. Each task is a standalone project: the language definitions, typing rules and theorem statements are supplied; the proofs are not.
+99 research-level Rocq proof tasks drawn from programming-language type-system papers, with 144 named theorem targets. Each task is a standalone project: the language definitions, typing rules and theorem statements are supplied; the proofs are not.
 
-[Browse all 100 tasks, their papers and source artifacts](cases/README.md).
+[Browse the tasks, their papers and source artifacts](cases/README.md).
+
+Case 018 and its translations are temporarily omitted pending confirmation
+of redistribution rights for the journal extension. Other case IDs are unchanged.
 
 ## Try a task
 
@@ -19,6 +22,6 @@ bash run_claude.sh sonnet
 bash run_claude.sh opus
 ```
 
-Each command runs all 100 Rocq cases with the named 5.5 model, high effort, 10 parallel cases, and a five-hour budget per case. To override the last two settings: `bash run_claude.sh sonnet 2 18000`. The first launch sets up a dedicated Rocq 9.1.0 opam switch and a local Claude Code 2.1.308 installation. When prompted, sign in with your Claude subscription and paste the setup token into the hidden prompt; no API key is needed. If already set, `CLAUDE_CODE_OAUTH_TOKEN` is used without prompting.
+Each command runs all available Rocq cases with the named 5.5 model, high effort, 10 parallel cases, and a five-hour budget per case. To override the last two settings: `bash run_claude.sh sonnet 2 18000`. The first launch sets up a dedicated Rocq 9.1.0 opam switch and a local Claude Code 2.1.308 installation. When prompted, sign in with your Claude subscription and paste the setup token into the hidden prompt; no API key is needed. If already set, `CLAUDE_CODE_OAUTH_TOKEN` is used without prompting.
 
 Each case gets its own bubblewrap sandbox. The only task prompt is its original `card.md`, including on continuation in the same session. The verifier rebuilds the submitted proof offline and checks every target's axiom dependencies. Results, proofs, traces and logs go under `benchmarkResults/pl_benchmark/<tag>/`. Run the same command again to skip finished cases; interrupted cases without a result restart from scratch. Keep raw traces private until reviewed.

@@ -9,7 +9,13 @@ output=benchmarkResults/pl_benchmark_isabelle/$tag
 mkdir -p "$output/logs"
 
 ids=("${@:3}")
-if (( ${#ids[@]} == 0 )); then ids=($(seq -w 001 100)); fi
+if (( ${#ids[@]} == 0 )); then
+  for dir in isabelle/cases/[0-9][0-9][0-9]__*/; do
+    test -f "${dir}Task.thy"
+    name=${dir#isabelle/cases/}
+    ids+=("${name%%__*}")
+  done
+fi
 pids=()
 for id in "${ids[@]}"; do
   while (( $(jobs -pr | wc -l) >= parallel )); do wait -n || true; done

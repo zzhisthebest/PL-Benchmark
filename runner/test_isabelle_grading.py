@@ -22,7 +22,8 @@ GOOD = (STARTER.replace("dec x = False", "dec x = x")
 
 def main():
     cases = sorted((runner.ROOT / "isabelle/cases").glob("*/Task.thy"))
-    assert len(cases) == 100
+    rocq = sorted((runner.ROOT / "cases").glob("*__*/card.md"))
+    assert rocq and [p.parent.name for p in cases] == [p.parent.name for p in rocq]
     for path in cases:
         original = path.read_text()
         assert keeps_starter(original, re.sub(r"(?m)^[ \t]+sorry$", "  by simp", original)), path
@@ -49,7 +50,7 @@ def main():
                     .replace("by (simp add: dec_def)", "by (rule FalseE[OF bad])")
                     .replace("export_code dec", "end\nexport_code dec"))
         assert not verify(weakened)
-    print("100 starter guards, executable-slot success, and negative grading checks passed")
+    print(f"{len(cases)} starter guards, executable-slot success, and negative grading checks passed")
 
 
 if __name__ == "__main__":
