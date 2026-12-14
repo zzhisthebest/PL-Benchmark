@@ -1,6 +1,6 @@
 # PL-Benchmark
 
-99 research-level Rocq proof tasks drawn from programming-language type-system papers, with 144 named theorem targets. Each task is a standalone project: the language definitions, typing rules and theorem statements are supplied; the proofs are not.
+100 research-level Rocq proof tasks drawn from programming-language type-system papers, with 145 named theorem targets. Each task is a standalone project: the language definitions, typing rules and theorem statements are supplied; the proofs are not.
 
 [Browse the tasks, their papers and source artifacts](cases/README.md).
 
@@ -13,8 +13,8 @@ third-party dependencies retain their applicable upstream terms. See the
 [license index](cases/README.md#许可与分发) for all language versions and
 the five binding variants.
 
-Case 018 and its translations are temporarily omitted pending confirmation
-of redistribution rights for the journal extension. Other case IDs are unchanged.
+Redistribution permission for the journal extension used in case 018 and
+its translations is pending confirmation. See the [case notice](cases/018__iso-recursive-subtyping__amber-completeness/NOTICE).
 
 For redistribution, include the [project license](LICENSE) for original
 PL-Benchmark content along with the case's license and attribution files, source

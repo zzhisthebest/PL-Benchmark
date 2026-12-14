@@ -1,6 +1,6 @@
 # Rocq 类型系统研究题集
 
-共 99 道题，编号 **001–017、019–100**。每题取自论文作者的 Coq/Rocq 源码，目标是论文的核心或重要形式化结果。
+共 100 道题，编号 **001–100**。每题取自论文作者的 Coq/Rocq 源码，目标是论文的核心或重要形式化结果。
 
 点击题名进入目录：`card.md` 列出任务、目标和允许的公理；`input/` 保留必要定义和目标定理的陈述，不提供目标证明。同一结果的多个方向可以合为一道题。
 
@@ -25,6 +25,7 @@
 | [015 · CBPV strong normalization](015__call-by-push-value__strong-normalization) | [Call-by-Push-Value in Coq: Operational, Equational, and Denotational Theory](https://doi.org/10.1145/3293880.3294097) · CPP 2019 | `strong_normalisation_cbpv` | — |
 | [016 · Disjoint switches determinism](016__disjoint-switches__determinism) | [Union Types with Disjoint Switches](https://xnning.github.io/papers/ecoop22switches.pdf) · ECOOP 2022 | `determinism` | Metalib、TLC |
 | [017 · Catala default calculus: compilation correctness](017__catala-default-calculus__compilation-correctness) | [Abstract Machines and Small-Step Semantics: a Winning Ticket for Proof Automation?](https://doi.org/10.1145/3756907.3756926) · PPDP 2025 | [`correction_small_steps`](https://github.com/CatalaLang/catala-formalization/blob/985eb86afb7c6bd3d020fb99ea9e391b93576d44/theories/catala/trans.v#L268)（CC BY 4.0） | Autosubst |
+| [018 · Iso-recursive subtyping Amber completeness](018__iso-recursive-subtyping__amber-completeness) | [Revisiting Iso-Recursive Subtyping](https://hub.hku.hk/handle/10722/322366) · TOPLAS 2022 | `amber_complete` | Metalib |
 | [019 · Dependent Dependency Calculus: type safety](019__dependent-dependency-calculus__type-safety) | [A Dependent Dependency Calculus](https://doi.org/10.1007/978-3-030-99336-8_15) · ESOP 2022 | Lemmas 18–19: [`Typing_preservation`](https://github.com/sweirich/graded-haskell/blob/986ac74f0cb5d38c11307beb5b05e9eb2e0bd0ed/DDC/src/typing.v#L949)、[`Typing_progress`](https://github.com/sweirich/graded-haskell/blob/986ac74f0cb5d38c11307beb5b05e9eb2e0bd0ed/DDC/src/progress.v#L169)（MIT） | Metalib |
 | [020 · Kernel D<: step-subtyping correspondence](020__kernel-dsub__step-subtyping-correspondence) | [Undecidability of D<: and Its Decidable Fragments](https://arxiv.org/abs/1908.05294) · POPL 2020 | Thms. 24–25: [`subtykn_equiv_stp_subty`](https://github.com/HuStmpHrrr/popl20-artifact/blob/48214a55ebb484fd06307df4320813d4a002535b/dsub/Kernel.v#L530)（MIT） | Metalib |
 | [021 · Dependent Dependency Calculus: definitional equality consistency](021__dependent-dependency-calculus__definitional-equality-consistency) | [A Dependent Dependency Calculus](https://doi.org/10.1007/978-3-030-99336-8_15) · ESOP 2022 | Thm. 8: [`DefEq_Consistent`](https://github.com/sweirich/graded-haskell/blob/986ac74f0cb5d38c11307beb5b05e9eb2e0bd0ed/DDC/src/consist.v#L1078)（MIT） | Metalib |
@@ -126,7 +127,7 @@ PL-Benchmark 的全部原创内容采用 [MIT 许可证](../LICENSE)，包括 RE
 | CC BY 4.0 | 007–011、016、017、023、024、026–032、034、035、043、045、046、079、083–085、088、094、098 |
 | BSD | 055–057 |
 
-018 及其移植版本暂未收录，保留原编号，等待确认 [Revisiting Iso-Recursive Subtyping](https://hub.hku.hk/handle/10722/322366) 期刊扩展版的再分发授权。
+第 018 题及其移植版本使用的期刊扩展版材料的再分发授权尚待确认，详见[第 018 题的说明](018__iso-recursive-subtyping__amber-completeness/NOTICE)。
 
 ### 单题分发
 
