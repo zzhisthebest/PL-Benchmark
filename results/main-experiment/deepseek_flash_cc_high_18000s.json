@@ -570,14 +570,14 @@
     "total_tokens": 18414915
   },
   "058__strong-kernel-dsub__stare-at-correspondence": {
-    "status": "timeout",
-    "time_s": 18000,
-    "turns": 9,
-    "input_tokens": 239031194,
-    "cached_input_tokens": 238777600,
+    "status": "proved",
+    "time_s": 15390,
+    "turns": 2,
+    "input_tokens": 233240794,
+    "cached_input_tokens": 232993024,
     "cache_creation_input_tokens": 0,
-    "output_tokens": 989757,
-    "total_tokens": 240020951
+    "output_tokens": 985450,
+    "total_tokens": 234226244
   },
   "059__unified-typing-subtyping__type-safety": {
     "status": "timeout",

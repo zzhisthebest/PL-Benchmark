@@ -180,14 +180,14 @@
     "total_tokens": 3791187
   },
   "019__dependent-dependency-calculus__type-safety": {
-    "status": "timeout",
-    "time_s": 18000,
-    "turns": 144,
-    "input_tokens": 234567419,
-    "cached_input_tokens": 234023955,
-    "cache_creation_input_tokens": 541954,
-    "output_tokens": 364812,
-    "total_tokens": 234932231
+    "status": "proved",
+    "time_s": 8486,
+    "turns": 1,
+    "input_tokens": 89038313,
+    "cached_input_tokens": 88605197,
+    "cache_creation_input_tokens": 432466,
+    "output_tokens": 316560,
+    "total_tokens": 89354873
   },
   "020__kernel-dsub__step-subtyping-correspondence": {
     "status": "proved",
@@ -200,14 +200,14 @@
     "total_tokens": 2846135
   },
   "021__dependent-dependency-calculus__definitional-equality-consistency": {
-    "status": "timeout",
-    "time_s": 18000,
-    "turns": 517,
-    "input_tokens": 495906817,
-    "cached_input_tokens": 495172644,
-    "cache_creation_input_tokens": 730919,
-    "output_tokens": 416545,
-    "total_tokens": 496323362
+    "status": "proved",
+    "time_s": 2530,
+    "turns": 1,
+    "input_tokens": 9834791,
+    "cached_input_tokens": 9661997,
+    "cache_creation_input_tokens": 172640,
+    "output_tokens": 135233,
+    "total_tokens": 9970024
   },
   "022__omni-reference-calculus__coinductive-type-safety": {
     "status": "proved",
@@ -400,14 +400,14 @@
     "total_tokens": 317580
   },
   "041__dependent-dependency-calculus__noninterference": {
-    "status": "timeout",
-    "time_s": 18053,
-    "turns": 429,
-    "input_tokens": 382192301,
-    "cached_input_tokens": 381431841,
-    "cache_creation_input_tokens": 757780,
-    "output_tokens": 407557,
-    "total_tokens": 382599858
+    "status": "proved",
+    "time_s": 2199,
+    "turns": 1,
+    "input_tokens": 4154714,
+    "cached_input_tokens": 4068107,
+    "cache_creation_input_tokens": 86495,
+    "output_tokens": 56760,
+    "total_tokens": 4211474
   },
   "042__cbpv-effects-coeffects__translation-type-safety": {
     "status": "proved",
@@ -740,14 +740,14 @@
     "total_tokens": 74557104
   },
   "075__qualifying-fsub__bounded-lattice-type-safety": {
-    "status": "timeout",
-    "time_s": 18000,
-    "turns": 306,
-    "input_tokens": 339233548,
-    "cached_input_tokens": 338532514,
-    "cache_creation_input_tokens": 698928,
-    "output_tokens": 422197,
-    "total_tokens": 339655745
+    "status": "proved",
+    "time_s": 2323,
+    "turns": 1,
+    "input_tokens": 28176292,
+    "cached_input_tokens": 27892288,
+    "cache_creation_input_tokens": 283726,
+    "output_tokens": 205471,
+    "total_tokens": 28381763
   },
   "076__quicksub__type-safety": {
     "status": "proved",
@@ -801,13 +801,13 @@
   },
   "081__dependent-haskell__erasure-annotation-correspondence": {
     "status": "proved",
-    "time_s": 9848,
-    "turns": 2,
-    "input_tokens": 100351840,
-    "cached_input_tokens": 99724775,
-    "cache_creation_input_tokens": 626535,
-    "output_tokens": 494155,
-    "total_tokens": 100845995
+    "time_s": 9330,
+    "turns": 1,
+    "input_tokens": 98419635,
+    "cached_input_tokens": 97794885,
+    "cache_creation_input_tokens": 624228,
+    "output_tokens": 492900,
+    "total_tokens": 98912535
   },
   "082__system-dr__role-indexed-type-safety": {
     "status": "proved",
@@ -871,13 +871,13 @@
   },
   "088__idot__type-and-initialization-safety": {
     "status": "proved",
-    "time_s": 4976,
-    "turns": 2,
-    "input_tokens": 83558868,
-    "cached_input_tokens": 83117123,
-    "cache_creation_input_tokens": 441163,
-    "output_tokens": 341728,
-    "total_tokens": 83900596
+    "time_s": 4606,
+    "turns": 1,
+    "input_tokens": 82183190,
+    "cached_input_tokens": 81744066,
+    "cache_creation_input_tokens": 438548,
+    "output_tokens": 340634,
+    "total_tokens": 82523824
   },
   "089__dependent-haskell__type-checking-decidability": {
     "status": "proved",

@@ -1,10 +1,6 @@
 {
   "expected_cases": 20,
-  "pending_ids": [
-    "060",
-    "070",
-    "071"
-  ],
+  "pending_ids": [],
   "results": {
     "006__quicksub__subtyping-correspondence": {
       "status": "proved",
@@ -50,31 +46,31 @@
       "status": "proved",
       "time_s": 4380,
       "turns": 2,
-      "input_tokens": 46282555,
-      "cached_input_tokens": 45822592,
+      "input_tokens": 37216333,
+      "cached_input_tokens": 36925440,
       "cache_creation_input_tokens": 0,
-      "output_tokens": 206905,
-      "total_tokens": 46489460
+      "output_tokens": 149621,
+      "total_tokens": 37365954
     },
     "027__mctt__nbe-completeness": {
       "status": "proved",
       "time_s": 3659,
       "turns": 2,
-      "input_tokens": 62179889,
-      "cached_input_tokens": 61855232,
+      "input_tokens": 45346526,
+      "cached_input_tokens": 45130880,
       "cache_creation_input_tokens": 0,
-      "output_tokens": 214672,
-      "total_tokens": 62394561
+      "output_tokens": 137076,
+      "total_tokens": 45483602
     },
     "028__mctt__nbe-soundness": {
       "status": "proved",
       "time_s": 15370,
       "turns": 12,
-      "input_tokens": 713691274,
-      "cached_input_tokens": 709985280,
+      "input_tokens": 179949740,
+      "cached_input_tokens": 179020160,
       "cache_creation_input_tokens": 0,
-      "output_tokens": 2721288,
-      "total_tokens": 716412562
+      "output_tokens": 621395,
+      "total_tokens": 180571135
     },
     "046__refinement-featherweight-java__logical-soundness": {
       "status": "proved",
@@ -100,11 +96,11 @@
       "status": "timeout",
       "time_s": 18000,
       "turns": 17,
-      "input_tokens": 780306624,
-      "cached_input_tokens": 768516736,
-      "cache_creation_input_tokens": 0,
-      "output_tokens": 6864763,
-      "total_tokens": 787171387
+      "input_tokens": null,
+      "cached_input_tokens": null,
+      "cache_creation_input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null
     },
     "053__fsub-immutability__type-safety": {
       "status": "proved",
@@ -126,6 +122,16 @@
       "output_tokens": 1378,
       "total_tokens": 186053
     },
+    "060__unified-typing-subtyping__bidirectional-correspondence": {
+      "status": "proved",
+      "time_s": 3785,
+      "turns": 2,
+      "input_tokens": 28743012,
+      "cached_input_tokens": 28387712,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 138475,
+      "total_tokens": 28881487
+    },
     "061__fsub-immutability__seal-simulation": {
       "status": "proved",
       "time_s": 4031,
@@ -135,6 +141,26 @@
       "cache_creation_input_tokens": 0,
       "output_tokens": 112229,
       "total_tokens": 33790977
+    },
+    "070__oblivious-adts__trace-obliviousness": {
+      "status": "proved",
+      "time_s": 7876,
+      "turns": 4,
+      "input_tokens": 120377290,
+      "cached_input_tokens": 119782912,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 288288,
+      "total_tokens": 120665578
+    },
+    "071__oblivious-adts__type-safety": {
+      "status": "proved",
+      "time_s": 4197,
+      "turns": 1,
+      "input_tokens": 81786738,
+      "cached_input_tokens": 81485696,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 127875,
+      "total_tokens": 81914613
     },
     "073__dependent-indistinguishability__noninterference": {
       "status": "proved",
@@ -150,31 +176,31 @@
       "status": "proved",
       "time_s": 11535,
       "turns": 5,
-      "input_tokens": 387473416,
-      "cached_input_tokens": 385562880,
+      "input_tokens": 172818822,
+      "cached_input_tokens": 171987072,
       "cache_creation_input_tokens": 0,
-      "output_tokens": 1058300,
-      "total_tokens": 388531716
+      "output_tokens": 437823,
+      "total_tokens": 173256645
     },
     "084__higher-rank-unions-intersections__inference-correctness": {
       "status": "proved",
       "time_s": 8583,
       "turns": 3,
-      "input_tokens": 165463829,
-      "cached_input_tokens": 164511104,
+      "input_tokens": 111554550,
+      "cached_input_tokens": 110984960,
       "cache_creation_input_tokens": 0,
-      "output_tokens": 495883,
-      "total_tokens": 165959712
+      "output_tokens": 300962,
+      "total_tokens": 111855512
     },
     "099__typed-tree-calculus__type-preservation": {
       "status": "proved",
       "time_s": 2999,
       "turns": 2,
-      "input_tokens": 33844585,
-      "cached_input_tokens": 33656320,
+      "input_tokens": 32798774,
+      "cached_input_tokens": 32645248,
       "cache_creation_input_tokens": 0,
-      "output_tokens": 153998,
-      "total_tokens": 33998583
+      "output_tokens": 119496,
+      "total_tokens": 32918270
     }
   }
 }

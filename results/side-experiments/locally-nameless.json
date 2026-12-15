@@ -66,11 +66,11 @@
       "status": "proved",
       "time_s": 13331,
       "turns": 7,
-      "input_tokens": 343172052,
-      "cached_input_tokens": 341046272,
+      "input_tokens": 154626964,
+      "cached_input_tokens": 153861888,
       "cache_creation_input_tokens": 0,
-      "output_tokens": 1152808,
-      "total_tokens": 344324860
+      "output_tokens": 450733,
+      "total_tokens": 155077697
     },
     "046__refinement-featherweight-java__logical-soundness": {
       "status": "proved",
@@ -96,11 +96,11 @@
       "status": "proved",
       "time_s": 11072,
       "turns": 8,
-      "input_tokens": 249476142,
-      "cached_input_tokens": 247968896,
+      "input_tokens": 65592679,
+      "cached_input_tokens": 65243648,
       "cache_creation_input_tokens": 0,
-      "output_tokens": 2011945,
-      "total_tokens": 251488087
+      "output_tokens": 434180,
+      "total_tokens": 66026859
     },
     "053__fsub-immutability__type-safety": {
       "status": "proved",
