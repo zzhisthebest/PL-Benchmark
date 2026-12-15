@@ -21,5 +21,5 @@ for id in "${ids[@]}"; do
 done
 failed=0
 for pid in "${pids[@]}"; do wait "$pid" || failed=1; done
-echo "结果：$output/results_$tag.json"
+echo "Results: $output/results_$tag.json"
 exit "$failed"

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# 用法：bash running/run_claude.sh sonnet（或 opus）
+# Usage: bash running/run_claude.sh sonnet (or opus)
 set -e
 cd "$(dirname "$0")/.."
 export PYTHONPATH="$PWD/src${PYTHONPATH:+:$PYTHONPATH}"
@@ -10,15 +10,15 @@ if [ "$model" = opus ]; then
 elif [ "$model" = sonnet ]; then
   export PLBENCH_MODEL=claude-sonnet-5-5
 else
-  echo "请选择 sonnet 或 opus"
+  echo "Choose sonnet or opus."
   exit 1
 fi
 export CLAUDE_CODE_EFFORT_LEVEL=high
-# 默认同时跑 10 题，每题最多 18000 秒（5 小时）。
+# By default, run 10 tasks concurrently for up to 18000 seconds (5 hours) each.
 parallel=${2:-10}
 budget=${3:-18000}
 
-# 准备工具，检查沙箱，再登录 Claude 订阅。
+# Set up the tools, check the sandbox and sign in with a Claude subscription.
 source ./setup.sh
 python3 -m plbench.runner --benchmark 006 --check-sandbox
 if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then
@@ -32,7 +32,7 @@ tag="${model}55_cc_high_${budget}s"
 output="benchmarkResults/pl_benchmark/$tag"
 mkdir -p "$output/logs"
 
-# 一道题一个后台进程。并行名额满了，就等有题跑完再开下一题。
+# Start one background process per task. Wait for a free slot at the limit.
 pids=()
 for dir in Benchmarks/rocq/*__*/; do
   while [ "$(jobs -pr | wc -l)" -ge "$parallel" ]; do
@@ -46,7 +46,7 @@ for dir in Benchmarks/rocq/*__*/; do
   pids+=($!)
 done
 
-# 等最后几题也结束。如果有进程异常退出，脚本也返回失败。
+# Wait for every task and report failure if any process failed.
 status=0
 for pid in "${pids[@]}"; do
   wait "$pid" || status=1

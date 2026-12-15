@@ -11,8 +11,8 @@ with its own `card.md`, targets and license notices.
 | [Isabelle/HOL](isabelle/README.md) | 100 | `Task.thy` |
 | [Binding encodings](binding-encodings/README.md) | 20 × 5 | `<encoding>/<case>/input/Task.v` |
 
-The Rocq index lists the [paper and target for each case](rocq/README.md#题目与出处)
-and the [source licenses](rocq/README.md#许可与分发). Keep hidden
+The Rocq index lists the [paper and target for each case](rocq/README.md#tasks-and-sources)
+and the [source licenses](rocq/README.md#licensing-and-redistribution). Keep hidden
 `input/.rocq-deps/` directories when copying projects.
 
 See [running](../running/README.md) for model runs and
