@@ -21,7 +21,7 @@ All original PL-Benchmark content is covered by the [MIT License](LICENSE),
 including code, README files, evaluation instructions and original text in
 task cards (`card.md`). Research artifacts, material adapted from them and
 third-party dependencies retain their applicable upstream terms. See the
-[license index](Benchmarks/rocq/README.md#许可与分发) for all language versions and
+[license index](Benchmarks/rocq/README.md#licensing-and-redistribution) for all language versions and
 the five binding variants.
 
 Case 018 uses the [MIT-licensed TOPLAS 2022 artifact](Benchmarks/rocq/018__iso-recursive-subtyping__amber-completeness/LICENSE.source).

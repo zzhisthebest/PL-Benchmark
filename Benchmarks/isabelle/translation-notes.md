@@ -1,30 +1,89 @@
-# Isabelle/HOL 的可比性记录
+# Comparing Isabelle/HOL and Rocq tasks
 
-- **066**：Rocq 用作用域和 kind 索引限制语法。HOL 版仍使用 de Bruijn 索引，通过显式的作用域与 kind 检查保留这些限制。目标从空上下文出发；规则中的项变量上下文只由逐次扩展产生，因此可以用列表表示。没有加入关于这些检查的辅助定理。
+The [review records](../../results/isabelle-reviews/README.md) describe earlier
+versions. The [constructive requirements](constructive-targets.md) specify the
+ten tasks with code generation checks.
 
-- **089**：类型检查器是可编辑的具名函数。返回 Some T 须证明空环境下可赋类型 T；None 须排除所有类型。题面实际生成并编译该函数的 SML 代码。
+## Decidability and proof difficulty
 
-- **080、081、082、089**：保留 locally nameless 编码：绑定变量用索引，自由名字用自然数原子。原题只要求内置签名的名字满足新鲜性，HOL 版用固定的不同原子代表这些名字；不改动签名内容或绑定深度。
+- **032.** The second goal is the disjunction `algo_sub G A B \/ ~ algo_sub G A B`.
+  In HOL it follows directly from excluded middle and the statement alone requires
+  no executable decision procedure. The first goal, equivalence of two subtyping
+  judgments, still needs a separate proof. Both statements follow the source.
+- **085.** Rocq asks for a propositional proof that a worklist can or cannot reduce
+  and forbids adding excluded middle. HOL includes excluded middle, so the same
+  statement can be proved without analyzing the worklist or constructing a decision
+  algorithm. The statement is unchanged. Report this case separately when comparing
+  proof difficulty.
 
-- **085**：Rocq 的目标是在命题层证明 worklist 可归约或不可归约，原题不允许额外引入排中律。Isabelle/HOL 内建排中律，所以同一形式的结论不再要求分析 worklist 或构造判定算法。题面原样保留；比较证明难度时应单独标注此题。
+The task cards for 032 and 085 require justification from the corresponding
+rules. Direct application of excluded middle alone fails that requirement.
 
-- **031**：两个可执行函数分别返回输出环境和推得的类型；None 的正确性必须排除所有见证。
+## Executable witnesses
 
-- **034**：保留 soundness 和 completeness。另两条判定目标要求实现相对于规则枚举、前提枚举与 intersect 的算法；仅对满足原接口的输入要求其终止并答对，可用 fuel 表达依赖良基前提的递归。
+- **010.** A named Boolean function takes two types and an environment. Its
+  result must agree pointwise with sub and the function must pass code generation.
+- **031.** Two executable functions return an output environment and an inferred
+  type respectively. Each None result must exclude all witnesses.
+- **034.** Soundness and completeness remain separate goals. Two further goals
+  require decision procedures relative to rule enumeration, premise enumeration
+  and intersect. Termination and correctness apply to inputs satisfying the
+  original interface. Fuel can express recursion that relies on well-foundedness.
+- **089.** The type checker is an editable named function. Some T requires a
+  typing derivation at T in the empty environment. None excludes every type.
+  The task generates and compiles SML code for this function.
+- **004.** Submit an instance mapping that passes code generation and prove that
+  the source instance holds exactly when the mapped instance holds. The original
+  Rocq statement has no separate computability predicate. Code generation in HOL
+  checks the effective mapping required by the reduction.
+- **014, 049.** The same requirement applies to reductions from SSTS01 to CD_INH
+  and from LU2SemiU to SysF_TYP respectively.
+- **005, 077.** Case 005 requires derivation conversions in both directions.
+  Case 077 requires a derivation after cut, a proof of validity and the original
+  strict weight bound. Code generation covers only the conversion functions.
+  Typing, logical specifications and correctness proofs need not be executable.
 
-- **024**：会话类型每个分支的载荷与后续协议在 Rocq 中共用同一个有限索引，HOL 用配对列表保留这一点。原题的类型等价与会话类型等价仍是显式余归纳关系；HOL 余数据类型自身也有外延相等。原题允许的排中律与函数外延性不需要另加公理。`If` 的引用集合按原定义只取条件和第一分支；没有擅自把第二分支也计入。
+## Variables, scopes and carriers
 
-- **023**：原题的多分支表达式和类型以 `fin n` 索引，HOL 使用长度对应的列表；注入和消去规则保留索引上界及分支数一致条件。锁的类型仍是余归纳类型，HOL 的余数据类型提供外延相等。原题已经允许排中律和函数外延性，因此两者不是 HOL 版新增的解题手段。
+- **002, 003.** Both retain de Bruijn indices. HOL uses natural numbers and
+  scope predicates for the restrictions expressed by `fin n` and dependent types
+  in Rocq. The typing premises in 003 express evidence carried by source records.
+  The source goal neither compares nor computes with that evidence.
+- **066.** Rocq indexes syntax by scope and kind. HOL retains de Bruijn indices
+  and checks scope and kind explicitly. The goal starts in an empty context.
+  Rules construct term variable contexts by successive extensions, so lists
+  suffice. No auxiliary theorems about these checks were added.
+- **080, 081, 082, 089.** The locally nameless representation uses indices for
+  bound variables and natural-number atoms for free names. The source requires
+  freshness of built-in signature names. HOL fixes distinct atoms for them,
+  preserving the signature contents and binding depths.
+- **064, 065.** A variable retains its binding level and the input at that level.
+  Sets indexed by interface or method represent interface parameters and method
+  inputs. Methods may have different arities. In 065 the type-space carrier is
+  a subset of an arbitrary HOL type with no finiteness or countability assumption.
+- **064.** Solvers choose the positive witness carrier in a type slot. The positive
+  branch supplies a model on that carrier and the negative branch excludes models
+  on arbitrary carriers. Different inputs may use different carrier subsets,
+  operations and relations. Both branches share a decision procedure that passes
+  code generation. The type choice occurs in the submitted theory, outside the
+  HOL proposition. It introduces no existential quantifier over types.
 
-- **032**：第二个目标是命题析取 `algo_sub G A B \/ ~ algo_sub G A B`，在 HOL 中是排中律的直接实例，不要求设计可执行判定算法。第一个目标（两种子类型判断等价）不因排中律而直接成立。两个目标均照录。
+## Branches, sessions and extensionality
 
-- **044、078**：Rocq 的 `fin n -> T` 对应长度为 `n` 的列表；分支访问保留索引上界，模式匹配保留表达式与类型的分支数一致条件。上下文和线程配置仍是有限映射。044 的会话分支用「载荷类型、后续会话」的配对列表，二者不能错长。两题原许可的函数外延性已包含在 HOL 中；078 原许可的经典逻辑也是如此。044 的会话类型外延性由 HOL 余数据类型的相等性提供，无需新增公理。与 Rocq 不同，HOL 对载荷余数据类型也提供外延相等。
-
-- **010**：具名布尔函数接收两个类型和环境；目标要求其结果与 sub 逐输入等价，函数必须通过代码生成。
-
-- **004**：归约要交付可生成代码的实例映射，再证明源实例为真当且仅当映射后的实例为真。Rocq 原声明没有单列可计算性谓词，HOL 的代码生成检查对应的是任务要求的有效归约。
-- **014、049**：同 004，分别从 SSTS01 归约到 CD_INH、从 LU2SemiU 归约到 SysF_TYP。
-- **002、003**：保留 de Bruijn 表示。原题用 `fin n` 和依赖类型限定作用域；HOL 用自然数索引和作用域谓词表达同一限制。003 的 typing 前提表达原记录中携带的 typing 证据；原目标不比较或计算这些证据。
-- **005、077**：005 的输出是两个方向的推导转换；077 要交付 cut 后的推导，证明其有效并且严格满足原权重界。只生成转换函数的代码，不要求 typing、逻辑规格或正确性证明可执行。
-- **064、065**：原题的变量由「所在的绑定层、该层的输入」确定；HOL 也保留这两部分。接口参数和方法输入分别用随接口、方法变化的集合表示，不要求所有方法参数个数相同。065 的类型空间载体是任意 HOL 类型的子集，不假设有限或可数。
-- **064**：见证载体是由解题者填写的类型槽，不再固定为 nat。肯定分支给出所选载体上的模型，否定分支排除任意载体上的模型。不同输入的模型仍可使用不同的 carrier 子集、运算和关系。两个分支共用一个可生成代码的判定程序。类型槽是 HOL 工件级的选择，并非在 HOL 命题中加入一个跨类型的存在量词。
+- **023.** Lists of matching lengths represent expressions and types indexed
+  by `fin n`. Injection and elimination retain index bounds and branch-count
+  constraints. Lock types remain coinductive. HOL codatatypes provide extensional
+  equality. The source already permits excluded middle and functional extensionality.
+- **024.** A list of pairs preserves the shared finite index of each session
+  payload and continuation. Type and session type equivalence remain explicit
+  coinductive relations. HOL codatatypes also have extensional equality.
+  HOL already provides the excluded middle and functional extensionality allowed
+  by the source. As in Rocq, the reference set of `If` includes only the condition
+  and the first branch.
+- **044, 078.** Lists of length n represent `fin n -> T`. Branch access retains
+  index bounds. Pattern matching requires equal branch counts for expressions
+  and types. Contexts and thread configurations remain finite maps. In 044 each
+  branch pairs a payload type with a continuation session so their lengths agree.
+  HOL provides the functional extensionality allowed in both cases and the
+  classical logic permitted in 078. In 044 codatatype equality supplies session
+  extensionality and additionally gives extensional equality for payload codatatypes.

@@ -3,7 +3,7 @@
 Each task carries the terms of its source artifact. PL-Benchmark translated
 definitions and target statements to Isabelle/HOL, adapted notation and theory
 structure, and omitted target proofs. Retain the notices in each directory
-and check the [license index by task number](../rocq/README.md#许可与分发).
+and check the [license index by task number](../rocq/README.md#licensing-and-redistribution).
 
 On Linux, use the Isabelle2025 bundle with its HOL heap, bubblewrap, and a
 local Codex CLI 0.171.0 installation signed into ChatGPT.
@@ -26,3 +26,6 @@ oracles. The verdict is a first pass for manual review.
 Constructive tasks still accept implementations in their marked slots.
 See [translation notes](translation-notes.md) for proof-difficulty differences
 such as the excluded-middle cases 032 and 085.
+The [constructive task specifications](constructive-targets.md) describe the ten
+code-generation checks. The [review records](../../results/isabelle-reviews/README.md)
+document three rounds of comparisons with Rocq.

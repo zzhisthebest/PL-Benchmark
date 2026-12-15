@@ -69,5 +69,5 @@ queue Benchmarks/binding-encodings/named "$results/pl_benchmark_binding_encoding
 
 status=0
 for pid in "${pids[@]}"; do wait "$pid" || status=1; done
-if [[ "$mode" == run ]]; then echo "结果目录：$results"; fi
+if [[ "$mode" == run ]]; then echo "Results directory: $results"; fi
 exit "$status"

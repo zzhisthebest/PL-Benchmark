@@ -1,25 +1,51 @@
-# 10 道构造题如何对齐 Rocq
+# Constructive requirements for ten Isabelle tasks
 
-Rocq 依据为同编号正式题面。只修改 Isabelle。032、085 不在本轮范围内。
+The [Rocq tasks](../rocq/) with matching IDs define the reference problems.
+This work changed only Isabelle. Cases 032 and 085 fall outside this group.
+See the [translation notes](translation-notes.md) for their proof requirements.
 
-| 题号 | 解题者交付什么 | 形式化检查什么 |
+| Case | Implementation to submit | Property to prove |
 |---|---|---|
-| 004 | H10C 约束列表到 System F 环境与类型的映射 | 约束可满足，当且仅当输出可居留 |
-| 014 | 半 Thue 改写系统到交类型居留问题的映射 | SSTS01 成立，当且仅当输出可居留 |
-| 049 | 半合一实例到纯 lambda 项的映射 | 两个约束可共同求解，当且仅当输出项可赋类型 |
-| 010 | 子类型布尔判定器 | 对任意两个类型和环境，结果等价于原子类型关系 |
-| 031 | 子类型求解器、类型推断器 | 返回的环境或类型必须有效；返回 None 必须排除全部见证 |
-| 034 | 相对于给定枚举和 intersect 的两个判定器 | 满足原接口时，每个输入最终能得到答案，任何返回的答案都正确；健全性、完备性目标未动 |
-| 089 | 闭项类型检查器 | 返回的类型必须能赋给输入项；返回 None 必须证明没有这样的类型 |
-| 005 | BCD 推导与空列表 sequent 推导间的两个转换 | 输入推导有效时，输出是相同两个公式之间的有效推导 |
-| 077 | 从原来的两个推导计算 cut 后的推导 | 在原有前提下，同一输出既是目标推导，又严格满足原权重界 |
-| 064 | 程序有效性判定器，并自选肯定见证的载体类型 | 对良构程序必须给出答案。接受要有模型；拒绝必须排除任意载体上的模型 |
+| 004 | Map an H10C constraint list to a System F environment and type. | The constraints are satisfiable exactly when the output type is inhabited in that environment. |
+| 014 | Map a semi-Thue rewriting system to an intersection type inhabitation instance. | SSTS01 holds exactly when the output is inhabited. |
+| 049 | Map a semi-unification instance to a pure lambda term. | The two constraints have a joint solution exactly when the output term is typable. |
+| 010 | Implement a Boolean subtyping test. | For every environment and pair of types, the result agrees with the source subtyping relation. |
+| 031 | Implement a subtyping solver and a type inference function. | Returned environments and types must be valid. None must rule out every witness. |
+| 034 | Implement two decision procedures relative to the supplied enumerations and intersect. | Under the original interface conditions every input eventually receives an answer and every answer is correct. The soundness and completeness goals remain unchanged. |
+| 089 | Implement a type checker for closed terms. | The input must have the returned type. None must rule out all assignable types. |
+| 005 | Convert between BCD derivations and sequent derivations with an empty axiom list in both directions. | Each valid input yields a valid derivation between the same two formulas. |
+| 077 | Compute a derivation after cut from the two original derivations. | Under the original premises the same output must derive the target and satisfy the strict weight bound. |
+| 064 | Decide program validity and choose the carrier type for positive witnesses. | Every well-formed program must receive an answer. Acceptance requires a model. Rejection must rule out models on every carrier. |
 
-各题要求实现具名函数。占位函数只为题面加载；最终应替换其实现并证明正确性。题面使用 Isabelle 的 `export_code … checking SML` 编译这些函数，不要求规格或正确性证明也可执行。归约题的 Rocq 声明没有单独的“可计算”谓词；这里用可导出的映射对应构造性任务，而不是增加复杂度或时间界。
+Replace the named placeholder functions and prove their correctness. The placeholders
+allow the starter theories to load. Isabelle's `export_code … checking SML` compiles
+the functions. Specifications and correctness proofs need not be executable.
+The Rocq reduction statements have no separate computability predicate. Exportable
+mappings express the constructive requirement without imposing a time or complexity bound.
 
-034、064 使用 fuel 的原因是：Rocq 证明只针对满足前提的接口或良构输入。HOL 不能反过来要求算法在非法接口上也终止。求解者可以实现有界步骤，再证明合法输入上存在足够的 fuel；直接实现了总算法也可以忽略 fuel 并返回 Some。
+## Fuel in 034 and 064
 
-064 的肯定见证采用**由解题者填写的类型槽**，而非命题内量化类型。槽内的 unit 是可替换的占位，不是要求证明所有程序都有单元素模型。每个程序的模型、载体子集和运算仍可不同。拒绝分支中的载体是独立的任意类型，不是这个槽。实测把槽换成含 nat set 的不可数类型仍能构建；不使用可数模型假设。这与 Rocq 的依赖类型写法不同：提交时需要明确给肯定见证选用哪种 HOL 类型表示。
-### 对照测试
+The Rocq proofs cover only interfaces satisfying the premises or well-formed inputs.
+Requiring termination on invalid interfaces in HOL would strengthen the task.
+Solvers may implement bounded steps and prove that sufficient fuel exists for
+valid inputs. A total implementation can ignore fuel and return Some.
 
-在临时题面中，分别把 004、014、049 的映射写成按源问题真值选择输出，把 010、034 的判定器直接写成原判断，把 031、089 的输出和 005、077 的输出推导交给经典选择。这 9 个构建均在生成代码时失败，而不是因为定理改名或语法不对。不同于这些负例，064 改用不可数的肯定见证载体可以构建。以上测试验证的是题面及其交付规则，不是完整参考解。
+## Witness types in 064
+
+Solvers fill in a **type slot** for positive witnesses. The initial `unit` is
+replaceable. Models may use different carrier subsets and operations for different
+programs. The negative branch quantifies over an independent arbitrary carrier.
+A build with an uncountable carrier containing `nat set` succeeded. There is no
+countable-model assumption. Where Rocq uses dependent types, a HOL submission
+must explicitly select the type representing its positive witnesses.
+
+## Checks on alternative implementations
+
+In separate copies of the tasks, we tested mappings for 004, 014 and 049 that
+selected outputs by the truth of the source problem. For 010 and 034 we used
+the original judgments directly as decision functions. For 031 and 089 we
+selected outputs by classical choice and for 005 and 077 we selected derivations
+the same way. All nine builds reached code generation and failed there, with
+valid syntax and unchanged theorem names. Case 064 built successfully with
+an uncountable positive carrier. These experiments tested the task interfaces
+and submission requirements. They left the full solutions open.

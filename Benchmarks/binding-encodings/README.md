@@ -1,79 +1,311 @@
-# 变量绑定编码实验
+# Variable binding experiments
 
-各版本沿用对应编号的上游许可。PL-Benchmark 改写了变量表示、绑定与替换操作及相关声明。分发时保留题目目录中的许可文件和随附依赖的 `third-party/` 材料，具体见[许可与分发说明](../rocq/README.md#许可与分发)。
+Each variant retains the upstream license for its case. PL-Benchmark adapted
+variable representations, binding and substitution operations, and the related
+declarations. Redistribute each task with its license files and the `third-party/`
+materials for bundled dependencies. See [licensing and redistribution](../rocq/README.md#licensing-and-redistribution).
 
-同一编号在五个目录中对应同一道原题。006、009、012、015、019、027、028、046、047、049、053、054、060、061、070、071、073、081、084、099 五版齐全。100 个项目都在禁用网络的环境中从独立副本编译通过；任务卡与正式版一致。
+The five directories use the same IDs for variants of each original task.
+All five encodings are available for 006, 009, 012, 015, 019, 027, 028, 046,
+047, 049, 053, 054, 060, 061, 070, 071, 073, 081, 084 and 099. All 100 projects
+built in separate copies with networking disabled. Their task cards match the
+reference versions. Run the external checks below from the repository root.
 
-070、071 的 named 与 nominal 版均推导了项形参与依赖函数类型形参不同名的恒等函数。070 额外检查公开 case 与秘密 case 的一步归约，以及秘密布尔值不可区分但并非 α 等价；071 直接验证一个分支归约的可达性，并排除其初态卡住。
+## 006
 
-070、071 的 HOAS 版用 `bind (fun x => ...)` 构造绑定体，用 `run` 实例化。两版都推导了恒等函数的类型、公开和秘密 case 的一步执行、全局 OADT 类型体的应用，并检查了同名的局部变量与全局名称不会混淆。题面外另在 Rocq 中逐构造证明：两种语法可双向还原，一切深度与实参上的实例化都等同原版 opening（包括不进入封装的秘密值）。070 额外核实：用新鲜名字打开两个体来比较，等价于原题直接比较绑定体。两题的目标和公理卡片均未改。
+Tests compare recursive identity types and reject dangling variables. The pure
+de Bruijn variant looks up variables by context position and retains the atom
+set returned by the original algorithm. A test covers a recursive body referring
+to an outer variable in negative mode. The named and nominal variants also
+compare types whose binders have different names.
 
-081 五版都推导了带标注和擦除标注后的恒等函数类型，只换项变量的编码；转换证据变量仍沿用原题的名字和局部索引。named 和 nominal 版的项、转换证据以及上下文按 α 等价比较。题面外的 `python tests/binding-encodings/081/check_representation.py` 核对它们的往返转换和擦除；`python tests/binding-encodings/081/check_hoas.py` 对照原题核对 HOAS 版的规则，并测试项开绑定和证据开绑定不会互相影响。两个目标保留原来的全部子命题。
+## 009
 
-084 五版均保留检查、推断的可靠性与完备性，并实际推导了多态恒等函数。纯 de Bruijn 版测试了未知类型的解如何跨两个绑定层级传播。named 和 nominal 版验证：未知类型不能引用后来引入的自由类型变量，但同名的绑定出现不会触发这个限制。题面外的 `python tests/binding-encodings/084/check_representation.py` 直接加载正式原题，验证这两版的工作表往返和 α 等价。`python tests/binding-encodings/084/check_hoas.py` 对照原题核查全部规则和四个目标，分别离线构建公开题面与审计副本；Rocq 验证类型抽象的程序和标注共享一个绑定、嵌套量词保留外层变量，以及原题的工作表顺序限制仍然生效。
+Only type variables change. All five variants derive a type application step
+in which the substituted type appears in an ordinary function parameter's
+annotation. Pure de Bruijn tests cover shifting across an inner type abstraction,
+looking up a term variable's annotation across a type binder, and preserving
+labels and outer variables when unfolding recursive types. The named variant
+uses name maps and the nominal variant swaps atoms to avoid capture. A test
+uses the same name for a recursive binder, a free argument and a label and
+checks that renaming affects only the bound occurrences.
 
-054 五版均测试了拆对的归约顺序。named 和 nominal 另测了拆对只绑定分支体、不绑定结果类型标注，以及代入同名自由变量时不会捕获它。纯 de Bruijn 和 HOAS 还测了结果类型同时引用两个分量及外层变量，并推导了恒等函数的类型。HOAS 在 β 接口中用不含自由变量的单位类型实例化绑定体，以取得它原有的自由变量集合；named 和 nominal 则从绑定体的自由变量集合中去掉形参。三版均测试了外层变量仍可见。任务卡与原题相同。
+The higher-order abstract syntax (HOAS) variant represents the bodies of
+universal types, recursive types and type abstractions with Rocq functions.
+Public interface tests derive a polymorphic application step and a recursive
+subtyping judgment involving labeled unfolding. They exclude functions that
+branch on argument syntax. The external check
+`python tests/binding-encodings/009/check_hoas.py` compares judgment rules
+and the axiom list on the card. Its Rocq proofs establish round trips for all
+original types and expressions and agreement of the three opening operations
+at every depth for every argument.
 
-073 五版均用两个不同的秘密布尔输入构造不可区分关系、两份类型推导和两条归约序列。named 和 nominal 用 α 等价表达原版的语法相等；测试确认对布尔字面量它就是普通相等。另测恒等函数的形参改名，以及把自由变量代入依赖函数类型时，内层同名形参不会捕获它。HOAS 的 λ、Π、Σ 都接收 Rocq 函数；规则里的实例化就是函数应用。每个原始语法体都给出一个合法函数，内部证明了重建后得到原体；反向测试排除了检查实参是否为 true 再返回不同构造子的函数。目标定理与正式版逐字相同。
+## 012
 
-019 五版都逐步推导了弱拆对：先代入第一分量，再把第二分量作为参数传给所得函数。HOAS 测试用第一分量作该函数的类型标注，让它返回第二分量，并排除按实参形状分支的元语言函数。named 与 nominal 另测了依赖函数类型代入后的三个位置：定义域与体中的自由出现保持自由，体中的绑定出现随形参改名。保持和进展两个目标声明与原题逐字相同。
+Only term variables introduced by λ and fixpoint change. Type variables,
+merges, type-directed application and the multistep safety goal stay fixed.
+All variants derive one step of annotated identity application and test open
+substitution across a type abstraction under fixpoint. Named and nominal tests
+check that merge consistency treats functions differing only in parameter
+names as the same program.
 
-046 的纯 de Bruijn 版按位置区分精化谓词的结果、方法参数和接收者，类名、字段名和方法名仍是原来的名字。测试覆盖开放环境中的类型判断、方法执行和父类构造器传参；原版的外部测试另证明类表中的方法体、字段类型和方法返回类型的作用域界限由原有类型前提保证。
+HOAS tests cover annotated application, substitution of a fixpoint into itself
+and consistency of two annotated functions differing only in parameter names.
+`python tests/binding-encodings/012/check_hoas.py` compares all judgment rules
+with the reference. The Rocq checks prove round trips for arbitrary expressions
+and binder bodies and agreement of three opening operations at arbitrary depth,
+including decrementing outer indices when a binder opens.
 
-046 的 named 和 nominal 版用显式名字绑定 `let` 变量和精化结果。两版均已接入类型规则、求值规则、类表条件和目标定理。外部测试推导了一次完整的 `let` 归约、给定方法体的一次调用、开放环境中的类型判断，以及一个布尔精化谓词的蕴含。运行 `python tests/binding-encodings/046/check_named_kernel.py` 可另行对照正式原题，验证任意原版表达式和精化类型都能往返转换，并检查结果变量、参数和接收者的代入。
+## 015
 
-046 的 HOAS 版让 `let`、精化谓词、方法体和方法类型用 Rocq 函数构造绑定体。公开测试实际推导了 `let` 归约、开放环境中的类型判断和方法调用，并验证方法参数与接收者不会换位。`python tests/binding-encodings/046/check_hoas.py` 离线检查原题与新版的规则、类表假设和目标声明，并在 Rocq 中验证任意原始绑定体均可表示、实例化等同原题的代入（包括原题允许的开放实参）。后者的审计证明不随题提供。
+The reference uses finite indices throughout the context. The locally nameless
+version draws root variables from a finite set of names. Under a binder,
+`None` denotes the nearest binding and `Some` preserves outer occurrences.
+Both versions derive a strong reduction step inside a λ body and a two-variable
+pair elimination that leaves an outer variable free.
 
-070、071 共用局部变量编码，全局名称、可见性和操作语义规则保持原样。070 的测试证明两个不同秘密布尔值经同一分支各走恰好一步，结果不可区分；071 的测试构造分支归约并排除起点卡住。纯 de Bruijn 版还检查了分支中的依赖类型同时引用外部变量和刚绑定的载荷时两者不会混淆。
+The named variant updates a variable map by lexical scope. The nominal variant
+swaps names to choose fresh representatives. Both preserve reduction under λ.
+Renaming `λx.x` to `λy.y` alone is no reduction. External checks cover simultaneous
+substitution, shadowing, capture and variable order during pair elimination.
+`python tests/binding-encodings/015/check_scoped_coverage.py` checks recovery of
+any original program after conversion to either representation.
 
-060 仍要求两个方向的对应、两个标注见证和两条擦除等式。纯 de Bruijn 版另保留了“自由但不在类型环境中”的槽位，不把局部闭合误写成可赋型。测试构造了带标注的开放变量见证，检查了依赖函数类型中的实例化与擦除。纯 de Bruijn 测试通过。原生版的同一测试可以编译，但其见证经原定义依赖 TLC 的 `fun_ext_dep`；正式卡片写的是 `func_ext_dep`，在随题 TLC 中查不到此名称。卡片保持原样，未放宽验收。
+HOAS bodies are Rocq functions of one or two values. Typing and strong reduction
+inside a body open it with fresh variables. Application and pair elimination
+substitute actual arguments. Tests derive a strong step under λ, check component
+order and rule out capture of outer variables. The external check
+`python tests/binding-encodings/015/check_hoas.py` compiles the original rules and
+converts typing derivations, basic reductions and strong reductions in both
+directions in any finite open context. Strong normalization remains a task goal.
 
-060 的 named 与 nominal 版保留同一组归约、统一判断和双向判断规则；原题的擦除等式在具名语法上按 α 等价比较。两版均测试了开放变量的标注见证和真实 β 步，并检查擦除后依赖函数类型的形参不捕获实参。named 实例化使用遮蔽映射，nominal 实例化使用原子交换；另测同名遮蔽不作用于形参的类型标注。
+## 019
 
-060 的 HOAS 版用 Rocq 函数表示 λ 和依赖函数类型的绑定体。实测了恒等函数的 β 步、依赖类型体实例化和开放变量的标注见证，排除了按实参形状分支的函数。另在不随题提供的测试中证明：对任意输入，包括含悬空索引的输入，新版擦除与原题的逐构造擦除给出完全相同的结果。两个目标声明与原题逐字相同。
+All variants derive weak pair elimination step by step. They substitute the
+first component and pass the second to the resulting function. The HOAS test
+uses the first component as that function's type annotation and returns the
+second. It excludes meta-level functions branching on argument shape. Named
+and nominal tests check three positions after substitution into a dependent
+function type. Free occurrences in the domain and body stay free. Bound
+occurrences in the body follow parameter renaming. The preservation and
+progress statements match the reference verbatim.
 
-012 只换 λ 和 fixpoint 引入的项变量，保留类型变量、合并、类型驱动的应用以及原多步安全目标。五版均实际推导了带标注的恒等函数应用一步归约，并测试 fixpoint 下跨过类型抽象的开放代入。named 和 nominal 版还检查了合并的一致性规则不会把只改变形参名的函数当成不同程序。
+## 027 and 028
 
-012 的 HOAS 版验证了带标注的函数应用、fixpoint 代入自身，以及只改形参名时两个带标注函数的一致性。题面外的 `python tests/binding-encodings/012/check_hoas.py` 对照正式原题的全部判断规则，并在 Rocq 中证明：任意原表达式和绑定体都可以往返转换，三种 opening 在任意深度都保留原行为，包括打开绑定时将外层索引减一。
+All five variants retain explicit substitutions in the object language.
+The locally nameless variant names external variables and uses indices inside
+function and eliminator bodies. HOAS represents program and normal form bodies
+by Rocq functions. Tests distinguish readback of constant and identity functions
+and check explicit weakening and extension, argument order in the recursive
+branch and the three scopes of equality elimination. Case 027 requires the
+same syntactic normal form. In 028 converting the normal form back to a program
+must yield a term definitionally equal to the input.
+`python tests/binding-encodings/027/check_hoas.py` compares both variants
+against their respective references offline, outside the tasks.
 
-009 只改变类型变量。五版均实际推导了类型应用归约：代入的类型出现在普通函数参数的标注上。纯 de Bruijn 版另测了跨内层类型抽象时的移位、跨类型绑定查询项变量的标注，以及递归类型展开时标签和外层变量均保持原义。named 与 nominal 版分别用名字映射和原子交换避免捕获；专门用同一个名字同时作递归绑定名、自由实参和标签，测试改名只作用于应当绑定的出现。
+Named versions look up the nearest lexical binding and remove one binding
+when entering the body of an explicit weakening. Readback chooses fresh names
+from the output context, making the result independent of input parameter names.
+Both cases test shadowing, eliminator scopes, α-renaming, β-equality and
+concrete instances of the targets. The targets remain open.
 
-009 的 HOAS 版用 Rocq 函数构造全称类型、递归类型及类型抽象的绑定体。公开接口的测试推导了多态应用归约和一个包含带标签展开的递归子类型判断，并排除了按实参形状分支的函数。题面外的 `python tests/binding-encodings/009/check_hoas.py` 核对判断规则及公理卡片，并在 Rocq 中证明：所有原类型和表达式都能往返转换，在任意深度、任意实参上，三类 opening 与正式原题一致。
+Nominal versions compare bodies with finite atom swaps. At each binding
+level both parameters swap with the same fresh atom. Explicit weakening
+restores the previous permutation. Tests allow differently named identity
+functions to share a normal form while distinguishing a free variable from
+a parameter with the same name.
 
-047 保留同一开放程序分别接收两个高密级输入的设定。locally nameless 版用名字标识外部输入，用索引表示 λ、let、分支和 unpack 引入的局部变量；标签、类型和存储位置没有改。两版都用同一个开放程序实际推导了代入任意布尔输入后的一步执行，并测试了 case 和类型抽象的绑定范围。
+## 046
 
-047 的 HOAS 版让同一个绑定体接收两份秘密输入。测试覆盖 λ、case 的遮蔽、开放实参的移位和类型抽象；不能把按实参语法形状分支的 Rocq 函数当成程序。题面外的 `python tests/binding-encodings/047/check_hoas.py` 重新编译正式原题的规则，验证两版的类型推导、一步归约和任意有限执行双向对应，并在 Rocq 中证明两版完整目标命题等价；题面本身不含该等价证明或目标的证明。
+Pure de Bruijn indices distinguish refinement results, method parameters
+and receivers by position. Classes, fields and methods retain their names.
+Tests cover open typing, method execution and arguments to superclass
+constructors. External proofs for the reference derive scope bounds for
+method bodies, field types and method return types in the class table from
+the existing typing premises.
 
-047 的 named 和 nominal 版也推导了这一执行步骤，另测了自由变量捕获与同名遮蔽。named 版进入绑定体时更新名字映射，nominal 版对绑定原子和新鲜原子做交换。返回值按 α 等价比较；单独验证了对布尔值这恰好是原题的相等，并不会把 true 和 false 视为相同。
+The named and nominal variants bind `let` variables and refinement results
+explicitly in typing, evaluation, class table conditions and target theorems.
+External tests derive a complete `let` reduction, a call with a given method body,
+an open typing judgment and an implication between Boolean refinement predicates.
+`python tests/binding-encodings/046/check_named_kernel.py` checks round trips
+for arbitrary reference expressions and refinement types and checks substitution
+for results, parameters and receivers.
 
-015 的原版用有限索引标记整个上下文；locally nameless 版的根变量是有限名字集合的成员，进入绑定体时用 `None` 表示最近的绑定，`Some` 保留外层出现。两版都实际推导了 λ 体内部的一步强归约，以及双变量拆对后外部变量不被捕获的例子。
+HOAS uses Rocq functions for `let` bodies, refinement predicates, method bodies
+and method types. Public tests derive a `let` reduction, open typing and a method
+call and check the order of the parameter and receiver.
+`python tests/binding-encodings/046/check_hoas.py` compares rules, class table
+assumptions and target statements offline. Separate Rocq proofs establish that
+every original body is representable and instantiation agrees with the original
+substitution, including for open arguments allowed by the reference. These
+proofs stay outside the task.
 
-015 的 named 版按词法作用域更新变量映射；nominal 版通过交换名字选取新鲜代表。两版都保留原题在 λ 体内归约的规则；只把 `λx.x` 改名为 `λy.y` 不构成归约。题面外的检查覆盖同时代入、遮蔽、捕获和拆对时的变量顺序；运行 `python tests/binding-encodings/015/check_scoped_coverage.py` 可核验任意原版程序转成这两种表示后，都能还原为原程序。
+## 047
 
-015 的 HOAS 版用接收一个或两个实际值的 Rocq 函数表示绑定体。类型检查和绑定体内的强归约都用新鲜变量打开；应用或拆对时才代入实参。测试推导了 λ 体内的一步强归约，验证了拆对时两个分量的次序以及外部变量不被捕获。题面外的 `python tests/binding-encodings/015/check_hoas.py` 直接编译正式原题的规则，在任意有限开放上下文中双向转换原版与新版的类型推导、基本归约和强归约；没有给出强正规化的证明。
+The same open program receives two high-security inputs in separate runs.
+The locally nameless variant names external inputs and indexes local variables
+bound by λ, let, branches and unpack. Labels, types and storage locations
+remain unchanged. Both the reference and this variant derive one execution
+step after substituting an arbitrary Boolean input into the same open program
+and test the scopes of case and type abstraction.
 
-053、061 仅改 λ 和 let 的项绑定。五版都测了记录字段中的变量、字段标签不变和开放程序的 β 归约。HOAS 另测了类型代入穿过项绑定器：标注改变，但项形参不变；061 还实际推导了在 λ 体内给形参加一层 seal 的结构性比较。纯 de Bruijn 版按项变量的上下文位置查找，类型绑定不占项变量的位置。061 的无类型反向模拟允许开放程序，加封关系本身没有新增作用域前提；悬空索引仍可参与原有的结构性加封比较。
+The HOAS variant applies the same body to both secret inputs. Tests cover
+shadowing under λ and case, shifting open arguments and type abstraction.
+Rocq functions that branch on argument syntax cannot serve as programs.
+`python tests/binding-encodings/047/check_hoas.py` recompiles the reference
+rules and checks two-way correspondence for typing derivations, one-step
+reduction and arbitrary finite executions. A Rocq proof establishes equivalence
+of the complete target propositions. The task supplies neither that proof nor
+a proof of the target.
 
-006 检查递归恒等类型的比较以及对悬空变量的拒绝。纯 de Bruijn 版通过上下文位置查变量，同时保留原算法输出的原子集合；测试覆盖递归体引用外层变量且该变量出现在负模式的情形。两种具名版另检查绑定名不同时仍能比较。
+The named and nominal versions derive the same step and test capture and
+shadowing. Under a binder the named version updates a map and the nominal
+version swaps the bound atom with a fresh one. Results are compared up to
+α-equivalence. For Booleans a separate check shows that this coincides with
+the original equality and distinguishes true from false.
 
-027、028 的五种版本都保留对象语言里的显式替换。locally nameless 版的外部上下文用名字，进入函数、消去规则的绑定体后用索引；HOAS 版用 Rocq 函数表示程序和范式的绑定体。测试检查了常函数与恒等函数的读回区别、显式弱化和扩展、递归分支的两个参数顺序，以及等式消去的三层作用域。027 仍要求同一个语法范式；028 仍要求这个范式转回程序后与输入定义相等。用 `python tests/binding-encodings/027/check_hoas.py` 分别对照原题并离线验收；测试不随题提供。
+## 049
 
-027、028 的 named 版按最近的词法绑定查找名字；进入显式弱化的主体时弹出一层绑定。范式读回按输出上下文选新鲜名字，输入形参的拼写不会改变输出。两版分别验证了同名遮蔽、消去规则的绑定范围、α 改名、β 等式和各自目标的具体实例；没有提供目标证明。
+The semi-unification problem, pure λ terms and many-one reduction goal stay
+fixed. Only polymorphic types, generalization and instantiation in Curry-style
+System F change. Tests cover the polymorphic identity, environments with free
+type variables and instantiation across an inner quantifier. The tests in
+`tests/binding-encodings/049/` are withheld from the solving model.
 
-027、028 的 nominal 版用有限原子交换比较绑定体。每进入一层绑定就把两边的形参分别交换到同一新鲜原子；遇到显式弱化则恢复上一层的置换。测试既允许两个不同名字的恒等函数得到相同范式，也拒绝把自由变量和同名形参混为一谈。
+## 053 and 061
 
-049 保留半统一问题、纯 λ 项和多一归约目标，仅改变 Curry 风格 System F 的多态类型及其泛化、实例化。测试检查多态恒等函数、含自由类型变量的环境，以及穿过内层量词的实例化。测试位于 `tests/binding-encodings/049/`，不提供给答题模型。
+Only term binding in λ and let changes. All five variants test variables in
+record fields, preservation of field labels and β-reduction of open programs.
+HOAS also tests type substitution across term binders. The annotation changes
+and the term parameter stays fixed. Case 061 derives a structural comparison
+that adds a seal around the parameter inside λ. Pure de Bruijn lookup counts
+only term bindings. Untyped backward simulation in 061 permits open programs.
+The sealing relation retains its original premises so dangling indices can
+participate in structural sealing comparisons.
 
-## 099：树演算的类型保持
+## 054
 
-五个目录各包含正式版 099 的一个独立 Rocq 项目。099 的程序树没有绑定器；改变的是类型量词。程序语法、一步归约、类型判断的三个构造子、目标定理和任务卡不变。原题只允许使用空公理集，五版沿用同一限制。
+All variants test pair elimination order. Named and nominal tests check that
+elimination binds only the branch body, leaves the result type annotation
+outside its scope and avoids capturing a substituted free variable with the
+same name. Pure de Bruijn and HOAS tests cover a result type referring to both
+components and an outer variable. Both derive the identity function's type.
+To recover a body's free variables the HOAS β interface instantiates it with
+the closed unit type. Named and nominal versions remove parameters from the
+body's free variables. All three check visibility of outer variables. The task
+card matches the original.
 
-| 目录 | 量词怎么表示 |
+## 060
+
+The goals retain both directions of correspondence, two annotation witnesses
+and two erasure equations. Pure de Bruijn syntax also admits free slots outside
+the typing environment to distinguish local closure from typability. Tests
+construct an annotated open-variable witness and check instantiation and
+erasure of dependent function types. The pure de Bruijn test passed. The
+reference test compiled, but its witness depends through the original definitions
+on TLC's `fun_ext_dep`. The reference card lists `func_ext_dep`, which the bundled
+TLC lacks. Both the card and acceptance criteria stayed unchanged.
+
+The named and nominal variants retain the reduction, unified judgment and
+bidirectional rules. They compare the original erasure equations up to
+α-equivalence on named syntax. Both test annotation witnesses for open variables,
+an actual β-step and capture avoidance by dependent function parameters after
+erasure. Named instantiation uses a shadowing map and nominal instantiation
+swaps atoms. Tests check that shadowing leaves the parameter's own type
+annotation outside its scope.
+
+HOAS represents λ and dependent function bodies as Rocq functions. Tests
+cover an identity β-step, dependent type instantiation and an annotation
+witness for an open variable. They exclude functions branching on argument
+shape. An external proof establishes exact agreement with the original
+constructor-by-constructor erasure for arbitrary inputs, including dangling
+indices. Both target statements match the reference verbatim.
+
+## 070 and 071
+
+Both cases share the encoding of local variables and preserve global names,
+visibility and operational rules. Tests in 070 show that two different secret
+Booleans each take exactly one step through the same branch and produce
+indistinguishable results. Tests in 071 construct a branch reduction and
+exclude a stuck initial state. Pure de Bruijn tests distinguish an outer variable
+from a newly bound payload when a dependent branch type refers to both.
+
+Named and nominal variants derive an identity function whose term parameter
+and dependent function type parameter have different names. Case 070 also
+checks public and secret case steps and shows that secret Booleans can be
+indistinguishable while remaining distinct under α-equivalence. Case 071
+verifies reachability of a branch reduction and excludes a stuck initial state.
+
+HOAS constructs bodies with `bind (fun x => ...)` and instantiates them with
+`run`. Both variants derive identity typing, public and secret case steps
+and application of a global OADT type body. They distinguish local and global
+names with identical spellings. External Rocq proofs by constructor establish
+round trips between the syntaxes and agreement of instantiation with the
+original opening at every depth and argument, including the rule that leaves
+sealed secret values untouched. In 070 comparison after opening two bodies
+with a fresh name is equivalent to the original direct comparison of bodies.
+Both cases retain their original targets and axiom lists.
+
+## 073
+
+All five variants construct an indistinguishability relation, two typing
+derivations and two reduction sequences for distinct secret Boolean inputs.
+The named and nominal variants use α-equivalence for the original syntactic
+equality and check that it coincides with ordinary equality on Boolean literals.
+Tests cover renaming an identity parameter and substituting a free variable
+into a dependent function type without capture by a like-named inner parameter.
+
+HOAS λ, Π and Σ accept Rocq functions and instantiate them by application.
+Each original syntactic body gives an admissible function. An internal proof
+shows that reconstruction recovers the body. A negative test excludes functions
+that inspect whether the argument is true and choose different constructors.
+The target theorem matches the reference verbatim.
+
+## 081
+
+All variants derive types for the annotated and erased identity functions.
+Only term variable encoding changes. Coercion variables keep their original
+names and local indices. Named and nominal variants compare terms, coercions
+and contexts up to α-equivalence. The external check
+`python tests/binding-encodings/081/check_representation.py` verifies round
+trips and erasure. `python tests/binding-encodings/081/check_hoas.py` compares
+HOAS rules with the original and tests independence of term and coercion
+opening. Both targets retain all original subpropositions.
+
+## 084
+
+All variants preserve soundness and completeness for checking and inference
+and derive the polymorphic identity. Pure de Bruijn tests propagate a solution
+for an unknown type across two binding levels. Named and nominal tests exclude
+references to later free type variables in solutions while admitting bound
+occurrences of the same name.
+
+`python tests/binding-encodings/084/check_representation.py` loads the reference
+and verifies worklist round trips and α-equivalence for these two variants.
+`python tests/binding-encodings/084/check_hoas.py` compares all rules and four
+goals with the original and builds the public project and audit copy separately
+offline. Rocq checks that a type abstraction shares one binder between the
+program and its annotation, that nested quantifiers preserve outer variables
+and that the original worklist ordering restriction still applies.
+
+## 099. Type preservation for tree calculus
+
+Each directory contains an independent Rocq project for 099. Program trees
+have no binders, so the variants change type quantification. Program syntax,
+one-step reduction, the three typing constructors, target theorem and card
+stay fixed. All five retain the empty set of allowed additional axioms.
+
+| Directory | Quantifier representation |
 |---|---|
-| `de-bruijn` | 正式版原样复制。变量是相对于当前位置的编号，跨量词需要移位。 |
-| `locally-nameless` | 自由变量是名字；量词体中的 `None` 是最近的绑定变量，`Some None` 是外一层的绑定变量。 |
-| `named` | 量词显式写名字。比较类型时按两侧的绑定栈识别 α 等价，代入时显式改名以避免捕获。 |
-| `nominal` | 量词也写名字，但 α 等价和代入用交换原子及新鲜性定义，不转成编号。 |
-| `hoas` | 量词接收 Rocq 函数 `dtype -> dtype`；实例化直接使用函数应用。在执行量词体的规则中，`Body` 只允许真正的语法上下文，不能对实参做模式匹配。采用封装的深嵌入实现（Hybrid 风格），底层构造子不可在题解中调用；公开接口中的性质均有 Rocq 证明。 |
+| `de-bruijn` | An unchanged copy of the reference. Relative variable indices shift across quantifiers. |
+| `locally-nameless` | Free variables have names. In a quantified body `None` denotes the nearest binder and `Some None` the next outer binder. |
+| `named` | Quantifiers carry names. Type comparison tracks each side's enclosing binders for α-equivalence. Substitution renames explicitly to avoid capture. |
+| `nominal` | Quantifiers carry names. Atom swaps and freshness define α-equivalence and substitution directly on names. |
+| `hoas` | Quantifiers take a Rocq function `dtype -> dtype` and instantiate by application. Rules executing bodies require `Body` to admit only syntactic contexts and exclude pattern matching on the argument. A sealed Hybrid-style deep embedding hides the underlying constructors from solutions. Rocq proofs establish the public interface properties. |
 
-验收脚本在仓库的 `tests/binding-encodings/099/check.py`。它在临时副本中检查五份题面、避免变量捕获、逆变位置和带自由类型变量的 `sub_tree` 实例；另外检查 HOAS 排除非法函数。测试和答案都不放进题面。不把通过这些检查当作五个版本已证明等价，或 preservation 已经证明。
+`tests/binding-encodings/099/check.py` checks all five tasks in temporary copies.
+It tests capture avoidance, contravariant positions and instances of `sub_tree`
+with free type variables. It also checks that HOAS excludes inadmissible functions.
+Tests and answers stay outside the tasks. These checks leave equivalence of
+the five variants and the preservation theorem open.
