@@ -1,5 +1,10 @@
 # Run Isabelle/HOL with Codex
 
+Each task carries the terms of its source artifact. PL-Benchmark translated
+definitions and target statements to Isabelle/HOL, adapted notation and theory
+structure, and omitted target proofs. Retain the notices in each directory
+and check the [license index by task number](../cases/README.md#许可与分发).
+
 On Linux, use the Isabelle2025 bundle with its HOL heap, bubblewrap, and a
 local Codex CLI 0.171.0 installation signed into ChatGPT.
 

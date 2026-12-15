@@ -1,0 +1,8 @@
+McTT: A Verified Kernel for a Proof Assistant. Junyoung Jang, Antoine
+Gaulin, Jason Z. S. Hu and Brigitte Pientka.
+https://doi.org/10.5281/zenodo.15712175
+CC BY 4.0, including warranty disclaimer:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+PL-Benchmark selected definitions and goals and omitted proofs. Translations
+and binding variants adapt notation and variable representations.

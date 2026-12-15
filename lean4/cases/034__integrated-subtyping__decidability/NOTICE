@@ -1,0 +1,7 @@
+Fabian Muehlboeck and Ross Tate, Empowering Union and Intersection Types
+with Integrated Subtyping. https://rosstate.org/publications/empower/
+See LICENSE.source, supplied as LICENSE.txt in the authors' archive.
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+PL-Benchmark excerpted the requirements and theorem statements, omitted
+proofs and adapted imports and notation to each target proof assistant.

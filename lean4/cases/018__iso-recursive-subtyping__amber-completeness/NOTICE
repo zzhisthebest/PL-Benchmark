@@ -1,0 +1,8 @@
+Revisiting Iso-Recursive Subtyping, TOPLAS 2022.
+Yaoda Zhou, Jinxu Zhao and Bruno C. d. S. Oliveira.
+https://github.com/juda/Iso-Recursive-Subtyping/tree/1b99ee1f955e675a5d8a5273e1b1d0ed77ed07e3/Journal
+
+PL-Benchmark extracted definitions and the amber_complete statement from
+the journal development, omitted proofs and translated the Rocq task to
+Lean 4 and Isabelle/HOL. See LICENSE.source for the upstream MIT license
+and copyright notice. Bundled libraries retain their own terms.

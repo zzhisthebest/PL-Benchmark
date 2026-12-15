@@ -1,0 +1,8 @@
+Full Iso-Recursive Types (artifact v2), Litao Zhou, Qianyong Wan and
+Bruno C. d. S. Oliveira. https://doi.org/10.5281/zenodo.13621419
+CC BY 4.0, including warranty disclaimer:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+PL-Benchmark extracted definitions and goals, removed proofs and adapted
+the project layout. Translations adapt the syntax and proof interfaces.
+Separate notices apply to bundled libraries.

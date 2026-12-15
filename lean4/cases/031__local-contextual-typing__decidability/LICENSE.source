@@ -1,0 +1,7 @@
+LCTI artifact by Xu Xue, Chen Cui, Shengyi Jiang and Bruno Oliveira.
+https://doi.org/10.5281/zenodo.17491013
+CC BY 4.0, including warranty disclaimer:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+PL-Benchmark excerpted the decidability development, omitted proofs and
+adapted definitions and notation to each target proof assistant.

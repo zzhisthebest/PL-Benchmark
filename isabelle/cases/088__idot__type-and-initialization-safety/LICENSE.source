@@ -1,0 +1,7 @@
+iDOT artifact by Ifaz Kabir, Yufeng Li and Ondřej Lhoták.
+https://doi.org/10.5281/zenodo.4060109
+CC BY 4.0, including warranty disclaimer:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+PL-Benchmark extracted definitions and goals, omitted proofs and adapted
+the module structure and notation for the target proof assistant.

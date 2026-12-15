@@ -1,0 +1,8 @@
+Higher-Order Leak and Deadlock Free Locks (Coq mechanization).
+Archive creator: Jules Jacobs. Paper by Jules Jacobs and Stephanie Balzer.
+https://doi.org/10.5281/zenodo.7150549
+CC BY 4.0, including warranty disclaimer:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+PL-Benchmark selected definitions and goals, omitted proofs and adapted
+the module structure and notation for the target proof assistant.

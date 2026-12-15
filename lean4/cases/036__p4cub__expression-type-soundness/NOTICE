@@ -1,0 +1,6 @@
+Petr4, P4cub. Apache License 2.0.
+https://github.com/verified-network-toolchain/petr4/tree/b1df3a4c1b7bef6059c94e61705ba90b75934249/coq/lib/P4cub
+
+PL-Benchmark modified the development by selecting definitions and goals,
+omitting proofs and adapting imports and notation for each proof assistant.
+RecordUpdate and VST carry their own licenses.

@@ -1,0 +1,6 @@
+What If We Don't Pop the Stack? The Return of 2nd-Class Values (Artifact).
+Anxhelo Xhebraj, Oliver Bračevac, Guannan Wei and Tiark Rompf.
+https://doi.org/10.4230/DARTS.8.2.26 (section 5, Apache License 2.0)
+
+PL-Benchmark extracted definitions and theorem statements, omitted proofs
+and adapted the representation and module structure for each proof assistant.
