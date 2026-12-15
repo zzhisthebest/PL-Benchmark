@@ -5,7 +5,7 @@ from subprocess import run
 from tempfile import TemporaryDirectory
 
 tests = Path(__file__).resolve().parent
-variants = tests.parents[2] / "binding-encodings"
+variants = tests.parents[2] / "Benchmarks/binding-encodings"
 case = "099__typed-tree-calculus__type-preservation"
 
 for encoding in ("de-bruijn", "locally-nameless", "named", "nominal", "hoas"):

@@ -7,8 +7,8 @@ import sys
 
 tests = Path(__file__).resolve().parent
 repo = tests.parents[2]
-original = next((repo / "cases").glob("012__*"))
-variant = repo / "binding-encodings/hoas" / original.name
+original = next((repo / "Benchmarks/rocq").glob("012__*"))
+variant = repo / "Benchmarks/binding-encodings/hoas" / original.name
 for file in ("card.md", "input/Task.v", "input/Infrastructure.v", "input/rules_inf.v"):
     assert (original / file).read_bytes() == (variant / file).read_bytes(), file
 # Undo binder-argument types and the constant function in the two top-arrow rules.

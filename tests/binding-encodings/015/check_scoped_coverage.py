@@ -6,9 +6,9 @@ from tempfile import TemporaryDirectory
 
 tests = Path(__file__).resolve().parent
 repo = tests.parents[2]
-source = next((repo / "cases").glob("015__*"))
+source = next((repo / "Benchmarks/rocq").glob("015__*"))
 for encoding in ("named", "nominal"):
-    variant = repo / "binding-encodings" / encoding / source.name
+    variant = repo / "Benchmarks/binding-encodings" / encoding / source.name
     with TemporaryDirectory(prefix="cbpv-scope-audit-") as tmp:
         work = Path(tmp)
         original = work / "Original"

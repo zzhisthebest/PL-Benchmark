@@ -6,7 +6,7 @@ from subprocess import run
 import sys
 
 tests = Path(__file__).resolve().parent
-case = next((tests.parents[2] / "binding-encodings/hoas").glob("060__*"))
+case = next((tests.parents[2] / "Benchmarks/binding-encodings/hoas").glob("060__*"))
 with TemporaryDirectory(prefix="hoas-erasure-060-") as tmp:
     audit = Path(tmp) / case.name
     copytree(case, audit)

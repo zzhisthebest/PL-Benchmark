@@ -6,11 +6,11 @@ from tempfile import TemporaryDirectory
 import sys
 tests = Path(__file__).resolve().parent
 repo = tests.parents[2]
-original = next((repo / "cases").glob("081__*"))
+original = next((repo / "Benchmarks/rocq").glob("081__*"))
 for enc in ("named", "nominal"):
     with TemporaryDirectory(prefix="dhaskell-encoding-") as tmp:
         audit = Path(tmp) / enc / original.name
-        copytree(repo / "binding-encodings" / enc / original.name, audit)
+        copytree(repo / "Benchmarks/binding-encodings" / enc / original.name, audit)
         copyfile(original / "input/Language.v", audit / "input/Original.v")
         with (audit / "input/_CoqProject").open("a") as files:
             files.write("\nOriginal.v\n")

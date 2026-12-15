@@ -8,8 +8,8 @@ import sys
 tests = Path(__file__).resolve().parent
 repo = tests.parents[2]
 for number in ["070", "071"]:
-    original = next((repo / "cases").glob(number + "__*"))
-    variant = repo / "binding-encodings/hoas" / original.name
+    original = next((repo / "Benchmarks/rocq").glob(number + "__*"))
+    variant = repo / "Benchmarks/binding-encodings/hoas" / original.name
     with TemporaryDirectory(prefix="oadt-hoas-audit-") as tmp:
         audit = Path(tmp) / variant.name
         copytree(variant, audit)

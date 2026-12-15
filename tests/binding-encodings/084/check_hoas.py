@@ -8,8 +8,8 @@ import sys
 
 here = Path(__file__).resolve().parent
 repo = here.parents[2]
-src = next((repo / "cases").glob("084__*"))
-new = repo / "binding-encodings/hoas" / src.name
+src = next((repo / "Benchmarks/rocq").glob("084__*"))
+new = repo / "Benchmarks/binding-encodings/hoas" / src.name
 u = src / "input/uni"
 v = new / "input/uni"
 official = (u / "def_ott.v").read_text()

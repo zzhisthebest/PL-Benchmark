@@ -7,13 +7,13 @@ import sys
 
 tests = Path(__file__).resolve().parent
 repo = tests.parents[2]
-source = next((repo / "cases").glob("046__*"))
+source = next((repo / "Benchmarks/rocq").glob("046__*"))
 for encoding in ("named", "nominal"):
     with TemporaryDirectory(prefix="rfj-names-") as tmp:
         audit = Path(tmp) / encoding / source.name
         copytree(source, audit)
         path = Path("input/src/RFJ/Definitions/Binding.v")
-        copyfile(repo / "binding-encodings" / encoding / source.name / path, audit / path)
+        copyfile(repo / "Benchmarks/binding-encodings" / encoding / source.name / path, audit / path)
         with (audit / "input/_CoqProject").open("a") as manifest:
             manifest.write("\nsrc/RFJ/Definitions/Binding.v\n")
         run([sys.executable, str(tests.parent / "check_project.py"), str(audit),

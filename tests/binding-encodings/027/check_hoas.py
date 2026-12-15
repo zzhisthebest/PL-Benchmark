@@ -20,8 +20,8 @@ def eq(old, new, label):
 
 
 for i in ("027", "028"):
-    old = next((repo / "cases").glob(i + "__*"))
-    new = repo / "binding-encodings/hoas" / old.name
+    old = next((repo / "Benchmarks/rocq").glob(i + "__*"))
+    new = repo / "Benchmarks/binding-encodings/hoas" / old.name
     for path in old.rglob("*"):
         rel = path.relative_to(old)
         if path.is_file() and str(rel).removeprefix("input/theories/Core/") not in changed:

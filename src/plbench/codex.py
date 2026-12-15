@@ -7,7 +7,7 @@ from pathlib import Path
 import shutil
 import subprocess
 
-import test as runner
+from . import runner
 
 
 class CodexHarness:
@@ -83,7 +83,7 @@ class CodexHarness:
 if __name__ == "__main__":
     parser = runner.argument_parser()
     parser.description = __doc__
-    parser.set_defaults(benchmark_root=runner.ROOT / "isabelle/cases")
+    parser.set_defaults(benchmark_root=runner.BENCHMARKS / "isabelle")
     parser.add_argument("--model", default="gpt-6.2-sol")
     parser.add_argument("--reasoning-effort", default="high")
     args = parser.parse_args()

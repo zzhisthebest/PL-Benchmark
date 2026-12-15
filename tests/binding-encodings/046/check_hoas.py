@@ -8,8 +8,8 @@ from tempfile import TemporaryDirectory
 
 here = Path(__file__).resolve().parent
 repo = here.parents[2]
-official = next((repo / "cases").glob("046__*"))
-hoas = repo / "binding-encodings/hoas" / official.name
+official = next((repo / "Benchmarks/rocq").glob("046__*"))
+hoas = repo / "Benchmarks/binding-encodings/hoas" / official.name
 defs = Path("input/src/RFJ/Definitions")
 
 

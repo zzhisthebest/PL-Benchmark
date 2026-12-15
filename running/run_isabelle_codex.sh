@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
-# Usage: bash run_isabelle_codex.sh [parallelism] [seconds per case] [case IDs...]
+# Usage: bash running/run_isabelle_codex.sh [parallelism] [seconds per case] [case IDs...]
 set -e
-cd "$(dirname "$0")"
+cd "$(dirname "$0")/.."
+export PYTHONPATH="$PWD/src${PYTHONPATH:+:$PYTHONPATH}"
 parallel=${1:-10}
 budget=${2:-18000}
 tag=gpt62sol_codex_high_${budget}s
@@ -14,7 +15,7 @@ pids=()
 for id in "${ids[@]}"; do
   while (( $(jobs -pr | wc -l) >= parallel )); do wait -n || true; done
   echo "[START] $id"
-  python -u runner/test_isabelle_codex.py --benchmark "$id" --timeout "$budget" \
+  python3 -u -m plbench.codex --benchmark "$id" --timeout "$budget" \
     --tag "$tag" --output-root "$output" > "$output/logs/$id.log" 2>&1 &
   pids+=($!)
 done
