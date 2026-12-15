@@ -8,21 +8,21 @@ import subprocess
 import sys
 from pathlib import Path
 
-root = Path(__file__).resolve().parent
+root = Path(__file__).resolve().parents[2] / "Benchmarks"
 ids = set(sys.argv[1:])
-source_names = {p.parent.name for p in (root.parent / "cases").glob("*/card.md")}
-lean_names = {p.name for p in (root / "cases").iterdir() if p.is_dir()}
+source_names = {p.parent.name for p in (root / "rocq").glob("*/card.md")}
+lean_names = {p.name for p in (root / "lean4").glob("*__*") if p.is_dir()}
 if not ids:
     assert lean_names == source_names, (source_names - lean_names, lean_names - source_names)
     assert {n[:3] for n in lean_names} == {f"{i:03d}" for i in range(1, 101)}
     assert len(lean_names) == 100
-projects = sorted(root / "cases" / n for n in lean_names if not ids or n[:3] in ids)
+projects = sorted(root / "lean4" / n for n in lean_names if not ids or n[:3] in ids)
 if not projects or ids - {p.name[:3] for p in projects}:
     sys.exit("No matching project for one or more requested IDs")
 
 for project in projects:
     case = project.name[:3]
-    rocq = (root.parent / "cases" / project.name / "card.md").read_text()
+    rocq = (root / "rocq" / project.name / "card.md").read_text()
     target_line = next(line for line in rocq.splitlines() if line.startswith("Prove in "))
     targets = re.findall(r"`([\w']+)`", target_line.partition(":")[2])
     assert targets, case

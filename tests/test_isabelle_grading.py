@@ -4,8 +4,8 @@ from pathlib import Path
 import re
 from tempfile import TemporaryDirectory
 
-from isabelle_project import IsabelleProject, keeps_starter
-import test as runner
+from plbench.isabelle_project import IsabelleProject, keeps_starter
+from plbench import runner
 
 
 STARTER = """theory Task imports Main begin
@@ -21,7 +21,7 @@ GOOD = (STARTER.replace("dec x = False", "dec x = x")
 
 
 def main():
-    cases = sorted((runner.ROOT / "isabelle/cases").glob("*/Task.thy"))
+    cases = sorted((runner.BENCHMARKS / "isabelle").glob("*/Task.thy"))
     assert len(cases) == 100
     for path in cases:
         original = path.read_text()

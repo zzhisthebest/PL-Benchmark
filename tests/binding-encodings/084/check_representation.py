@@ -7,11 +7,11 @@ import sys
 
 tests = Path(__file__).resolve().parent
 repo = tests.parents[2]
-original = next((repo / "cases").glob("084__*"))
+original = next((repo / "Benchmarks/rocq").glob("084__*"))
 for enc in sys.argv[1:] or ("named", "nominal"):
     with TemporaryDirectory(prefix="worklist-encoding-") as tmp:
         audit = Path(tmp) / enc / original.name
-        copytree(repo / "binding-encodings" / enc / original.name, audit)
+        copytree(repo / "Benchmarks/binding-encodings" / enc / original.name, audit)
         copyfile(original / "input/uni/def_ott.v", audit / "input/uni/official.v")
         with (audit / "input/_CoqProject").open("a") as files:
             files.write("\nuni/official.v\n")

@@ -6,8 +6,8 @@ import sys
 
 here = Path(__file__).resolve().parent
 repo = here.parents[2]
-case = next((repo / "cases").glob("081__*"))
-variant = repo / "binding-encodings/hoas" / case.name
+case = next((repo / "Benchmarks/rocq").glob("081__*"))
+variant = repo / "Benchmarks/binding-encodings/hoas" / case.name
 a = (case / "input/Language.v").read_text()
 b = (variant / "input/Language.v").read_text()
 

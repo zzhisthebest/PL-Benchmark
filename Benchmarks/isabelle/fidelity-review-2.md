@@ -1,6 +1,6 @@
 # Isabelle 题面第二轮独立复核
 
-对照同编号的 `cases/*/input` 与 `isabelle/cases`。以下仅记本轮直接核对过的内容，不以构建通过代替语义比较。
+对照同编号的 `Benchmarks/rocq/*/input` 与 `Benchmarks/isabelle`。以下记录本轮直接核对过的内容。
 
 | 题号 | 关键对照 |
 |---|---|

@@ -2,12 +2,13 @@
 # Linux: set PLBENCH_CODEX and PLBENCH_ISABELLE, then run this script.
 # --list prints the queue; --check verifies the sandboxes without calling Codex.
 set -eu
-cd "$(dirname "$0")"
+cd "$(dirname "$0")/.."
+export PYTHONPATH="$PWD/src${PYTHONPATH:+:$PYTHONPATH}"
 
 mode=${1:-run}
 case "$mode" in
   run|--list|--check) ;;
-  *) echo "Usage: bash run_repair_followup.sh [--list|--check]" >&2; exit 2 ;;
+  *) echo "Usage: bash running/run_repair_followup.sh [--list|--check]" >&2; exit 2 ;;
 esac
 parallel=10
 budget=18000
@@ -25,7 +26,7 @@ if [[ "$mode" != --list ]]; then
     fi
   fi
   export PLBENCH_ROCQ="${PLBENCH_ROCQ:-$HOME/.opam/pl-benchmark-rocq91}"
-  PATH="$PLBENCH_ROCQ/bin:$PATH" make -s -C runner/axiom_checker
+  PATH="$PLBENCH_ROCQ/bin:$PATH" make -s -C src/plbench/axiom_checker
 fi
 
 pids=()
@@ -40,11 +41,11 @@ queue() {
     while (( $(jobs -pr | wc -l) >= parallel )); do sleep 1; done
     echo "[START] $cases/$id"
     if [[ "$mode" == --check ]]; then
-      python3 -u runner/test_isabelle_codex.py --benchmark-root "$cases" \
+      python3 -u -m plbench.codex --benchmark-root "$cases" \
         --benchmark "$id" --check-sandbox &
     else
       mkdir -p "$output/logs"
-      python3 -u runner/test_isabelle_codex.py --benchmark-root "$cases" \
+      python3 -u -m plbench.codex --benchmark-root "$cases" \
         --benchmark "$id" --output-root "$output" "${judge[@]}" \
         >> "$output/logs/$id.log" 2>&1 &
     fi
@@ -53,17 +54,17 @@ queue() {
 }
 
 # Isabelle 051/052/067/068 were repaired; the rest had no completed result.
-queue isabelle/cases "$results/pl_benchmark_isabelle/$tag" \
+queue Benchmarks/isabelle "$results/pl_benchmark_isabelle/$tag" \
   022 024 051 052 067 068 070 080 081 082 084 088 089 093 094
 
 # All twelve HOAS and all three Nominal cases were repaired.
-queue binding-encodings/hoas "$results/pl_benchmark_binding_encodings/$tag/hoas" \
+queue Benchmarks/binding-encodings/hoas "$results/pl_benchmark_binding_encodings/$tag/hoas" \
   006 009 012 019 049 053 060 061 070 071 073 099
-queue binding-encodings/nominal "$results/pl_benchmark_binding_encodings/$tag/nominal" \
+queue Benchmarks/binding-encodings/nominal "$results/pl_benchmark_binding_encodings/$tag/nominal" \
   060 070 071
 
 # Named 060 was repaired; the other seven had no completed result.
-queue binding-encodings/named "$results/pl_benchmark_binding_encodings/$tag/named" \
+queue Benchmarks/binding-encodings/named "$results/pl_benchmark_binding_encodings/$tag/named" \
   028 049 060 070 071 081 084 099
 
 status=0

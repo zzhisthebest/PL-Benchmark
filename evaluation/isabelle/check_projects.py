@@ -11,8 +11,8 @@ def main():
     parser.add_argument("--isabelle", default="isabelle")
     parser.add_argument("-j", type=int, default=2, help="Parallel builds")
     args = parser.parse_args()
-    root = Path(__file__).resolve().parent
-    source = sorted((root.parent / "cases").glob("*/card.md"))
+    root = Path(__file__).resolve().parents[2] / "Benchmarks"
+    source = sorted((root / "rocq").glob("*/card.md"))
     by_id = {p.parent.name[:3]: p for p in source}
     assert len(by_id) == 100
     if subprocess.check_output([args.isabelle, "version"], text=True).strip() != "Isabelle2025":
@@ -22,7 +22,7 @@ def main():
         src = by_id[i]
         line = next(l for l in src.read_text().splitlines() if l.startswith("Prove in "))
         targets = re.findall(r"`([\w']+)`", line.partition(":")[2])
-        case = root / "cases" / src.parent.name
+        case = root / "isabelle" / src.parent.name
         card = (case / "card.md").read_text()
         for name in targets:
             assert f"`{name}`" in card, (i, name)

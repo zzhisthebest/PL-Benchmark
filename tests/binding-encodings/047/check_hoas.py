@@ -8,8 +8,8 @@ import sys
 
 here = Path(__file__).resolve().parent
 repo = here.parents[2]
-orig = next((repo / "cases").glob("047__*"))
-variant = repo / "binding-encodings/hoas" / orig.name
+orig = next((repo / "Benchmarks/rocq").glob("047__*"))
+variant = repo / "Benchmarks/binding-encodings/hoas" / orig.name
 src = orig / "input/theories/lambda_sec"
 dst = variant / "input/theories/lambda_sec"
 lang = (src / "lang.v").read_text()

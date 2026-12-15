@@ -14,10 +14,11 @@ import subprocess
 import tempfile
 import time
 from pathlib import Path
-from research_sandbox import ResearchProject, keeps_starter
-from research_axioms import AxiomPolicy, PLUGIN
+from .research_sandbox import ResearchProject, keeps_starter
+from .research_axioms import AxiomPolicy, PLUGIN
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
+BENCHMARKS = ROOT / "Benchmarks"
 CLAUDE_BINARY = Path(os.environ.get("PLBENCH_CLAUDE", "/usr/bin/claude"))
 ROCQ_ROOT = Path(os.environ.get("PLBENCH_ROCQ", "/opt/rocq"))
 OUTPUT_ROOT = ROOT / "benchmarkResults"
@@ -168,7 +169,7 @@ def prepare_workspace(benchmark, problem):
     workspace = new_workspace(problem)
     try:
         if (benchmark / "Task.thy").is_file():
-            from isabelle_project import IsabelleProject
+            from .isabelle_project import IsabelleProject
             project = IsabelleProject(benchmark.resolve())
         else:
             project = ResearchProject(benchmark.resolve())
@@ -433,7 +434,7 @@ def argument_parser():
                         help="Check isolation and research inputs without calling the model")
     parser.add_argument("--timeout", type=int, default=1800)
     parser.add_argument("--output-root", type=Path, default=OUTPUT_ROOT)
-    parser.add_argument("--benchmark-root", type=Path, default=ROOT / "cases",
+    parser.add_argument("--benchmark-root", type=Path, default=BENCHMARKS / "rocq",
                         help="Input directory; defaults to the standard benchmark collection")
     return parser
 
@@ -452,7 +453,7 @@ def main(parser, args, harness=CLAUDE):
         project = _RESEARCH_PROJECTS[workspace]
         project.axiom_policy = AxiomPolicy(project)
         if not (PLUGIN / "plbench_axioms/check_axioms.cmxs").is_file():
-            raise SystemExit("Build runner/axiom_checker with make before this run.")
+            raise SystemExit("Build src/plbench/axiom_checker with make before this run.")
         return workspace
 
     if args.check_sandbox:

@@ -3,7 +3,7 @@ from pathlib import Path
 import json
 import re
 import secrets
-from research_sandbox import command_spans
+from .research_sandbox import command_spans
 
 PLUGIN = Path(__file__).parent.resolve() / "axiom_checker/build"
 INTERFACE_FILE = Path(__file__).with_name("supplied_interfaces.json")

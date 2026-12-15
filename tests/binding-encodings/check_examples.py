@@ -8,7 +8,7 @@ import sys
 here = Path(__file__).resolve().parent
 repo = here.parents[1]
 encodings = ("locally-nameless", "de-bruijn", "named", "nominal", "hoas")
-root = repo / "binding-encodings"
+root = repo / "Benchmarks/binding-encodings"
 names = {p.name[:3]: p.name for p in (root / "hoas").glob("[0-9][0-9][0-9]__*")}
 ids = sys.argv[1:] or sorted(names)
 
@@ -27,7 +27,7 @@ supplied = {
 def check(pair):
     i, mode = pair
     case = root / mode / names[i]
-    original = repo / "cases" / names[i]
+    original = repo / "Benchmarks/rocq" / names[i]
     assert (case / "card.md").read_bytes() == (original / "card.md").read_bytes(), case
     # These are examples of translations, not the answers to the benchmark.
     # Verify the original target names/order are carried through the variants.

@@ -9,7 +9,7 @@ applies only to the original PL-Benchmark portions.
 Research artifacts, material derived from them and third-party dependencies
 retain their applicable upstream terms. This includes excerpts in task cards,
 adapted Rocq code, Lean and Isabelle translations, binding variants and
-task-derived test fixtures. See cases/README.md, the LICENSE* and NOTICE*
+task-derived test fixtures. See Benchmarks/rocq/README.md, the LICENSE* and NOTICE*
 files, source headers and third-party/ directories for the applicable terms.
 
 Case 018 uses the MIT-licensed TOPLAS 2022 artifact for Revisiting

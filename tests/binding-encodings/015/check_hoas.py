@@ -7,8 +7,8 @@ import sys
 
 tests = Path(__file__).resolve().parent
 repo = tests.parents[2]
-original = next((repo / "cases").glob("015__*"))
-variant = repo / "binding-encodings/hoas" / original.name
+original = next((repo / "Benchmarks/rocq").glob("015__*"))
+variant = repo / "Benchmarks/binding-encodings/hoas" / original.name
 for name in ("card.md", "input/Task.v", "input/Terms.v", "input/fintype.v", "input/AbstractReductionSystems.v"):
     assert (original / name).read_bytes() == (variant / name).read_bytes(), name
 syntax = (original / "input/Syntax.v").read_text()

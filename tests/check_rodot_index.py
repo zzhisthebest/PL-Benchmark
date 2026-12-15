@@ -10,7 +10,7 @@ from tempfile import TemporaryDirectory
 from shutil import copytree, copyfile
 
 here = Path(__file__).resolve().parent
-cases = here.parent / "isabelle/cases"
+cases = here.parent / "Benchmarks/isabelle"
 isabelle = Path(os.environ["PLBENCH_ISABELLE"]) / "bin/isabelle"
 
 

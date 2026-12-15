@@ -3,7 +3,7 @@
 Each task carries the terms of its source artifact. PL-Benchmark translated
 definitions and target statements to Isabelle/HOL, adapted notation and theory
 structure, and omitted target proofs. Retain the notices in each directory
-and check the [license index by task number](../cases/README.md#许可与分发).
+and check the [license index by task number](../rocq/README.md#许可与分发).
 
 On Linux, use the Isabelle2025 bundle with its HOL heap, bubblewrap, and a
 local Codex CLI 0.171.0 installation signed into ChatGPT.
@@ -11,8 +11,8 @@ local Codex CLI 0.171.0 installation signed into ChatGPT.
 ```bash
 export PLBENCH_ISABELLE=/path/to/Isabelle2025
 export PLBENCH_CODEX=/path/to/codex/0.171.0
-python runner/test_isabelle_codex.py --benchmark 001 --check-sandbox
-bash run_isabelle_codex.sh 10 18000
+PYTHONPATH=src python3 -m plbench.codex --benchmark 001 --check-sandbox
+./running/run_isabelle_codex.sh 10 18000
 ```
 
 Add case IDs after the budget to run a subset. The model receives only

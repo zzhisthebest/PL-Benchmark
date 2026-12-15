@@ -9,12 +9,12 @@ from tempfile import TemporaryDirectory
 repo = Path(__file__).resolve().parents[3]
 name = "054__grad__dependent-type-safety"
 env = os.environ.copy()
-plugin = str(repo / "runner/axiom_checker/build")
+plugin = str(repo / "src/plbench/axiom_checker/build")
 env["OCAMLPATH"] = os.pathsep.join(filter(None, (plugin, env.get("OCAMLPATH"))))
 nonce = "BETA_POLICY"
 
-roots = [repo / "cases"]
-roots += [repo / "binding-encodings" / enc for enc in
+roots = [repo / "Benchmarks/rocq"]
+roots += [repo / "Benchmarks/binding-encodings" / enc for enc in
           ("locally-nameless", "de-bruijn", "named", "nominal", "hoas")]
 bad = []
 allowed = set()
@@ -42,7 +42,7 @@ for root in roots:
         assert {p for p, kind, _ in reports if kind == "done"} == {
             "Top.BetaPolicy." + probe for probe in probes}
         used = {name for _, kind, name in reports if kind == "axiom"}
-        if root == repo / "cases":
+        if root == repo / "Benchmarks/rocq":
             for glob in project.glob("*.glob"):
                 lines = glob.read_text().splitlines()
                 library = next(line[1:] for line in lines if line.startswith("F"))

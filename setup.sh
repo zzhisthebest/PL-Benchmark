@@ -1,4 +1,8 @@
-# Sourced by run_claude.sh. Keep benchmark tools separate from the user's CLI.
+#!/usr/bin/env bash
+set -e
+cd "$(dirname "${BASH_SOURCE[0]}")"
+mkdir -p .tools/tmp
+export TMPDIR="$PWD/.tools/tmp"
 if ! command -v opam >/dev/null || ! command -v bwrap >/dev/null || ! command -v npm >/dev/null; then
   sudo apt-get update
   sudo apt-get install -y opam bubblewrap npm python3 make build-essential pkg-config libgmp-dev
@@ -13,7 +17,7 @@ if ! opam repository list --switch="$switch" --short | grep -Fxq rocq-released; 
 fi
 opam install --switch="$switch" -y rocq-core.9.1.0 rocq-stdlib.9.0.0 coq-core.9.1.0 rocq-equations.1.3.1+9.1 rocq-stdpp.1.13.0 ocamlfind
 export PLBENCH_ROCQ="$(opam var --switch="$switch" prefix)"
-PATH="$PLBENCH_ROCQ/bin:$PATH" make -s -C runner/axiom_checker
+PATH="$PLBENCH_ROCQ/bin:$PATH" make -s -C src/plbench/axiom_checker
 
 export PLBENCH_CLAUDE="$PWD/.tools/node_modules/.bin/claude"
 if [[ ! -x "$PLBENCH_CLAUDE" ]]; then
