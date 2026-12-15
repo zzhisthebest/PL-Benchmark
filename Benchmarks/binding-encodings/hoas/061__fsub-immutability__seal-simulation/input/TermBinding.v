@@ -229,6 +229,9 @@ Parameter scoped_rview : forall k r, scoped_record k r <-> match rview r with
  | v_rec_ref _ _ r => scoped_record k r
  end.
 Parameter body_template : forall f, Body f <-> exists x t, forall u,f u=from_atom x t u.
+(* An admissible body is determined by its instance at any fresh name. *)
+Parameter instantiate_fresh : forall f, Body f -> exists L:atoms, forall x, x `notin` L -> forall u, f u = from_atom x (f (exp_fvar x)) u.
+Parameter exp_abs_ext : forall T f g, (forall u, f u = g u) -> exp_abs T f = exp_abs T g.
 Parameter size_view : forall t,match view t with
 | v_exp_bvar i => True
 | v_exp_fvar x => True
@@ -279,6 +282,23 @@ Parameter tyopen_rec_ref : forall k U x l r, open_te_record_rec k U (rec_ref x l
 Parameter body_uniform : forall f,Body f -> (forall u,f u=u) \/ forall u v,term_head (view(f u))=term_head(view(f v)).
 Parameter fresh_eta : forall f g, Body f -> Body g -> exists L:atoms,
  forall x, x `notin` L -> f (exp_fvar x)=g (exp_fvar x) -> forall u, f u=g u.
+Parameter subst_fields : atom -> exp -> rec_comp -> rec_comp.
+Parameter subst_exp_app : forall x u a b, from_atom x (exp_app a b) u = exp_app (from_atom x a u) (from_atom x b u).
+Parameter subst_exp_tapp : forall x u a T, from_atom x (exp_tapp a T) u = exp_tapp (from_atom x a u) T.
+Parameter subst_exp_tabs : forall x u T a, from_atom x (exp_tabs T a) u = exp_tabs T (from_atom x a u).
+Parameter subst_exp_box : forall x u a, from_atom x (exp_box a) u = exp_box (from_atom x a u).
+Parameter subst_exp_unbox : forall x u a, from_atom x (exp_unbox a) u = exp_unbox (from_atom x a u).
+Parameter subst_exp_set_box : forall x u a b, from_atom x (exp_set_box a b) u = exp_set_box (from_atom x a u) (from_atom x b u).
+Parameter subst_exp_ref : forall x u l, from_atom x (exp_ref l) u = exp_ref l.
+Parameter subst_exp_seal : forall x u a, from_atom x (exp_seal a) u = exp_seal (from_atom x a u).
+Parameter subst_exp_record_read : forall x u a l, from_atom x (exp_record_read a l) u = exp_record_read (from_atom x a u) l.
+Parameter subst_exp_record_write : forall x u a l b, from_atom x (exp_record_write a l b) u = exp_record_write (from_atom x a u) l (from_atom x b u).
+Parameter subst_record : forall x r u, from_atom x (exp_record r) u = exp_record (subst_fields x u r).
+Parameter subst_empty : forall x u, subst_fields x u rec_empty = rec_empty.
+Parameter subst_field : forall x u l a r, subst_fields x u (rec_exp l a r) = rec_exp l (from_atom x a u) (subst_fields x u r).
+Parameter subst_ref_field : forall x u l p r, subst_fields x u (rec_ref l p r) = rec_ref l p (subst_fields x u r).
+Parameter subst_slot : forall x u i, from_atom x (exp_bvar i) u = if 0 == i then u else exp_bvar i.
+Parameter exp_let_ext : forall a f g, (forall u, f u = g u) -> exp_let a f = exp_let a g.
 End TermBinding.
 Module Export Syntax : TermBinding.
 Inductive raw : Set :=
@@ -591,6 +611,14 @@ Proof.
    intros u; rewrite H; unfold from_atom,inst; rewrite (proj1 cancel w 0 x Fresh); reflexivity.
  - exists (close 0 x t); exact H.
 Qed.
+Lemma instantiate_fresh : forall f, Body f -> exists L:atoms, forall x, x `notin` L -> forall u, f u = from_atom x (f (exp_fvar x)) u.
+Proof.
+  intros f [w H]. exists (fv w). intros x Fresh u.
+  rewrite (H u), (H (exp_fvar x)). unfold from_atom, inst, exp_fvar.
+  now rewrite (proj1 cancel w 0 x Fresh).
+Qed.
+Lemma exp_abs_ext T f g : (forall u, f u = g u) -> exp_abs T f = exp_abs T g.
+Proof. intro H; unfold exp_abs; now rewrite (quote_ext _ _ H). Qed.
 Fixpoint size (e:raw) : nat := match e with
 | r_exp_bvar i => S (0)
 | r_exp_fvar x => S (0)
@@ -831,4 +859,52 @@ Proof.
   intros. unfold from_atom, exp_let. rewrite !quote_inst.
   unfold inst. simpl. f_equal. now apply (proj1 open_under_close).
 Qed.
+Definition subst_fields := fun x u r => open_ee_record_rec 0 u (close_r 0 x r).
+
+Lemma subst_exp_app : forall x u a b, from_atom x (exp_app a b) u = exp_app (from_atom x a u) (from_atom x b u).
+Proof. reflexivity. Qed.
+
+Lemma subst_exp_tapp : forall x u a T, from_atom x (exp_tapp a T) u = exp_tapp (from_atom x a u) T.
+Proof. reflexivity. Qed.
+
+Lemma subst_exp_tabs : forall x u T a, from_atom x (exp_tabs T a) u = exp_tabs T (from_atom x a u).
+Proof. reflexivity. Qed.
+
+Lemma subst_exp_box : forall x u a, from_atom x (exp_box a) u = exp_box (from_atom x a u).
+Proof. reflexivity. Qed.
+
+Lemma subst_exp_unbox : forall x u a, from_atom x (exp_unbox a) u = exp_unbox (from_atom x a u).
+Proof. reflexivity. Qed.
+
+Lemma subst_exp_set_box : forall x u a b, from_atom x (exp_set_box a b) u = exp_set_box (from_atom x a u) (from_atom x b u).
+Proof. reflexivity. Qed.
+
+Lemma subst_exp_ref : forall x u l, from_atom x (exp_ref l) u = exp_ref l.
+Proof. reflexivity. Qed.
+
+Lemma subst_exp_seal : forall x u a, from_atom x (exp_seal a) u = exp_seal (from_atom x a u).
+Proof. reflexivity. Qed.
+
+Lemma subst_exp_record_read : forall x u a l, from_atom x (exp_record_read a l) u = exp_record_read (from_atom x a u) l.
+Proof. reflexivity. Qed.
+
+Lemma subst_exp_record_write : forall x u a l b, from_atom x (exp_record_write a l b) u = exp_record_write (from_atom x a u) l (from_atom x b u).
+Proof. reflexivity. Qed.
+
+Lemma subst_record : forall x r u, from_atom x (exp_record r) u = exp_record (subst_fields x u r).
+Proof. reflexivity. Qed.
+
+Lemma subst_empty : forall x u, subst_fields x u rec_empty = rec_empty.
+Proof. reflexivity. Qed.
+
+Lemma subst_field : forall x u l a r, subst_fields x u (rec_exp l a r) = rec_exp l (from_atom x a u) (subst_fields x u r).
+Proof. reflexivity. Qed.
+
+Lemma subst_ref_field : forall x u l p r, subst_fields x u (rec_ref l p r) = rec_ref l p (subst_fields x u r).
+Proof. reflexivity. Qed.
+
+Lemma subst_slot : forall x u i, from_atom x (exp_bvar i) u = if 0 == i then u else exp_bvar i.
+Proof. reflexivity. Qed.
+Lemma exp_let_ext a f g : (forall u, f u = g u) -> exp_let a f = exp_let a g.
+Proof. intro H; unfold exp_let; now rewrite (quote_ext _ _ H). Qed.
 End Syntax.

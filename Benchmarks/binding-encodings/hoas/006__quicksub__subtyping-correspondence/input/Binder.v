@@ -47,6 +47,26 @@ Parameter replace_fresh_open : forall f x, Body f -> fresh (All f) <= x ->
   forall u, replace x u (f (Var x)) = f u.
 Parameter size_const : forall c,size(Const c)=0.
 Parameter under_mu : forall f u, Body f -> size u=0 -> size(f u)<size(All f).
+(* Object-language names are labels, distinct from the kernel's probes [Var].
+   Opening at a fresh name must determine opening at every argument. *)
+Parameter replace_label : (C.label -> bool) -> dtype -> dtype -> dtype.
+Parameter replace_label_const : forall hit u c, replace_label hit u (Const c) =
+  if hit c then u else Const c.
+Parameter replace_label_arr : forall hit u a b, replace_label hit u (Funty a b) =
+  Funty (replace_label hit u a) (replace_label hit u b).
+Parameter instantiate_label : forall f hit c u, Body f ->
+  (forall d, List.In d (support (All f)) -> hit d = false) -> hit c = true ->
+  replace_label hit u (f (Const c)) = f u.
+(* Renaming object-language labels preserves structure, also under binders. *)
+Parameter rename_labels : (C.label -> C.label) -> dtype -> dtype.
+Parameter rename_const : forall r c, rename_labels r (Const c) = Const (r c).
+Parameter rename_var : forall r i, rename_labels r (Var i) = Var i.
+Parameter rename_fun : forall r a b, rename_labels r (Funty a b) =
+  Funty (rename_labels r a) (rename_labels r b).
+Parameter rename_fixed : forall r t,
+  (forall c, List.In c (support t) -> r c = c) -> rename_labels r t = t.
+Parameter rename_all : forall r f, Body f -> exists g, Body g /\
+  rename_labels r (All f) = All g /\ forall u, rename_labels r (f u) = g (rename_labels r u).
 End SYNTAX.
 Module Export Syntax : SYNTAX.
 Inductive syn (A:Set) : Set := V (x:A) | Q (b:syn (option A)) | Arr (a b:syn A) | K (c:C.label).
@@ -282,5 +302,84 @@ Lemma size_const c : size(Const c)=0. Proof. reflexivity. Qed.
 Lemma under_mu f u : Body f -> size u=0 -> size(f u)<size(All f).
 Proof. intros [b E] H. rewrite (all_ext f (inst b) E),repack,E.
  unfold size,inst; simpl. rewrite depth_bind; [lia|intros [a|]; auto]. Qed.
+Fixpoint map_label {A:Set} (hit:C.label->bool) (u t:syn A) : syn A :=
+  match t with
+  | K c => if hit c then u else K c
+  | V x => V x
+  | Arr a b => Arr (map_label hit u a) (map_label hit u b)
+  | Q b => Q (map_label hit (ren (@Some A) u) b)
+  end.
+Definition replace_label := @map_label nat.
+Lemma replace_label_const : forall hit u c, replace_label hit u (Const c) =
+  if hit c then u else Const c.
+Proof. reflexivity. Qed.
+Lemma replace_label_arr : forall hit u a b, replace_label hit u (Funty a b) =
+  Funty (replace_label hit u a) (replace_label hit u b).
+Proof. reflexivity. Qed.
+Local Lemma map_label_ren {A:Set} (t:syn A) : forall (B:Set) (g:A->B) hit u,
+  map_label hit (ren g u) (ren g t) = ren g (map_label hit u t).
+Proof.
+  induction t; intros; simpl; try reflexivity.
+  - f_equal. rewrite <- IHt. f_equal.
+    transitivity (ren (fun x => Some (g x)) u);
+      [apply ren_comp|symmetry; apply ren_comp]; reflexivity.
+  - now rewrite IHt1, IHt2.
+  - destruct (hit c); reflexivity.
+Qed.
+Local Lemma map_label_bind {A:Set} (b:syn A) : forall (B:Set)
+  (f g:A->syn B) hit u,
+  (forall c, List.In c (collect b) -> hit c=false) ->
+  (forall x, map_label hit u (f x)=g x) ->
+  map_label hit u (bind f b)=bind g b.
+Proof.
+  induction b; intros B f g hit u H E; simpl; auto.
+  - f_equal. apply IHb; [exact H|]. intros [x|]; simpl; auto.
+    now rewrite map_label_ren, E.
+  - f_equal; [apply IHb1|apply IHb2]; auto;
+      intros d D; apply H; simpl; apply in_or_app; auto.
+  - rewrite H; simpl; auto.
+Qed.
+Lemma instantiate_label : forall f hit c u, Body f ->
+  (forall d, List.In d (support (All f)) -> hit d = false) -> hit c = true ->
+  replace_label hit u (f (Const c)) = f u.
+Proof.
+  intros f hit c u [b E] H C0. rewrite (all_ext f (inst b) E), repack in H.
+  rewrite !E. apply map_label_bind; [exact H|]. intros [a|]; simpl; [reflexivity|now rewrite C0].
+Qed.
+Fixpoint relabel {A:Set} (r:C.label -> C.label) (t:syn A) : syn A :=
+  match t with V x => V x | K c => K (r c) | Arr a b => Arr (relabel r a) (relabel r b)
+             | Q b => Q (relabel r b) end.
+Definition rename_labels := @relabel nat.
+Lemma rename_const r c : rename_labels r (Const c) = Const (r c). Proof. reflexivity. Qed.
+Lemma rename_var r i : rename_labels r (Var i) = Var i. Proof. reflexivity. Qed.
+Lemma rename_fun r a b : rename_labels r (Funty a b) = Funty (rename_labels r a) (rename_labels r b).
+Proof. reflexivity. Qed.
+Local Lemma relabel_fixed {A:Set} (t:syn A) r :
+  (forall c, List.In c (collect t) -> r c = c) -> relabel r t = t.
+Proof.
+  induction t; simpl; intros H; f_equal; auto.
+  - apply IHt1. intros c Hc. apply H, in_or_app. now left.
+  - apply IHt2. intros c Hc. apply H, in_or_app. now right.
+Qed.
+Lemma rename_fixed r t : (forall c, List.In c (support t) -> r c = c) -> rename_labels r t = t.
+Proof. apply relabel_fixed. Qed.
+Local Lemma relabel_ren {A:Set} (t:syn A) r : forall (B:Set) (h:A->B),
+  relabel r (ren h t) = ren h (relabel r t).
+Proof. induction t; intros; simpl; f_equal; auto. Qed.
+Local Lemma relabel_bind {A:Set} (t:syn A) r : forall (B:Set) (f g:A->syn B),
+  (forall x, relabel r (f x)=g x) -> relabel r (bind f t)=bind g (relabel r t).
+Proof.
+  induction t; intros B f g E; simpl; auto; f_equal; auto.
+  apply IHt. intros [x|]; simpl; auto. now rewrite relabel_ren, E.
+Qed.
+Lemma rename_all r f : Body f -> exists g, Body g /\
+  rename_labels r (All f) = All g /\ forall u, rename_labels r (f u) = g (rename_labels r u).
+Proof.
+  intros [b E]. exists (inst (relabel r b)). split.
+  - exists (relabel r b); reflexivity.
+  - split.
+    + rewrite (all_ext f (inst b) E), !repack. reflexivity.
+    + intro u. rewrite E. apply relabel_bind. intros [x|]; reflexivity.
+Qed.
 End Syntax.
 End Kernel.

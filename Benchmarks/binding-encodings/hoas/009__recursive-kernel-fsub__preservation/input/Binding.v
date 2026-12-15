@@ -328,6 +328,27 @@ Parameter replace_be_fresh : forall x u b y,y<>x -> y \notin names_be b -> y \no
 Parameter run_e_term_under : forall k f b U,
   (forall j, type_open_e j U f = f) ->
   run_e (term_under k f b) U = open_ee_rec k f (run_e b U).
+Parameter open_type_binder : nat -> typ -> tbinder -> tbinder.
+Parameter open_type_slot : forall k U i, type_open_t k U (typ_bvar i) = if k === i then U else typ_bvar i.
+Parameter open_type_name : forall k U x, type_open_t k U (typ_fvar x) = typ_fvar x.
+Parameter open_type_arrow : forall k U A B, type_open_t k U (typ_arrow A B) = typ_arrow (type_open_t k U A) (type_open_t k U B).
+Parameter open_type_all : forall k U A b, type_open_t k U (typ_all A b) = typ_all (type_open_t k U A) (open_type_binder (S k) U b).
+Parameter open_type_mu : forall k U b, type_open_t k U (typ_mu b) = typ_mu (open_type_binder (S k) U b).
+Parameter run_fresh_type_abstraction : forall x e U, x \notin names_e e -> run_e (abstract_e x e) U = type_open_e 0 U e.
+Parameter run_fresh_type_body : forall x T U, x \notin names_t T -> run_t (abstract_t x T) U = type_open_t 0 U T.
+Parameter opening_typ_label : forall k U l T, type_open_t k U (typ_label l T) = typ_label l (type_open_t k U T).
+Parameter opening_typ_rcd_nil : forall k U , type_open_t k U (typ_rcd_nil ) = typ_rcd_nil .
+Parameter opening_typ_rcd_cons : forall k U l T B, type_open_t k U (typ_rcd_cons l T B) = typ_rcd_cons l (type_open_t k U T) (type_open_t k U B).
+Parameter opening_exp_bvar : forall k U i, type_open_e k U (exp_bvar i) = exp_bvar i.
+Parameter opening_exp_fvar : forall k U x, type_open_e k U (exp_fvar x) = exp_fvar x.
+Parameter opening_exp_app : forall k U e a, type_open_e k U (exp_app e a) = exp_app (type_open_e k U e) (type_open_e k U a).
+Parameter opening_exp_tapp : forall k U e T, type_open_e k U (exp_tapp e T) = exp_tapp (type_open_e k U e) (type_open_t k U T).
+Parameter opening_exp_unfold : forall k U T e, type_open_e k U (exp_unfold T e) = exp_unfold (type_open_t k U T) (type_open_e k U e).
+Parameter opening_exp_fold : forall k U T e, type_open_e k U (exp_fold T e) = exp_fold (type_open_t k U T) (type_open_e k U e).
+Parameter opening_exp_rcd_nil : forall k U , type_open_e k U (exp_rcd_nil ) = exp_rcd_nil .
+Parameter opening_exp_rcd_cons : forall k U l e a, type_open_e k U (exp_rcd_cons l e a) = exp_rcd_cons l (type_open_e k U e) (type_open_e k U a).
+Parameter opening_exp_rcd_proj : forall k U e l, type_open_e k U (exp_rcd_proj e l) = exp_rcd_proj (type_open_e k U e) l.
+Parameter open_type_binder_abstract : forall k U x T, x \notin names_t U -> open_type_binder (S k) U (abstract_t x T) = abstract_t x (type_open_t (S k) U T).
 End HigherOrder.
 
 Module Export Syntax : HigherOrder.
@@ -994,4 +1015,66 @@ Proof. intros; symmetry; apply fill_e; assumption. Qed.
 Lemma replace_be_fresh : forall x u b y,y<>x -> y \notin names_be b -> y \notin names_t u ->
  replace_be x u b=abstract_e y (replace_e x u (run_e b (typ_fvar y))).
 Proof. intros; symmetry; apply close_replaced_e; assumption. Qed.
+Definition open_type_binder := open_tt_rec.
+
+Lemma open_type_slot : forall k U i, type_open_t k U (typ_bvar i) = if k === i then U else typ_bvar i.
+Proof. reflexivity. Qed.
+
+Lemma open_type_name : forall k U x, type_open_t k U (typ_fvar x) = typ_fvar x.
+Proof. reflexivity. Qed.
+
+Lemma open_type_arrow : forall k U A B, type_open_t k U (typ_arrow A B) = typ_arrow (type_open_t k U A) (type_open_t k U B).
+Proof. reflexivity. Qed.
+
+Lemma open_type_all : forall k U A b, type_open_t k U (typ_all A b) = typ_all (type_open_t k U A) (open_type_binder (S k) U b).
+Proof. reflexivity. Qed.
+
+Lemma open_type_mu : forall k U b, type_open_t k U (typ_mu b) = typ_mu (open_type_binder (S k) U b).
+Proof. reflexivity. Qed.
+
+Lemma run_fresh_type_abstraction : forall x e U, x \notin names_e e -> run_e (abstract_e x e) U = type_open_e 0 U e.
+Proof. intros; unfold run_e, abstract_e; now rewrite close_e_absent. Qed.
+
+Lemma run_fresh_type_body : forall x T U, x \notin names_t T -> run_t (abstract_t x T) U = type_open_t 0 U T.
+Proof. intros; unfold run_t, abstract_t; now rewrite close_t_absent. Qed.
+
+
+Lemma opening_typ_label : forall k U l T, type_open_t k U (typ_label l T) = typ_label l (type_open_t k U T).
+Proof. reflexivity. Qed.
+
+Lemma opening_typ_rcd_nil : forall k U , type_open_t k U (typ_rcd_nil ) = typ_rcd_nil .
+Proof. reflexivity. Qed.
+
+Lemma opening_typ_rcd_cons : forall k U l T B, type_open_t k U (typ_rcd_cons l T B) = typ_rcd_cons l (type_open_t k U T) (type_open_t k U B).
+Proof. reflexivity. Qed.
+
+Lemma opening_exp_bvar : forall k U i, type_open_e k U (exp_bvar i) = exp_bvar i.
+Proof. reflexivity. Qed.
+
+Lemma opening_exp_fvar : forall k U x, type_open_e k U (exp_fvar x) = exp_fvar x.
+Proof. reflexivity. Qed.
+
+Lemma opening_exp_app : forall k U e a, type_open_e k U (exp_app e a) = exp_app (type_open_e k U e) (type_open_e k U a).
+Proof. reflexivity. Qed.
+
+Lemma opening_exp_tapp : forall k U e T, type_open_e k U (exp_tapp e T) = exp_tapp (type_open_e k U e) (type_open_t k U T).
+Proof. reflexivity. Qed.
+
+Lemma opening_exp_unfold : forall k U T e, type_open_e k U (exp_unfold T e) = exp_unfold (type_open_t k U T) (type_open_e k U e).
+Proof. reflexivity. Qed.
+
+Lemma opening_exp_fold : forall k U T e, type_open_e k U (exp_fold T e) = exp_fold (type_open_t k U T) (type_open_e k U e).
+Proof. reflexivity. Qed.
+
+Lemma opening_exp_rcd_nil : forall k U , type_open_e k U (exp_rcd_nil ) = exp_rcd_nil .
+Proof. reflexivity. Qed.
+
+Lemma opening_exp_rcd_cons : forall k U l e a, type_open_e k U (exp_rcd_cons l e a) = exp_rcd_cons l (type_open_e k U e) (type_open_e k U a).
+Proof. reflexivity. Qed.
+
+Lemma opening_exp_rcd_proj : forall k U e l, type_open_e k U (exp_rcd_proj e l) = exp_rcd_proj (type_open_e k U e) l.
+Proof. reflexivity. Qed.
+
+Lemma open_type_binder_abstract : forall k U x T, x \notin names_t U -> open_type_binder (S k) U (abstract_t x T) = abstract_t x (type_open_t (S k) U T).
+Proof. intros. apply open_close_t_other; [discriminate|assumption]. Qed.
 End Syntax.

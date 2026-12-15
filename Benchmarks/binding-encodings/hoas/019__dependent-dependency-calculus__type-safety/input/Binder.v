@@ -213,14 +213,35 @@ Parameter replace_Abs : forall x y q A e u,
   replace x u (a_Abs q A (fun v => replace y v e)) =
     a_Abs q (replace x u A) (fun v => replace y v (replace x u e)).
 Parameter body_template : forall f, Body f <-> exists x t, forall u,f u=replace x u t.
+Parameter scoped_body_names : forall f k x y, Body f ->
+  scoped k (f (a_Var_f x)) -> scoped k (f (a_Var_f y)).
 Parameter fresh_eta : forall f g, Body f -> Body g -> exists L:atoms,
  forall x, ~ AtomSetImpl.In x L -> f (a_Var_f x)=g (a_Var_f x) -> forall u,f u=g u.
+(* An admissible body is determined by its instance at any fresh name. *)
+Parameter instantiate_fresh : forall f, Body f -> exists L:atoms, forall x, ~ AtomSetImpl.In x L -> forall u, f u = replace x u (f (a_Var_f x)).
 Parameter body_head : forall f, Body f -> (forall u,f u=u) \/ (forall u v,head (view (f u))=head (view (f v))).
 Parameter context_Abs_left : forall p f g, Body f -> Body g -> Body (fun u=>a_Abs p (f u) g).
 Parameter context_Pi_left : forall p f g, Body f -> Body g -> Body (fun u=>a_Pi p (f u) g).
 Parameter context_WSigma_left : forall p f g, Body f -> Body g -> Body (fun u=>a_WSigma p (f u) g).
 Parameter context_SSigma_left : forall p f g, Body f -> Body g -> Body (fun u=>a_SSigma p (f u) g).
 Parameter context_LetPair_left : forall p f g, Body f -> Body g -> Body (fun u=>a_LetPair p (f u) g).
+Parameter subst_a_WPair : forall x u a q b, replace x u (a_WPair a q b) = a_WPair (replace x u a) q (replace x u b).
+Parameter subst_a_SPair : forall x u a q b, replace x u (a_SPair a q b) = a_SPair (replace x u a) q (replace x u b).
+Parameter subst_a_Sum : forall x u a b, replace x u (a_Sum a b) = a_Sum (replace x u a) (replace x u b).
+Parameter subst_a_App : forall x u a q b, replace x u (a_App a q b) = a_App (replace x u a) q (replace x u b).
+Parameter subst_a_Inj1 : forall x u a, replace x u (a_Inj1 a) = a_Inj1 (replace x u a).
+Parameter subst_a_Inj2 : forall x u a, replace x u (a_Inj2 a) = a_Inj2 (replace x u a).
+Parameter subst_a_Proj1 : forall x u q a, replace x u (a_Proj1 q a) = a_Proj1 q (replace x u a).
+Parameter subst_a_Proj2 : forall x u q a, replace x u (a_Proj2 q a) = a_Proj2 q (replace x u a).
+Parameter subst_a_Case : forall x u q a b c, replace x u (a_Case q a b c) = a_Case q (replace x u a) (replace x u b) (replace x u c).
+Parameter subst_a_Type : forall x u s, replace x u (a_Type s) = a_Type s.
+Parameter subst_a_TyUnit : forall x u , replace x u (a_TyUnit ) = a_TyUnit .
+Parameter subst_a_TmUnit : forall x u , replace x u (a_TmUnit ) = a_TmUnit .
+Parameter Pi_ext : forall q a f g, (forall u, f u = g u) -> a_Pi q a f = a_Pi q a g.
+Parameter WSigma_ext : forall q a f g, (forall u, f u = g u) -> a_WSigma q a f = a_WSigma q a g.
+Parameter SSigma_ext : forall q a f g, (forall u, f u = g u) -> a_SSigma q a f = a_SSigma q a g.
+Parameter Abs_ext : forall q a f g, (forall u, f u = g u) -> a_Abs q a f = a_Abs q a g.
+Parameter LetPair_ext : forall q a f g, (forall u, f u = g u) -> a_LetPair q a f = a_LetPair q a g.
 End HOAS.
 Module Export Syntax : HOAS.
 Inductive raw : Set :=
@@ -560,6 +581,12 @@ Proof.
    unfold replace. rewrite (cancel b 0 x Fresh). apply H.
  - intros [x [t H]]; exists (closing 0 x t); exact H.
 Qed.
+Lemma instantiate_fresh : forall f, Body f -> exists L:atoms, forall x, ~ AtomSetImpl.In x L -> forall u, f u = replace x u (f (a_Var_f x)).
+Proof.
+  intros f [w H]. exists (fv w). intros x Fresh u.
+  rewrite (H u), (H (a_Var_f x)). unfold replace, inst, a_Var_f.
+  now rewrite (cancel w 0 x Fresh).
+Qed.
 Lemma fresh_eta : forall f g, Body f -> Body g -> exists L:atoms,
  forall x, ~ AtomSetImpl.In x L -> f (a_Var_f x)=g (a_Var_f x) -> forall u,f u=g u.
 Proof.
@@ -648,6 +675,13 @@ Proof.
   - apply Nat.ltb_ge in E. destruct (i =? d) eqn:D; simpl.
     + apply Nat.eqb_eq in D. split; intros; auto; lia.
     + apply Nat.eqb_neq in D. split; lia.
+Qed.
+Lemma scoped_body_names f k x y : Body f ->
+  scoped k (f (a_Var_f x)) -> scoped k (f (a_Var_f y)).
+Proof.
+  intros [b H]; rewrite !H; unfold inst.
+  rewrite <- (scoped_open_name b 0 k x), <- (scoped_open_name b 0 k y) by lia.
+  trivial.
 Qed.
 Local Lemma scoped_body_open k b :
   scoped (S k) b <-> forall x, scoped k (inst b (a_Var_f x)).
@@ -822,4 +856,51 @@ Proof.
     with (quote_body (inst (closing 0 y (opening 0 u (closing 0 x e))))).
   rewrite quote_inst. simpl. f_equal. now apply open_under_close.
 Qed.
+
+
+Lemma subst_a_WPair : forall x u a q b, replace x u (a_WPair a q b) = a_WPair (replace x u a) q (replace x u b).
+Proof. reflexivity. Qed.
+
+Lemma subst_a_SPair : forall x u a q b, replace x u (a_SPair a q b) = a_SPair (replace x u a) q (replace x u b).
+Proof. reflexivity. Qed.
+
+Lemma subst_a_Sum : forall x u a b, replace x u (a_Sum a b) = a_Sum (replace x u a) (replace x u b).
+Proof. reflexivity. Qed.
+
+Lemma subst_a_App : forall x u a q b, replace x u (a_App a q b) = a_App (replace x u a) q (replace x u b).
+Proof. reflexivity. Qed.
+
+Lemma subst_a_Inj1 : forall x u a, replace x u (a_Inj1 a) = a_Inj1 (replace x u a).
+Proof. reflexivity. Qed.
+
+Lemma subst_a_Inj2 : forall x u a, replace x u (a_Inj2 a) = a_Inj2 (replace x u a).
+Proof. reflexivity. Qed.
+
+Lemma subst_a_Proj1 : forall x u q a, replace x u (a_Proj1 q a) = a_Proj1 q (replace x u a).
+Proof. reflexivity. Qed.
+
+Lemma subst_a_Proj2 : forall x u q a, replace x u (a_Proj2 q a) = a_Proj2 q (replace x u a).
+Proof. reflexivity. Qed.
+
+Lemma subst_a_Case : forall x u q a b c, replace x u (a_Case q a b c) = a_Case q (replace x u a) (replace x u b) (replace x u c).
+Proof. reflexivity. Qed.
+
+Lemma subst_a_Type : forall x u s, replace x u (a_Type s) = a_Type s.
+Proof. reflexivity. Qed.
+
+Lemma subst_a_TyUnit : forall x u , replace x u (a_TyUnit ) = a_TyUnit .
+Proof. reflexivity. Qed.
+
+Lemma subst_a_TmUnit : forall x u , replace x u (a_TmUnit ) = a_TmUnit .
+Proof. reflexivity. Qed.
+Lemma Pi_ext : forall q a f g, (forall u, f u = g u) -> a_Pi q a f = a_Pi q a g.
+Proof. intros q a f g H; unfold a_Pi; now rewrite (quote_ext _ _ H). Qed.
+Lemma WSigma_ext : forall q a f g, (forall u, f u = g u) -> a_WSigma q a f = a_WSigma q a g.
+Proof. intros q a f g H; unfold a_WSigma; now rewrite (quote_ext _ _ H). Qed.
+Lemma SSigma_ext : forall q a f g, (forall u, f u = g u) -> a_SSigma q a f = a_SSigma q a g.
+Proof. intros q a f g H; unfold a_SSigma; now rewrite (quote_ext _ _ H). Qed.
+Lemma Abs_ext : forall q a f g, (forall u, f u = g u) -> a_Abs q a f = a_Abs q a g.
+Proof. intros q a f g H; unfold a_Abs; now rewrite (quote_ext _ _ H). Qed.
+Lemma LetPair_ext : forall q a f g, (forall u, f u = g u) -> a_LetPair q a f = a_LetPair q a g.
+Proof. intros q a f g H; unfold a_LetPair; now rewrite (quote_ext _ _ H). Qed.
 End Syntax.

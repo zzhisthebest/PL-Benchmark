@@ -1,6 +1,15 @@
 From Stdlib Require Import Arith Bool Lia.
 From Triage Require Import types subtypes.
 Fail Check Syntax.Q.
+Example replace_inside_quantifier x u f : Body f ->
+  exists g, Body g /\ replace x u (All f) = All g /\
+    g Leaf = replace x u (f Leaf).
+Proof.
+  intro B. destruct (replace_all x u f B) as [g [G [E H]]].
+  exists g. split; [exact G|]. split; [exact E|].
+  specialize (H Leaf). rewrite (replace_node x u Leaf), view_leaf in H. exact H.
+Qed.
+Print Assumptions replace_inside_quantifier.
 Example nested_fork_body f : Body f ->
   Body (fun a => All (fun b => Funty a (Funty b (f (Fork a b))))).
 Proof.

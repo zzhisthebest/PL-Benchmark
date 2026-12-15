@@ -9,6 +9,37 @@ Example case_does_not_bind (p:grade) (x y:tmvar) :
 Proof. apply S_Case1Beta; constructor. Qed.
 Print Assumptions case_does_not_bind.
 
+(* All five public binding constructors can replace a body by the
+   template obtained from the same fresh opening, in client code. *)
+Example reclose_all_binders q a f : Body f -> exists L, forall x,
+  x `notin` L -> let g := fun u => replace x u (f (a_Var_f x)) in
+  a_Pi q a f = a_Pi q a g /\
+  a_WSigma q a f = a_WSigma q a g /\
+  a_SSigma q a f = a_SSigma q a g /\
+  a_Abs q a f = a_Abs q a g /\
+  a_LetPair q a f = a_LetPair q a g.
+Proof.
+  intro B; destruct (instantiate_fresh f B) as [L H]; exists L.
+  intros x Fresh; cbv zeta; repeat split;
+    first [apply Pi_ext | apply WSigma_ext | apply SSigma_ext | apply Abs_ext | apply LetPair_ext]; exact (H x Fresh).
+Qed.
+
+(* The old progress witness was scoped on all but one variable. *)
+Example no_exceptional_name f k z :
+  Body f -> (exists x, scoped k (f (a_Var_f x))) -> scoped k (f (a_Var_f z)).
+Proof. intros B [x H]; eapply scoped_body_names; eauto. Qed.
+
+(* The old preservation witness changed a literal sort tag when called on
+   unit. Substitution does not rewrite an application’s literal type. *)
+Example preserves_sort_tag_on_unit f (names : atom -> tm) (tag : atom -> sort) p :
+  Body f -> (forall x, f (a_Var_f x) = a_App (names x) p (a_Type (tag x))) ->
+  exists x a, f a_TmUnit = a_App a p (a_Type (tag x)).
+Proof.
+  intros B H. destruct (instantiate_fresh f B) as [L HL].
+  destruct (atom_fresh L) as [x Fresh]. exists x, (replace x a_TmUnit (names x)).
+  now rewrite (HL x Fresh), H, subst_a_App, subst_a_Type.
+Qed.
+
 Fail Check Syntax.raw.
 Fail Check Syntax.opening.
 

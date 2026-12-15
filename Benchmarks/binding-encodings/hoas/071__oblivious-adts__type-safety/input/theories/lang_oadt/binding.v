@@ -267,6 +267,40 @@ Parameter name_bound_boxed_lit : forall l, local_name_bound (EBoxedLit l) = 0.
 Parameter under_abstract : forall x y e u,
   x <> y -> scoped 0 e -> local_name_bound u < String.length y ->
   under_atom x (abstract_atom y e) u = abstract_atom y (run (abstract_atom x e) u).
+Parameter run_unused : forall b x u, local_name_bound (run b (EFVar x)) < String.length x -> run b u = run b (EFVar x).
+Parameter subst_name : atom -> expr -> expr -> expr.
+Parameter subst_body : atom -> expr -> binder -> binder.
+Parameter subst_name_view : forall z u e, subst_name z u e = match view e with
+ | v_EBVar i => EBVar i
+ | v_EFVar x => if String.eqb z x then u else EFVar x
+ | v_EGVar x => EGVar x
+ | v_EUnitT => EUnitT
+ | v_EBool l => EBool l
+ | v_EProd a b => EProd (subst_name z u a) (subst_name z u b)
+ | v_ESum l a b => ESum l (subst_name z u a) (subst_name z u b)
+ | v_EPi l a b => EPi l (subst_name z u a) (subst_body z u b)
+ | v_EUnitV => EUnitV
+ | v_ELit l => ELit l
+ | v_EAbs l a b => EAbs l (subst_name z u a) (subst_body z u b)
+ | v_EApp a b => EApp (subst_name z u a) (subst_name z u b)
+ | v_ELet a b => ELet (subst_name z u a) (subst_body z u b)
+ | v_EIte l a b c => EIte l (subst_name z u a) (subst_name z u b) (subst_name z u c)
+ | v_EPair a b => EPair (subst_name z u a) (subst_name z u b)
+ | v_EProj l a => EProj l (subst_name z u a)
+ | v_EInj l h a b => EInj l h (subst_name z u a) (subst_name z u b)
+ | v_ECase l a b c => ECase l (subst_name z u a) (subst_body z u b) (subst_body z u c)
+ | v_EFold x a => EFold x (subst_name z u a)
+ | v_EUnfold x a => EUnfold x (subst_name z u a)
+ | v_ESec a => ESec (subst_name z u a)
+ | v_ETape a => ETape (subst_name z u a)
+ | v_EMux a b c => EMux (subst_name z u a) (subst_name z u b) (subst_name z u c)
+ | v_EBoxedLit l => EBoxedLit l
+ | v_EBoxedInj l a b => EBoxedInj l a b
+ end.
+Parameter run_at_fresh_name : forall b z u, local_name_bound (run b EUnitV) < String.length z ->
+  run b u = subst_name z u (run b (EFVar z)).
+Parameter subst_body_read : forall z u b y, z <> y -> scoped 0 u ->
+  run (subst_body z u b) (EFVar y) = subst_name z u (run b (EFVar y)).
 End HigherOrder.
 Module Export Syntax : HigherOrder.
 Inductive raw :=
@@ -782,4 +816,102 @@ Lemma under_abstract x y e u :
   x <> y -> scoped 0 e -> local_name_bound u < String.length y ->
   under_atom x (abstract_atom y e) u = abstract_atom y (run (abstract_atom x e) u).
 Proof. apply open_under_close. Qed.
+
+Local Lemma unused_slot e : forall k x u,
+  ceiling (at_depth k (EFVar x) e) < String.length x ->
+  at_depth k u e = at_depth k (EFVar x) e.
+Proof.
+  induction e; intros k z u H; simpl in *; try reflexivity.
+  all: try solve [destruct (k =? i) eqn:E; simpl in *; [lia|reflexivity]].
+  all: f_equal; match goal with IH : forall k x u, _ -> _ = ?r |- _ = _ =>
+    apply IH; lia end.
+Qed.
+Lemma run_unused : forall b x u, local_name_bound (run b (EFVar x)) < String.length x -> run b u = run b (EFVar x).
+Proof. intros b x u H; exact (unused_slot b 0 x u H). Qed.
+Fixpoint subst_name (z:atom) (u e:raw) {struct e} : raw := match e with
+ | r_EBVar i => e
+ | r_EFVar x => if String.eqb z x then u else e
+ | r_EGVar x => r_EGVar x
+ | r_EUnitT => r_EUnitT
+ | r_EBool l => r_EBool l
+ | r_EProd a b => r_EProd (subst_name z u a) (subst_name z u b)
+ | r_ESum l a b => r_ESum l (subst_name z u a) (subst_name z u b)
+ | r_EPi l a b => r_EPi l (subst_name z u a) (subst_name z u b)
+ | r_EUnitV => r_EUnitV
+ | r_ELit l => r_ELit l
+ | r_EAbs l a b => r_EAbs l (subst_name z u a) (subst_name z u b)
+ | r_EApp a b => r_EApp (subst_name z u a) (subst_name z u b)
+ | r_ELet a b => r_ELet (subst_name z u a) (subst_name z u b)
+ | r_EIte l a b c => r_EIte l (subst_name z u a) (subst_name z u b) (subst_name z u c)
+ | r_EPair a b => r_EPair (subst_name z u a) (subst_name z u b)
+ | r_EProj l a => r_EProj l (subst_name z u a)
+ | r_EInj l h a b => r_EInj l h (subst_name z u a) (subst_name z u b)
+ | r_ECase l a b c => r_ECase l (subst_name z u a) (subst_name z u b) (subst_name z u c)
+ | r_EFold x a => r_EFold x (subst_name z u a)
+ | r_EUnfold x a => r_EUnfold x (subst_name z u a)
+ | r_ESec a => r_ESec (subst_name z u a)
+ | r_ETape a => r_ETape (subst_name z u a)
+ | r_EMux a b c => r_EMux (subst_name z u a) (subst_name z u b) (subst_name z u c)
+ | r_EBoxedLit l => r_EBoxedLit l
+ | r_EBoxedInj l a b => e
+ end.
+Definition subst_body (z:atom) (u:expr) (b:binder) : binder := subst_name z u b.
+Lemma subst_name_view : forall z u e, subst_name z u e = match view e with
+ | v_EBVar i => EBVar i
+ | v_EFVar x => if String.eqb z x then u else EFVar x
+ | v_EGVar x => EGVar x
+ | v_EUnitT => EUnitT
+ | v_EBool l => EBool l
+ | v_EProd a b => EProd (subst_name z u a) (subst_name z u b)
+ | v_ESum l a b => ESum l (subst_name z u a) (subst_name z u b)
+ | v_EPi l a b => EPi l (subst_name z u a) (subst_body z u b)
+ | v_EUnitV => EUnitV
+ | v_ELit l => ELit l
+ | v_EAbs l a b => EAbs l (subst_name z u a) (subst_body z u b)
+ | v_EApp a b => EApp (subst_name z u a) (subst_name z u b)
+ | v_ELet a b => ELet (subst_name z u a) (subst_body z u b)
+ | v_EIte l a b c => EIte l (subst_name z u a) (subst_name z u b) (subst_name z u c)
+ | v_EPair a b => EPair (subst_name z u a) (subst_name z u b)
+ | v_EProj l a => EProj l (subst_name z u a)
+ | v_EInj l h a b => EInj l h (subst_name z u a) (subst_name z u b)
+ | v_ECase l a b c => ECase l (subst_name z u a) (subst_body z u b) (subst_body z u c)
+ | v_EFold x a => EFold x (subst_name z u a)
+ | v_EUnfold x a => EUnfold x (subst_name z u a)
+ | v_ESec a => ESec (subst_name z u a)
+ | v_ETape a => ETape (subst_name z u a)
+ | v_EMux a b c => EMux (subst_name z u a) (subst_name z u b) (subst_name z u c)
+ | v_EBoxedLit l => EBoxedLit l
+ | v_EBoxedInj l a b => EBoxedInj l a b
+ end.
+Proof. intros z u e; destruct e; reflexivity. Qed.
+Local Lemma fresh_instance e : forall k z u, ceiling e < String.length z ->
+  at_depth k u e = subst_name z u (at_depth k (EFVar z) e).
+Proof.
+  induction e; intros k z u F; simpl in *; try reflexivity.
+  { destruct (k =? i); simpl; [now rewrite String.eqb_refl|reflexivity]. }
+  { destruct (String.eqb z x) eqn:E; [apply String.eqb_eq in E; subst; lia|reflexivity]. }
+  all: f_equal; match goal with IH : forall _ _ _, _ -> _ = _ |- _ => apply IH; lia end.
+Qed.
+Lemma run_at_fresh_name : forall b z u, local_name_bound (run b EUnitV) < String.length z ->
+  run b u = subst_name z u (run b (EFVar z)).
+Proof. intros b z u F. unfold local_name_bound, run in F. rewrite probe in F.
+  apply fresh_instance; exact F. Qed.
+Local Lemma opening_above e : forall k n a, n <= k -> scoped n e -> at_depth k a e=e.
+Proof.
+  induction e; intros k n v L C; simpl in *; try reflexivity.
+  { destruct (k =? i) eqn:E; [apply Nat.eqb_eq in E; lia|reflexivity]. }
+  all: f_equal; match goal with IH : forall _ _ _, _ -> _ -> _ = ?t |- _ = ?t =>
+    first [apply IH with (n:=n); [lia|tauto]|apply IH with (n:=S n); [lia|tauto]] end.
+Qed.
+Local Lemma subst_open_read e : forall k z u y, z <> y -> scoped 0 u ->
+  at_depth k (EFVar y) (subst_name z u e) = subst_name z u (at_depth k (EFVar y) e).
+Proof.
+  induction e; intros k z u y N C; simpl; try reflexivity.
+  { destruct (k =? i); simpl; [apply String.eqb_neq in N; now rewrite N|reflexivity]. }
+  { destruct (String.eqb z x); simpl; [apply opening_above with (n:=0); [lia|exact C]|reflexivity]. }
+  all: f_equal; auto.
+Qed.
+Lemma subst_body_read : forall z u b y, z <> y -> scoped 0 u ->
+  run (subst_body z u b) (EFVar y) = subst_name z u (run b (EFVar y)).
+Proof. intros; apply subst_open_read; assumption. Qed.
 End Syntax.

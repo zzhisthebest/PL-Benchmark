@@ -239,6 +239,7 @@ Parameter scoped_run : forall k b x,scoped_body k b <-> scoped k (run b (e_var_f
 Parameter body_const : forall e,Body (fun _=>e).
 Parameter under_replace_fresh : forall x u b z,z<>x -> z \notin binder_names b -> z \notin names u -> scoped 0 u ->
  under_replace x u b=abstract z (replace x u (run b (e_var_f z))).
+Parameter under_replace_run : forall x u b a, scoped 0 u -> run (under_replace x u b) (replace x u a) = replace x u (run b a).
 End HigherOrder.
 
 Module Export Syntax : HigherOrder.
@@ -657,4 +658,22 @@ Proof. induction e; intros k z x u N F G C; cbn in *; cmp;
 Lemma under_replace_fresh : forall x u b z,z<>x -> z \notin binder_names b -> z \notin names u -> scoped 0 u ->
  under_replace x u b=abstract z (replace x u (run b (e_var_f z))).
 Proof. intros; symmetry; apply close_replaced; assumption. Qed.
+
+Local Lemma fill_scoped e : forall j a, scoped j e -> fill j a e = e.
+Proof.
+  induction e; intros j a C; simpl in *; try reflexivity.
+  all: try solve [destruct (lt_eq_lt_dec n j) as [[?|?]|?]; [reflexivity|lia|lia]].
+  all: f_equal; match goal with IH : forall j a, _ -> _ = ?v |- _ = ?v =>
+    apply IH; tauto end.
+Qed.
+Local Lemma replace_fill e : forall k x u a, scoped 0 u ->
+  fill k (replace x u a) (replace x u e) = replace x u (fill k a e).
+Proof.
+  induction e; intros k z u a C; simpl; cmp; simpl; try reflexivity.
+  all: try solve [match goal with |- context [Atom.eq_dec ?z ?y] =>
+    destruct (Atom.eq_dec z y); simpl; [apply fill_scoped; eapply closed_in_larger; [|exact C]; lia|reflexivity] end].
+  all: f_equal; auto.
+Qed.
+Lemma under_replace_run : forall x u b a, scoped 0 u -> run (under_replace x u b) (replace x u a) = replace x u (run b a).
+Proof. intros; apply replace_fill; assumption. Qed.
 End Syntax.

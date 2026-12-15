@@ -121,6 +121,9 @@ Parameter from_abs : forall x y A B e u,
     trm_abs (from_atom x A u) (from_atom x B u) (from_atom y (from_atom x e u)).
 Parameter body_star : Body (fun _=>trm_star).
 Parameter body_anno : forall f g,Body f -> Body g -> Body (fun u=>trm_anno (f u) (g u)).
+Parameter subst_trm_castdn : forall x u a, from_atom x (trm_castdn a) u = trm_castdn (from_atom x a u).
+Parameter subst_trm_castup : forall x u a b, from_atom x (trm_castup a b) u = trm_castup (from_atom x a u) (from_atom x b u).
+Parameter subst_trm_anno : forall x u a b, from_atom x (trm_anno a b) u = trm_anno (from_atom x a u) (from_atom x b u).
 End HOAS.
 Module Export Syntax : HOAS.
 Inductive raw : Set :=
@@ -392,4 +395,14 @@ Proof.
   intros. unfold from_atom, trm_abs. rewrite !quote_inst.
   unfold inst. simpl. f_equal. now apply open_under_close.
 Qed.
+
+
+Lemma subst_trm_castdn : forall x u a, from_atom x (trm_castdn a) u = trm_castdn (from_atom x a u).
+Proof. reflexivity. Qed.
+
+Lemma subst_trm_castup : forall x u a b, from_atom x (trm_castup a b) u = trm_castup (from_atom x a u) (from_atom x b u).
+Proof. reflexivity. Qed.
+
+Lemma subst_trm_anno : forall x u a b, from_atom x (trm_anno a b) u = trm_anno (from_atom x a u) (from_atom x b u).
+Proof. reflexivity. Qed.
 End Syntax.

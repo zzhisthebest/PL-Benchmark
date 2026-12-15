@@ -5,6 +5,23 @@ Print Assumptions pack_view.
 Print Assumptions body_template.
 Print Assumptions fresh_eta.
 
+(* Exercise both higher-order constructors from outside the sealed module:
+   substitute under an arbitrary binder, not just a preselected template. *)
+Example subst_under_public_binders a T b : Body b -> exists L, forall y,
+  y `notin` L -> forall x v, x <> y -> y `notin` free_names v ->
+  scoped 0 (b (exp_fvar y)) ->
+  let newbody := from_atom y (from_atom x (b (exp_fvar y)) v) in
+  from_atom x (exp_abs T b) v = exp_abs T newbody /\
+  from_atom x (exp_let a b) v = exp_let (from_atom x a v) newbody.
+Proof.
+  intro B; destruct (instantiate_fresh b B) as [L I]; exists L.
+  intros y Fy x v Ne Fv Sc; cbv zeta.
+  pose proof (exp_abs_ext T _ _ (I y Fy)) as A.
+  pose proof (exp_let_ext a _ _ (I y Fy)) as E.
+  split; [rewrite A; now apply from_atom_abs | rewrite E; now apply from_atom_let].
+Qed.
+Print Assumptions subst_under_public_binders.
+
 (* A runtime argument must be inserted unchanged below a lambda. *)
 Example nested_seal_argument (x y:atom) (l:label) (T:typ) :
   x <> y ->
@@ -85,3 +102,30 @@ Example updating_a_cell_returns_its_old_open_closure (s:store) (l:label) (x:atom
     (LabelMapImpl.add l (exp_ref l) s).
 Proof. cbv zeta. intro H. apply red_set_box_ref; [exact W|eapply W; exact H|constructor|exact H]. Qed.
 Print Assumptions updating_a_cell_returns_its_old_open_closure.
+
+(* In the old countermodel, the same lambda returned a singleton record
+   on every name but unboxed the empty record on this value. *)
+Section RecordLabel.
+Let empty_e := exp_record rec_empty.
+Let field x := exp_record (rec_exp x empty_e rec_empty).
+Local Lemma field_subst x y u : from_atom x (field y) u = field y.
+Proof. unfold field, empty_e; now rewrite subst_record, subst_field, subst_record, !subst_empty. Qed.
+Example name_cannot_turn_a_field_into_an_unbox f :
+  Body f ->
+  (forall x, f (exp_fvar x) = exp_abs typ_top (fun _ => field x)) ->
+  exists x, f empty_e = exp_abs typ_top (fun _ => field x).
+Proof.
+  intros B N. destruct (instantiate_fresh f B) as [L HL].
+  destruct (atom_fresh L) as [x Hx]. exists x. rewrite (HL x Hx), N.
+  destruct (atom_fresh ({{x}} `union` free_names empty_e)) as [y Hy].
+  assert (E : exp_abs typ_top (fun _ => field x) =
+              exp_abs typ_top (from_atom y (field x))).
+  { apply exp_abs_ext. intro u; symmetry; apply field_subst. }
+  rewrite E, from_atom_abs, field_subst.
+  - reflexivity.
+  - fsetdec.
+  - unfold field, empty_e. rewrite scoped_view, view_exp_record, scoped_rview, view_rec_exp.
+    rewrite scoped_view, view_exp_record, scoped_rview, view_rec_empty. tauto.
+  - fsetdec.
+Qed.
+End RecordLabel.

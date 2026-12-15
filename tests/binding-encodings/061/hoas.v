@@ -5,6 +5,23 @@ Print Assumptions pack_view.
 Print Assumptions body_template.
 Print Assumptions fresh_eta.
 
+(* Exercise both higher-order constructors from outside the sealed module:
+   substitute under an arbitrary binder, not just a preselected template. *)
+Example subst_under_public_binders a T b : Body b -> exists L, forall y,
+  y `notin` L -> forall x v, x <> y -> y `notin` free_names v ->
+  scoped 0 (b (exp_fvar y)) ->
+  let newbody := from_atom y (from_atom x (b (exp_fvar y)) v) in
+  from_atom x (exp_abs T b) v = exp_abs T newbody /\
+  from_atom x (exp_let a b) v = exp_let (from_atom x a v) newbody.
+Proof.
+  intro B; destruct (instantiate_fresh b B) as [L I]; exists L.
+  intros y Fy x v Ne Fv Sc; cbv zeta.
+  pose proof (exp_abs_ext T _ _ (I y Fy)) as A.
+  pose proof (exp_let_ext a _ _ (I y Fy)) as E.
+  split; [rewrite A; now apply from_atom_abs | rewrite E; now apply from_atom_let].
+Qed.
+Print Assumptions subst_under_public_binders.
+
 (* A runtime argument must be inserted unchanged below a lambda. *)
 Example nested_seal_argument (x y:atom) (l:label) (T:typ) :
   x <> y ->
@@ -80,3 +97,22 @@ Example reading_through_a_seal_preserves_the_open_value (s:store) (l:label) (x:a
   red (exp_unbox (exp_seal (exp_ref l))) s (exp_seal old) s.
 Proof. cbv zeta. intro H. apply red_unbox_sealed_ref; [exact W|eapply W; exact H|exact H]. Qed.
 Print Assumptions reading_through_a_seal_preserves_the_open_value.
+
+(* The proposed countermodel needs b to return a one-field record on
+   every fresh name, but the empty record on the runtime argument. *)
+Example no_disappearing_record_field (b : exp -> exp) (names : atoms) :
+  let unit := exp_record rec_empty in
+  Body b ->
+  (forall x, x `notin` names -> b (exp_fvar x) = exp_record (rec_exp x unit rec_empty)) ->
+  b unit <> unit.
+Proof.
+  cbv zeta. intros B OnNames Empty.
+  destruct (instantiate_fresh b B) as [L Instantiate].
+  destruct (atom_fresh (L `union` names)) as [x Fresh].
+  rewrite (Instantiate x), OnNames in Empty by fsetdec.
+  rewrite subst_record, subst_field, subst_record, !subst_empty in Empty.
+  apply (f_equal view) in Empty; rewrite !view_exp_record in Empty.
+  injection Empty as E. apply (f_equal rview) in E.
+  rewrite view_rec_exp, view_rec_empty in E. discriminate.
+Qed.
+Print Assumptions no_disappearing_record_field.

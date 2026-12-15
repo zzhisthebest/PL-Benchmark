@@ -70,3 +70,25 @@ Proof.
   - intros y Hy. apply pos_arrow; [apply pos_fvar_y; fsetdec|apply pos_fvar_x].
 Qed.
 Print Assumptions amber_tracks_both_polarities.
+
+(* Regression: opening an outer binder under a renamed label cannot
+   rearrange the arrow inside an inner binder (the parity countermodel). *)
+Example nested_opening_preserves_arrow r f c h a b :
+  Body f -> Body h ->
+  (forall d, List.In d (support (All f)) -> r d = d) ->
+  f (Const c) = All h ->
+  (forall u, h u = Funty (a u) (b u)) ->
+  exists k, Body k /\ f (Const (r c)) = All k /\
+    forall u, k (rename_labels r u) =
+      Funty (rename_labels r (a u)) (rename_labels r (b u)).
+Proof.
+  intros F H Fixed Open Arrow.
+  destruct (rename_all r f F) as [g [G [Eg Og]]].
+  rewrite (rename_fixed _ _ Fixed) in Eg.
+  pose proof (all_inj _ _ F G Eg) as FG.
+  destruct (rename_all r h H) as [k [K [Ek Ok]]].
+  exists k; split; [exact K|]. split.
+  - rewrite (FG (Const (r c))), <- rename_const, <- Og, Open. exact Ek.
+  - intro u. now rewrite <- Ok, Arrow, rename_fun.
+Qed.
+Print Assumptions nested_opening_preserves_arrow.

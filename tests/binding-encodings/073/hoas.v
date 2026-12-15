@@ -5,6 +5,18 @@ Local Open Scope order_scope.
 Fail Check Syntax.raw.
 Fail Check Syntax.opening.
 
+Example public_condition_stays_true f h :
+  Body f ->
+  (forall x, f (a_Var_f x) = a_If a_True a_True (h x)) ->
+  forall u, exists b, f u = a_If a_True a_True b.
+Proof.
+  intros B H u. destruct (instantiate_fresh f B) as [L E].
+  destruct (atom_fresh L) as [x Fresh].
+  rewrite (E x Fresh u) (H x) subst_a_If replace_true.
+  eexists; reflexivity.
+Qed.
+Print Assumptions public_condition_stays_true.
+
 (* A public Boolean inserted below another binder must keep its value. *)
 Example nested_hidden_body_keeps_true p x y :
   x <> y ->

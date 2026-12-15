@@ -20,6 +20,24 @@ Definition is_body := Body.
 Coercion typ_fvar : atom >-> dtype.
 Definition fv_tt (t:typ) := List.fold_right
  (fun c s=>match c with Labels.free_tag x=>add x s|_=>s end) Metatheory.empty (support t).
+(* Object-language free variables are labels; [replace] is for kernel probes. *)
+Definition subst_name x := replace_label
+  (fun c => match c with
+   | Labels.free_tag y => if Atom.eq_dec x y then true else false
+   | _ => false
+   end).
+Lemma open_at_fresh_name : forall f x u, is_body f -> x \notin fv_tt (typ_mu f) ->
+  subst_name x u (f (typ_fvar x)) = f u.
+Proof.
+  intros f x u F Fresh. unfold subst_name, typ_fvar.
+  apply instantiate_label; [exact F| |destruct (Atom.eq_dec x x); congruence].
+  unfold fv_tt, typ_mu in Fresh.
+  generalize dependent Fresh. generalize (support (All f)) as cs.
+  intros cs. induction cs as [|c cs IH]; simpl; intros Fresh d D; [contradiction|].
+  destruct c; simpl in Fresh; destruct D as [<-|D]; simpl; try reflexivity;
+    try (apply IH; [fsetdec|assumption]).
+  destruct (Atom.eq_dec x x0); subst; [exfalso; fsetdec|reflexivity].
+Qed.
 Inductive type : typ -> Prop :=
   | type_top :
       type typ_top

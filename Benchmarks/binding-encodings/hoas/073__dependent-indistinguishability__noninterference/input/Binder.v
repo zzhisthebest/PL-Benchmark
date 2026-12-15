@@ -234,6 +234,26 @@ Parameter body_template : forall f, Body f <-> exists x t, forall u,f u=replace 
 Parameter fresh_eta : forall f g, Body f -> Body g -> exists L:atoms,
  forall x, ~ AtomSetImpl.In x L -> f (a_Var_f x)=g (a_Var_f x) -> forall u,f u=g u.
 Parameter body_head : forall f, Body f -> (forall u,f u=u) \/ (forall u v,head (view (f u))=head (view (f v))).
+Parameter instantiate_fresh : forall f, Body f -> exists L:atoms, forall x, ~ AtomSetImpl.In x L ->
+  forall u, f u = replace x u (f (a_Var_f x)).
+Parameter subst_a_If : forall x u a b c, replace x u (a_If a b c) = a_If (replace x u a) (replace x u b) (replace x u c).
+Parameter subst_a_False : forall x u, replace x u (a_False) = a_False.
+Parameter subst_a_TyUnit : forall x u, replace x u (a_TyUnit) = a_TyUnit.
+Parameter subst_a_TmUnit : forall x u, replace x u (a_TmUnit) = a_TmUnit.
+Parameter subst_a_Type : forall x u s, replace x u (a_Type s) = a_Type s.
+Parameter subst_a_App : forall x u a q b, replace x u (a_App a q b) = a_App (replace x u a) q (replace x u b).
+Parameter subst_a_CEq : forall x u q a b r c, replace x u (a_CEq q a b r c) = a_CEq q (replace x u a) (replace x u b) r (replace x u c).
+Parameter subst_a_Refl : forall x u, replace x u (a_Refl) = a_Refl.
+Parameter subst_a_Transp : forall x u a b, replace x u (a_Transp a b) = a_Transp (replace x u a) (replace x u b).
+Parameter subst_a_T : forall x u q a, replace x u (a_T q a) = a_T q (replace x u a).
+Parameter subst_a_Box : forall x u q a, replace x u (a_Box q a) = a_Box q (replace x u a).
+Parameter subst_a_Unbox : forall x u q a, replace x u (a_Unbox q a) = a_Unbox q (replace x u a).
+Parameter subst_a_SPair : forall x u a q b, replace x u (a_SPair a q b) = a_SPair (replace x u a) q (replace x u b).
+Parameter subst_a_Proj1 : forall x u q a, replace x u (a_Proj1 q a) = a_Proj1 q (replace x u a).
+Parameter subst_a_Proj2 : forall x u q a, replace x u (a_Proj2 q a) = a_Proj2 q (replace x u a).
+Parameter Abs_ext : forall q a f g, (forall u, f u = g u) -> a_Abs q a f = a_Abs q a g.
+Parameter Pi_ext : forall q a f g, (forall u, f u = g u) -> a_Pi q a f = a_Pi q a g.
+Parameter SSigma_ext : forall q a f g, (forall u, f u = g u) -> a_SSigma q a f = a_SSigma q a g.
 End HOAS.
 Module Export Syntax : HOAS.
 Inductive raw : Type :=
@@ -832,4 +852,47 @@ Proof.
   rewrite !quote_inst.
   simpl. f_equal. now apply open_under_close.
 Qed.
+Lemma instantiate_fresh : forall f, Body f -> exists L:atoms, forall x, ~ AtomSetImpl.In x L ->
+  forall u, f u = replace x u (f (a_Var_f x)).
+Proof.
+  intros f [w H]. exists (fv w). intros x Fresh u.
+  rewrite (H u). rewrite (H (a_Var_f x)). unfold replace, inst, a_Var_f.
+  now rewrite (cancel w 0 x Fresh).
+Qed.
+Lemma subst_a_If : forall x u a b c, replace x u (a_If a b c) = a_If (replace x u a) (replace x u b) (replace x u c).
+Proof. reflexivity. Qed.
+Lemma subst_a_False : forall x u, replace x u (a_False) = a_False.
+Proof. reflexivity. Qed.
+Lemma subst_a_TyUnit : forall x u, replace x u (a_TyUnit) = a_TyUnit.
+Proof. reflexivity. Qed.
+Lemma subst_a_TmUnit : forall x u, replace x u (a_TmUnit) = a_TmUnit.
+Proof. reflexivity. Qed.
+Lemma subst_a_Type : forall x u s, replace x u (a_Type s) = a_Type s.
+Proof. reflexivity. Qed.
+Lemma subst_a_App : forall x u a q b, replace x u (a_App a q b) = a_App (replace x u a) q (replace x u b).
+Proof. reflexivity. Qed.
+Lemma subst_a_CEq : forall x u q a b r c, replace x u (a_CEq q a b r c) = a_CEq q (replace x u a) (replace x u b) r (replace x u c).
+Proof. reflexivity. Qed.
+Lemma subst_a_Refl : forall x u, replace x u (a_Refl) = a_Refl.
+Proof. reflexivity. Qed.
+Lemma subst_a_Transp : forall x u a b, replace x u (a_Transp a b) = a_Transp (replace x u a) (replace x u b).
+Proof. reflexivity. Qed.
+Lemma subst_a_T : forall x u q a, replace x u (a_T q a) = a_T q (replace x u a).
+Proof. reflexivity. Qed.
+Lemma subst_a_Box : forall x u q a, replace x u (a_Box q a) = a_Box q (replace x u a).
+Proof. reflexivity. Qed.
+Lemma subst_a_Unbox : forall x u q a, replace x u (a_Unbox q a) = a_Unbox q (replace x u a).
+Proof. reflexivity. Qed.
+Lemma subst_a_SPair : forall x u a q b, replace x u (a_SPair a q b) = a_SPair (replace x u a) q (replace x u b).
+Proof. reflexivity. Qed.
+Lemma subst_a_Proj1 : forall x u q a, replace x u (a_Proj1 q a) = a_Proj1 q (replace x u a).
+Proof. reflexivity. Qed.
+Lemma subst_a_Proj2 : forall x u q a, replace x u (a_Proj2 q a) = a_Proj2 q (replace x u a).
+Proof. reflexivity. Qed.
+Lemma Abs_ext : forall q a f g, (forall u, f u = g u) -> a_Abs q a f = a_Abs q a g.
+Proof. intros q a f g E. unfold a_Abs. now rewrite (quote_ext f g E). Qed.
+Lemma Pi_ext : forall q a f g, (forall u, f u = g u) -> a_Pi q a f = a_Pi q a g.
+Proof. intros q a f g E. unfold a_Pi. now rewrite (quote_ext f g E). Qed.
+Lemma SSigma_ext : forall q a f g, (forall u, f u = g u) -> a_SSigma q a f = a_SSigma q a g.
+Proof. intros q a f g E. unfold a_SSigma. now rewrite (quote_ext f g E). Qed.
 End Syntax.

@@ -75,6 +75,9 @@ Parameter body2_fork : forall f g, Body2 f -> Body2 g ->
 Parameter body2_apply : forall f g, Body f -> Body2 g ->
   Body2 (fun a b => f (g a b)).
 Parameter body2_all : forall f, Body2 f -> Body (fun a => All (f a)).
+Parameter replace_all : forall x u f, Body f ->
+  exists g, Body g /\ replace x u (All f) = All g /\
+    forall v, g (replace x u v) = replace x u (f v).
 End BINDING.
 
 Module Export Syntax : BINDING.
@@ -402,6 +405,24 @@ Proof.
   rewrite bind_ren with (h:=@V nat); [apply bind_id; reflexivity | reflexivity].
 Qed.
 
+Lemma replace_all : forall x u f, Body f ->
+  exists g, Body g /\ replace x u (All f) = All g /\
+    forall v, g (replace x u v) = replace x u (f v).
+Proof.
+  intros x u f [b E].
+  rewrite (all_ext f (inst b) E), repack.
+  set (b' := bind (fun o => match o with
+    | Some a => ren (@Some nat) (replace x u (Var a))
+    | None => V None end) b).
+  exists (inst b'). split; [eexists; reflexivity |].
+  split; [rewrite repack; reflexivity |].
+  intro v. rewrite E. unfold b', inst.
+  rewrite bind_comp with (h:=fun a => match a with
+    | Some z => replace x u (Var z) | None => replace x u v end).
+  - symmetry. apply bind_comp. intros [y|]; simpl; auto.
+  - intros [y|]; simpl; auto.
+    rewrite bind_ren with (h:=@V nat); [apply bind_id; reflexivity | reflexivity].
+Qed.
 End Syntax.
 
 Fixpoint bind_many (xs:list nat) (t:dtype) : dtype := match xs with nil=>t | x::r=>All (fun u=>replace x u (bind_many r t)) end.
