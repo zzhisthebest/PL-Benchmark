@@ -1,0 +1,8 @@
+Consistency of a Dependent Calculus of Indistinguishability (artifact).
+Yiyun Liu, Jonathan Chan and Stephanie Weirich.
+https://doi.org/10.5281/zenodo.14252132
+CC BY 4.0, including warranty disclaimer:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+PL-Benchmark extracted definitions and the consistency goal, omitted proofs
+and adapted the module structure and notation for each proof assistant.

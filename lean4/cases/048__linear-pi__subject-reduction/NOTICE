@@ -1,0 +1,8 @@
+Soundness of Typed Transitions in the Linear π-Calculus.
+https://github.com/marcogiunti/Linear-Pi-Calculus/tree/48d74641ee8f6bd8f8c22dfe2e44684cf40a0a2f
+
+PL-Benchmark modified the source under GNU GPL version 3. See the
+accompanying license for the terms and warranty disclaimer.
+2026-11-30: extracted definitions and goals and omitted target proofs.
+2026-12-01: translated the task to Lean 4.
+2026-12-02: translated the task to Isabelle/HOL.

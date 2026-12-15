@@ -1,0 +1,6 @@
+This task uses the Mathematical Components ssreflect library for Rocq.
+The compiled files under input/.rocq-deps/mathcomp/ are distributed under
+CeCILL-B. See LICENSE, particularly Articles 8 and 9 on the limited
+warranty and limitations of liability. Author credits are in AUTHORS and
+INITIAL_AUTHORS.md. Full sources for MathComp 1.19.0:
+https://github.com/math-comp/math-comp/tree/mathcomp-1.19.0
