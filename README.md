@@ -38,11 +38,29 @@ and liability.
 
 ## Try a task
 
-With Rocq 9.1.0 and GNU Make installed, open a case such as [001](Benchmarks/rocq/001__uniform-intersection__typability). Read its `card.md`, complete the proofs in `input/Task.v`, then run `make` from `input/`. The starter is intentionally incomplete. Keep the supplied definitions and statements unchanged. Each card lists the permitted axioms.
+Use GNU Make and **Rocq 9.1.0 built with OCaml 4.14.0**. The precompiled
+`.vo` files in `input/.rocq-deps/` require the OCaml version used to build
+the bundled libraries. Run `rocq -v` to check both versions.
+
+Open a case such as [001](Benchmarks/rocq/001__uniform-intersection__typability). Read its `card.md`, complete the proofs in `input/Task.v`, then run `make` from `input/`. The starter is intentionally incomplete. Keep the supplied definitions and statements unchanged. Each card lists the permitted axioms.
 
 For a local offline agent run, expose only that case's card and the contents of its `input/` directory, including any hidden `.rocq-deps/`. Keep the source index and distribution materials outside the agent workspace.
 
-## Run Claude Code on Linux
+## Evaluate Your Model
+
+The [running guide](running/README.md) covers Claude Code and Codex. For
+Claude Sonnet 5.5 on Linux, check case 001 without calling the model, then
+run that case with a ten-minute budget.
+
+```bash
+./running/run_claude.sh sonnet --prepare 001
+./running/run_claude.sh sonnet 1 600 001
+```
+
+See [reproducing the experiments](results/README.md#reproducing-the-experiments)
+to plot the published results and retrieve archived submissions.
+
+### Run Claude Code on Linux
 
 From a clone on Ubuntu/Debian, run either command as a regular user:
 

@@ -186,12 +186,14 @@ def verify_isolation(workspace):
         "/bin/bash", "-c",
         f"test -f /workspace/{task_name(workspace)} && "
         "test -f /workspace/card.md && "
+        "test ! -w /workspace/card.md && "
+        f"test ! -w /workspace/{task_name(workspace)}.orig && "
         f"test ! -e {shlex.quote(str(ROOT))} && "
         f"test ! -e {shlex.quote(str(WORKSPACE_ROOT))} && "
         f"test ! -e {shlex.quote(str(Path.home() / '.claude'))} && "
         f"test ! -e {shlex.quote(str(Path.home() / '.codex'))} && "
         "touch /workspace/.isolation-write-test"
-    ])
+    ], offline=True)
     subprocess.run(probe, check=True, stdout=subprocess.DEVNULL,
                    stderr=subprocess.PIPE, text=True)
     (workspace / ".isolation-write-test").unlink()
@@ -460,6 +462,11 @@ def main(parser, args, harness=CLAUDE):
         workspace = prepare()
         try:
             check_sandbox(workspace, min(300, args.timeout))
+            if harness is CLAUDE and "PLBENCH_CLAUDE" in os.environ:
+                harness.prepare(workspace)
+                command = isolated_command(workspace, ["/mnt/claude", "--version"],
+                                           offline=True, harness_args=harness.sandbox_args(workspace))
+                subprocess.run(command, check=True, timeout=30, env={})
             print(f"[OK] {args.benchmark}: sandbox preflight passed")
         finally:
             cleanup_workspace(workspace)
