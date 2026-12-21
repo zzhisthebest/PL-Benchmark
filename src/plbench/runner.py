@@ -26,12 +26,28 @@ WORKSPACE_ROOT = OUTPUT_ROOT / ".workspaces"
 _ACTIVE_WORKSPACES = set()
 _RESEARCH_PROJECTS = {}
 
-def _save_trace(trace_dir, problem, raw_stdout):
+def _redact(value, tokens):
+    if isinstance(value, str):
+        for token in tokens:
+            value = value.replace(token, "[REDACTED]")
+    elif isinstance(value, dict):
+        return {key: _redact(item, tokens) for key, item in value.items()}
+    elif isinstance(value, list):
+        return [_redact(item, tokens) for item in value]
+    return value
+
+def _save_trace(trace_dir, problem, raw_stdout, tokens):
     trace_dir.mkdir(parents=True, exist_ok=True)
-    with (trace_dir / f"{problem}.jsonl").open("a") as stream:
-        stream.write(raw_stdout)
-        if raw_stdout and not raw_stdout.endswith("\n"):
-            stream.write("\n")
+    with (trace_dir / f"{problem}.jsonl").open("a", encoding="utf-8") as stream:
+        for line in raw_stdout.split("\n"):
+            if not line.strip():
+                continue
+            try:
+                event = json.loads(line)
+                record = json.dumps(_redact(event, tokens), allow_nan=False)
+            except ValueError:
+                record = json.dumps({"type": "trace_error", "raw": _redact(line, tokens)})
+            stream.write(record + "\n")
 
 def trace_events(lines):
     for line in lines:
@@ -266,12 +282,11 @@ def run_agent(problem, workspace, timeout, trace_dir, session_id=None,
         if isinstance(stderr, bytes):
             stderr = stderr.decode(errors="replace")
         exit_status, returncode = "timeout", None
-    token = env.get("CLAUDE_CODE_OAUTH_TOKEN")
-    if token:
-        stdout, stderr = (s.replace(token, "[REDACTED]") for s in (stdout, stderr))
-    _save_trace(trace_dir, problem, stdout)
+    tokens = [env[key] for key in ("CLAUDE_CODE_OAUTH_TOKEN", "ANTHROPIC_AUTH_TOKEN")
+              if env.get(key)]
+    _save_trace(trace_dir, problem, stdout, tokens)
     with (trace_dir / f"{problem}.stderr.log").open("a") as stream:
-        stream.write(stderr)
+        stream.write(_redact(stderr, tokens))
     metrics, next_session = harness.read_result(stdout)
     return {
         "exit": exit_status, "returncode": returncode,

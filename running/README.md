@@ -43,6 +43,10 @@ PYTHONPATH=src python3 -m plbench.codex --benchmark-root Benchmarks/rocq \
   --tag gpt62sol_codex_high_18000s --output-root benchmarkResults/pl_benchmark/gpt62sol_codex_high_18000s
 ```
 
+The runner redacts literal authentication tokens in JSON string values
+and plain-text stderr. It stores incomplete or invalid stdout lines as
+JSONL records with `type: trace_error` and the redacted text in `raw`.
+
 The Claude and follow-up launchers accept `PLBENCH_RESULTS_DIR` as the
 parent directory for outputs, defaulting to `benchmarkResults/`. Use a fresh
 directory for independent repeats. Claude runs save `results_<tag>.json`,
