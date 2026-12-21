@@ -11,24 +11,43 @@ New [model runs](../running/README.md) write to the ignored
 
 ## Reproducing the experiments
 
-### Plot the published comparisons
+### Reproduce the paper's results
 
-Run from the repository root with Python 3.9–3.12. These commands require
-no model credentials.
+Run from the repository root with Python 3.9–3.12. Only the published
+JSON and CSV files are needed. No model account, proof assistant, or
+experiment rerun is required.
 
 ```bash
 python3 -m venv .tools/plots
 .tools/plots/bin/python -m pip install -r results/requirements.txt
-MPLBACKEND=Agg .tools/plots/bin/python results/plot_comparisons.py
+export MPLBACKEND=Agg
+.tools/plots/bin/python results/plot_main.py
+.tools/plots/bin/python results/plot_comparisons.py
+.tools/plots/bin/python results/plot_proof_size.py
 ```
 
-The [plotting script](plot_comparisons.py) adapts `figures/plot_rq2.py`
-and `figures/plot_rq3.py` from manuscript commit `afc3adf` to the audited
-JSON files, including HOAS. It writes `rq2-comparison.pdf` and
-`rq3-encodings.pdf` under `benchmarkResults/figures/`. Curves count all
-successful cases. Boxes use the same cases across configurations, with
-10th and 90th percentile whiskers. The expected intersections are 86 tasks
-across proof assistants and 19 across binding encodings.
+Statistics are printed to the terminal. PDFs go to `benchmarkResults/figures/`.
+The filenames retain the original experiment numbering.
+
+| Paper | Script | Output |
+|---|---|---|
+| RQ1, Table 1 and Figure 2 | [plot_main.py](plot_main.py) | First-turn and five-hour success rates, additional solves after turn one, and cumulative time and token curves (`rq1-comparison.pdf`). |
+| RQ2, Figure 3 | [plot_comparisons.py](plot_comparisons.py) | Proof assistant totals, paired times and median per-task ratios (`rq2-comparison.pdf`). |
+| RQ2, Figure 4 | [plot_comparisons.py](plot_comparisons.py) | Encoding totals, first-hour solves and fastest counts (`rq3-encodings.pdf`). |
+| RQ3, Figure 5 | [plot_proof_size.py](plot_proof_size.py) | Median percentage changes and shares of proofs with fewer lines or functions (`rq4-proof-size.pdf`). |
+| Threats to validity | [plot_main.py](plot_main.py) | Success rates on the [six recent tasks and the remaining 94](contamination.md). |
+
+- **RQ1:** A first-turn solve has `status == "proved"` and `turns == 1`.
+  Each solved task contributes once at its time to first acceptance and
+  its accumulated input plus output tokens. Cached input is already included.
+- **RQ2:** Curves and first-hour counts use all tasks. Time comparisons use
+  the 86 tasks solved in all three assistants or the 19 solved under all
+  five encodings. Divide times per task before taking the median.
+- **RQ3:** For each of the 439 proof pairs, compute
+  `100 × (agent − author) / author` separately for lines and named functions.
+  Exclude zero author counts only for the affected metric. Negative changes
+  count as reductions. Boxes in Figures 3–5 show quartiles and the median,
+  with whiskers at the 10th and 90th percentiles.
 
 ### Retrieve the original runs
 

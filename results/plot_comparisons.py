@@ -42,6 +42,26 @@ def read_times(series, count):
     return solved
 
 
+def compare_assistants(solved, common):
+    rocq, lean, isabelle = [
+        np.array([solved[key][case] for case in common])
+        for key in ("rocq", "lean4", "isabelle")
+    ]
+    print(f"  Rocq faster than Lean 4: {sum(rocq < lean)}; Lean 4 faster: {sum(lean < rocq)}")
+    print(f"  Isabelle/HOL slower than both: {sum(isabelle > np.maximum(rocq, lean))}")
+    print(f"  Median per-task ratios: Isabelle/Rocq {np.median(isabelle / rocq):.2f}, "
+          f"Isabelle/Lean {np.median(isabelle / lean):.2f}")
+
+
+def compare_encodings(solved, common):
+    best = {case: min(times[case] for times in solved.values()) for case in common}
+    for key, label, _ in ENCODINGS:
+        times = solved[key]
+        within_hour = sum(t <= 3600 for t in times.values())
+        fastest = sum(times[case] == best[case] for case in common)
+        print(f"  {label}: within one hour {within_hour}, fastest on {fastest} common tasks")
+
+
 def plot(series, count, filename, *, dots=False):
     solved = read_times(series, count)
     common = sorted(set.intersection(*(set(runs) for runs in solved.values())))
@@ -51,6 +71,10 @@ def plot(series, count, filename, *, dots=False):
     curve.set_title("(a)  Tasks solved over time", loc="left", fontweight="bold")
     boxes.set_title("(b)  Time on jointly solved tasks", loc="left", fontweight="bold")
     print(f"{filename}: {len(common)} jointly solved tasks")
+    if series == SYSTEMS:
+        compare_assistants(solved, common)
+    else:
+        compare_encodings(solved, common)
     for row, (key, label, color) in enumerate(series):
         times = sorted(solved[key].values())
         curve.step([0, *(t / 3600 for t in times), 5], [*range(len(times) + 1), len(times)],
